@@ -372,7 +372,29 @@
    "attr": "전기",
    "role": "가드",
    "ver": "1.6",
-   "date": "2026-11-05",
+   "date": "2026-11-05"
+  },
+  {
+   "id": "ake-kay",
+   "ko": "케이",
+   "en": "Kay",
+   "zh": "",
+   "rarity": 6,
+   "attr": "자연",
+   "role": "뱅가드",
+   "ver": "1.7",
+   "date": "2026-11-25"
+  },
+  {
+   "id": "ake-mimino",
+   "ko": "미미노",
+   "en": "Mimino",
+   "zh": "",
+   "rarity": 5,
+   "attr": "물리",
+   "role": "서포터",
+   "ver": "1.7",
+   "date": "2026-12-16",
    "upcoming": true
   }
  ]

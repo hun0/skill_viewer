@@ -1902,7 +1902,41 @@
 "attr": "작열",
 "role": "버스트 III",
 "ver": "2026",
-"date": "2026-11-05",
+"date": "2026-11-05"
+},
+{
+"id": "nikke-sky",
+"ko": "스카이",
+"en": "Sky",
+"zh": "",
+"rarity": "SSR",
+"attr": "철갑",
+"role": "버스트 I",
+"ver": "2026",
+"date": "2026-11-19"
+},
+{
+"id": "nikke-bready-santa-stollen",
+"ko": "브래디 : 산타 슈톨렌",
+"en": "Bready: Santa Stollen",
+"zh": "",
+"rarity": "SSR",
+"attr": "풍압",
+"role": "",
+"ver": "2026",
+"date": "2026-12-03",
+"upcoming": true
+},
+{
+"id": "nikke-quiry-blind-rudolph",
+"ko": "키리 : 블라인드 루돌프",
+"en": "Quiry: Blind Rudolph",
+"zh": "",
+"rarity": "SSR",
+"attr": "풍압",
+"role": "",
+"ver": "2026",
+"date": "2026-12-10",
 "upcoming": true
 }
 ]

@@ -2672,12 +2672,11 @@
 "en": "Valze - Night of Betrayal",
 "zh": "",
 "rarity": 5,
-"attr": "",
+"attr": "어둠",
 "role": "일반",
 "ver": "2026",
 "date": "2026-11-05",
-"collab": false,
-"upcoming": true
+"collab": false
 },
 {
 "id": "bd2-liatris-sweet-temptation",
@@ -2689,12 +2688,11 @@
 "role": "스페셜",
 "ver": "2026",
 "date": "2026-11-05",
-"collab": false,
-"upcoming": true
+"collab": false
 },
 {
 "id": "bd2-venaka-cheers-to-victory",
-"ko": "베나카 - 승리의 건배",
+"ko": "베나카 - 승리의 주역",
 "en": "Venaka - Cheers to Victory",
 "zh": "",
 "rarity": 5,
@@ -2702,6 +2700,57 @@
 "role": "일반",
 "ver": "2026",
 "date": "2026-11-19",
+"collab": false
+},
+{
+"id": "bd2-sacred-justia-pure-santa",
+"ko": "신성 유스티아 - 퓨어 산타",
+"en": "Sacred Justia - Pure Santa",
+"zh": "",
+"rarity": 5,
+"attr": "",
+"role": "일반",
+"ver": "2026",
+"date": "2026-12-03",
+"collab": false,
+"upcoming": true
+},
+{
+"id": "bd2-mamonir-miracle-santa",
+"ko": "마모니르 - 미라클 산타",
+"en": "Mamonir - Miracle Santa",
+"zh": "",
+"rarity": 5,
+"attr": "",
+"role": "일반",
+"ver": "2026",
+"date": "2026-12-03",
+"collab": false,
+"upcoming": true
+},
+{
+"id": "bd2-valze-dominant-santa",
+"ko": "발제 - 도미넌트 산타",
+"en": "Valze - Dominant Santa",
+"zh": "",
+"rarity": 5,
+"attr": "",
+"role": "일반",
+"ver": "2026",
+"date": "2026-12-17",
+"collab": false,
+"upcoming": true
+},
+{
+"id": "bd2-rafina-geared-patroller",
+"ko": "라피나 - 패트롤 기어",
+"en": "Rafina - Geared Patroller",
+"zh": "",
+"rarity": 5,
+"attr": "",
+"role": "일반",
+"ver": "2026",
+"date": "2026-12-31",
 "collab": false,
 "upcoming": true
 }

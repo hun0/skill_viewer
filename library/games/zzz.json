@@ -60,7 +60,7 @@
 {"id":"zzz-claret","ko":"클라렛","en":"Claret Flint","zh":"克拉蕾","rarity":"S","attr":"전기","role":"단조","ver":"3.2"},
 {"id":"zzz-roxy","ko":"록시","en":"Roxy Ifrita Pryce","zh":"洛克茜","rarity":"S","attr":"바람","role":"격파","ver":"3.2"},
 {"id":"zzz-phoenix","ko":"피닉스","en":"Phoenix","zh":"菲欧妮","rarity":"S","attr":"불","role":"이상","ver":"3.3"},
-{"id":"zzz-severian","ko":"세베리안","en":"Severian Lowell","zh":"赛维里安","rarity":"S","attr":"바람","role":"강공","ver":"3.3","upcoming":true},
+{"id":"zzz-severian","ko":"세베리안","en":"Severian Lowell","zh":"赛维里安","rarity":"S","attr":"바람","role":"강공","ver":"3.3"},
 {"id":"zzz-kafka","ko":"카프카","en":"Kafka","zh":"卡芙卡","rarity":"S","attr":"전기","role":"이상","ver":"3.4","upcoming":true},
 {"id":"zzz-robin","ko":"로빈","en":"Robin","zh":"知更鸟","rarity":"S","attr":"에테르","role":"방어","ver":"3.4","upcoming":true},
 {"id":"zzz-sunbringer","ko":"태양을 가져온 자","en":"Sunbringer","zh":"挽昼","rarity":"S","attr":"불","role":"단조","ver":"3.4","upcoming":true}

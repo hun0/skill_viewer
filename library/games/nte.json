@@ -23,6 +23,6 @@
 {"id":"nte-linko","ko":"링코","en":"Linko","zh":"灵可","rarity":"S","attr":"령","role":"딜러","ver":"1.3"},
 {"id":"nte-blackbird","ko":"레이븐","en":"Blackbird","zh":"黑羽","rarity":"S","attr":"혼","role":"딜러","ver":"1.4"},
 {"id":"nte-akane-rin","ko":"아카네 린","en":"Akane Rin","zh":"明音凛","rarity":"S","attr":"상","role":"딜러","ver":"1.4"},
-{"id":"nte-elyms","ko":"엘림스","en":"Elyms","zh":"曳尔沐","rarity":"S","attr":"빛","role":"","ver":"1.5","upcoming":true},
-{"id":"nte-exe","ko":"엑제","en":"Exe","zh":"","rarity":"S","attr":"암","role":"","ver":"1.5","upcoming":true}
+{"id":"nte-elyms","ko":"엘림","en":"Elyms","zh":"曳尔沐","rarity":"S","attr":"빛","role":"버프","ver":"1.5"},
+{"id":"nte-exe","ko":"Exe","en":"Exe","zh":"EXE","rarity":"S","attr":"암","role":"딜러","ver":"1.5","upcoming":true}
 ]}
