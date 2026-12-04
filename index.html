@@ -167,7 +167,7 @@
       <button type="button" class="rv-copy" id="rvCopy">결과 복사</button>
       <button type="button" id="rvEnd" title="검토 끝내기">끝내기</button>
     </div>
-    <div class="rv-keys">1~5 평점 매기고 다음 · 0 평점 지우기 · X 지우기 · N/P 다음/이전 · 끝나면 ‘결과 복사’ → 라이브러리에서 Ctrl+V</div>
+    <div class="rv-keys" id="rvKeys">1~5 평점 매기고 다음 · 0 평점 지우기 · X 지우기 · N/P 다음/이전 · 끝나면 ‘결과 복사’ → 라이브러리에서 Ctrl+V</div>
   </div>
 
   <div class="ctl">
@@ -787,9 +787,9 @@ $("#fillX").onclick = () => { FILL.job = null; FILL.results = []; $("#fill").cla
 /* ---------- 연속 검토: #review=<base64url {v, title, items:[{c: library row id, s: "<md5>.<ext>" or URL, p: post id, n: label, r: current rating}]}>
    Plays the clips one by one (looping); 1~5 rates and moves on, X marks it for removal. 결과 복사 gives
    HFXRT1:<base64url {v:1, items:[{c, r, x}]}> (changed rows only) for the library to paste. Progress is kept in localStorage. ---------- */
-const RV = { items: null, idx: 0, res: {}, key: "", title: "" };
+const RV = { items: null, idx: 0, res: {}, key: "", title: "", single: false };
 const SAKU = "https://www.sakugabooru.com";
-function rvSave() { try { localStorage.setItem("sv-review", JSON.stringify({ key: RV.key, title: RV.title, items: RV.items, idx: RV.idx, res: RV.res })); } catch {} }
+function rvSave() { if (RV.single) return; try { localStorage.setItem("sv-review", JSON.stringify({ key: RV.key, title: RV.title, items: RV.items, idx: RV.idx, res: RV.res })); } catch {} }
 function rvCur(i) { const it = RV.items[i]; const r = RV.res[it.c]; return r ? r : { r: it.r || 0, x: false }; }
 function rvChanged() { return RV.items.filter(it => { const r = RV.res[it.c]; return r && ((r.r || 0) !== (it.r || 0) || r.x); }); }
 function rvUI() {
@@ -802,6 +802,15 @@ function rvUI() {
   $("#rvX").setAttribute("aria-pressed", !!cur.x);
   $("#rvCopy").textContent = ch.length ? `결과 복사 (${ch.length})` : "결과 복사";
   $("#rvPrev").disabled = RV.idx <= 0; $("#rvNext").disabled = RV.idx >= n - 1;
+  if (RV.single) {
+    /* a single clip opened from the library (▶ 보기): rate it here, the code is copied right away */
+    $("#rvPos").textContent = "평점";
+    $("#rvSum").textContent = ch.length ? "복사됨 → 라이브러리에서 Ctrl+V" : "1~5 키 또는 별을 누르면 결과가 복사돼요";
+    $("#rvName").classList.add("hide");
+    ["#rvPrev", "#rvNext", "#rvSkip"].forEach(id => $(id).classList.add("hide"));
+    $("#rvEnd").textContent = "닫기";
+    $("#rvKeys").textContent = "1~5 평점 · 0 평점 지우기 · X 지우기 → 바로 복사돼요. 라이브러리 페이지를 한 번 클릭하고 Ctrl+V";
+  }
 }
 let rvPre = null;
 function rvSrc(it) { return /^https?:/.test(it.s) ? it.s : `${SAKU}/data/${it.s}`; }
@@ -820,6 +829,7 @@ function rvOpen(i) {
 function rvSet(patch, advance) {
   const it = RV.items[RV.idx];
   RV.res[it.c] = { ...rvCur(RV.idx), ...patch }; rvSave(); rvUI();
+  if (RV.single) { rvCopy(); return; }
   if (advance) {
     if (RV.idx < RV.items.length - 1) setTimeout(() => rvOpen(RV.idx + 1), 120);
     else msg("마지막 클립이에요. ‘결과 복사’를 누른 뒤 라이브러리에서 Ctrl+V 하세요.");
@@ -830,22 +840,28 @@ function rvKey(e) {
   if (/^[1-5]$/.test(k)) { hud("★".repeat(+k)); rvSet({ r: +k, x: false }, true); return true; }
   if (k === "0") { hud("평점 지움"); rvSet({ r: 0 }); return true; }
   if (k === "x" || k === "X" || k === "Delete" || e.code === "KeyX") { const x = !rvCur(RV.idx).x; hud(x ? "✕ 지우기" : "지우기 취소"); rvSet({ x }, x); return true; }
+  if (RV.single) return false;
   if (k === "n" || k === "N" || k === "PageDown" || e.code === "KeyN") { rvOpen(RV.idx + 1); return true; }
   if (k === "p" || k === "P" || k === "PageUp" || e.code === "KeyP") { rvOpen(RV.idx - 1); return true; }
   return false;
 }
 async function rvCopy() {
   const out = rvChanged().map(it => ({ c: it.c, r: RV.res[it.c].x ? (it.r || 0) : (RV.res[it.c].r || 0), x: !!RV.res[it.c].x }));
-  if (!out.length) { hud("바뀐 게 없어요"); return; }
+  if (!out.length) { if (RV.single) { const it = RV.items[0]; out.push({ c: it.c, r: RV.res[it.c] ? (RV.res[it.c].r || 0) : 0, x: false }); } else { hud("바뀐 게 없어요"); return; } }
   const code = "HFXRT1:" + b64url(JSON.stringify({ v: 1, items: out }));
   let ok = false;
   try { await navigator.clipboard.writeText(code); ok = true; } catch {}
   if (!ok) { const ta = document.createElement("textarea"); ta.value = code; document.body.appendChild(ta); ta.select(); try { ok = document.execCommand("copy"); } catch {} ta.remove(); }
+  if (RV.single) { const o = out[0]; msg(ok ? `${o.x ? "지우기" : o.r ? "★".repeat(o.r) + ` ${o.r}점` : "평점 지움"} 복사됨 — 라이브러리 페이지를 한 번 클릭하고 Ctrl+V` : "복사하지 못했어요"); setTimeout(() => msg(""), 5000); return; }
   msg(ok ? `결과 ${out.length}개를 복사했어요. 라이브러리 페이지를 한 번 클릭하고 Ctrl+V 하면 반영돼요.` : "복사하지 못했어요");
   setTimeout(() => msg(""), 6000);
 }
 function rvStart(o, resume) {
   RV.items = o.items; RV.title = o.title || ""; RV.key = o.key; RV.res = resume ? (o.res || {}) : {}; RV.idx = resume ? (o.idx || 0) : 0;
+  rvBind();
+  rvOpen(RV.idx);
+}
+function rvBind() {
   $("#rv").classList.remove("hide");
   $("#rvStars").querySelectorAll("[data-r]").forEach(b => b.onclick = () => rvSet({ r: +b.dataset.r === rvCur(RV.idx).r ? 0 : +b.dataset.r, x: false }, +b.dataset.r !== rvCur(RV.idx).r));
   $("#rvX").onclick = () => { const x = !rvCur(RV.idx).x; rvSet({ x }, x); };
@@ -854,11 +870,10 @@ function rvStart(o, resume) {
   $("#rvSkip").onclick = () => { for (let i = RV.idx + 1; i < RV.items.length; i++) { const c = rvCur(i); if (!c.r && !c.x) { rvOpen(i); return; } } hud("안 본 클립이 없어요"); };
   $("#rvCopy").onclick = rvCopy;
   $("#rvEnd").onclick = () => {
-    if (rvChanged().length && !$("#rvEnd").dataset.armed) { $("#rvEnd").dataset.armed = "1"; $("#rvEnd").textContent = "복사 안 한 결과가 있어요 · 한 번 더"; setTimeout(() => { delete $("#rvEnd").dataset.armed; $("#rvEnd").textContent = "끝내기"; }, 3000); return; }
-    try { localStorage.removeItem("sv-review"); } catch {}
+    if (!RV.single && rvChanged().length && !$("#rvEnd").dataset.armed) { $("#rvEnd").dataset.armed = "1"; $("#rvEnd").textContent = "복사 안 한 결과가 있어요 · 한 번 더"; setTimeout(() => { delete $("#rvEnd").dataset.armed; $("#rvEnd").textContent = "끝내기"; }, 3000); return; }
+    if (!RV.single) try { localStorage.removeItem("sv-review"); } catch {}
     RV.items = null; vid.loop = false; $("#rv").classList.add("hide"); if (rvPre) rvPre.removeAttribute("src");
   };
-  rvOpen(RV.idx);
 }
 const RV_BOOT = (() => {
   const m = location.hash.match(/review=([A-Za-z0-9_-]+)/);
@@ -888,6 +903,10 @@ S.startAt = parseFloat(q.get("at")) || null;
 if (RV_BOOT) {}
 else if (y0) { $("#url").value = `https://www.youtube.com/watch?v=${y0.id}`; openYT(y0.id, y0.t, q.get("title")); }
 else if (q.get("src") && isDirectVideo(q.get("src"))) { $("#url").value = q.get("src"); openSrc(q.get("src"), q.get("title"), q.get("page")); }
+if (!RV_BOOT && S.char) {
+  RV.single = true; RV.items = [{ c: S.char, s: "", p: 0, n: q.get("title") || "", r: Math.max(0, Math.min(5, parseInt(q.get("r") || "0", 10) || 0)) }]; RV.idx = 0; RV.res = {};
+  rvBind(); rvUI();
+}
 sync(); bmRender();
 </script>
 </body>

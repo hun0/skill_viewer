@@ -687,7 +687,7 @@ function rarityHTML(c) {
 function itemFor(c) { return state.view === "grid" ? cardFor(c) : rowFor(c); }
 /* compact card: thumbnail, name, element/role and a play button for the first video; no bookmarks */
 function sakugaHref(c) {
-  return `${VIEWER_URL}?_=${VCB}&src=${encodeURIComponent(c.sk.u)}&page=${encodeURIComponent(SAKUGA_POST(c.sk.p))}&title=${encodeURIComponent(`${gName(GAMES.find(x => x.key === gameOf(c)) || state.game)} · ${nm(c)}`)}&c=${encodeURIComponent(c.id)}`;
+  return `${VIEWER_URL}?_=${VCB}&src=${encodeURIComponent(c.sk.u)}&page=${encodeURIComponent(SAKUGA_POST(c.sk.p))}&title=${encodeURIComponent(`${gName(GAMES.find(x => x.key === gameOf(c)) || state.game)} · ${nm(c)}`)}&c=${encodeURIComponent(c.id)}&r=${rateOf(c)}`;
 }
 function sakugaCmd(c) {
   const g = GAMES.find(x => x.key === gameOf(c)) || state.game;
@@ -699,7 +699,7 @@ function playHrefOf(c, items) {
   if (c.sk) return sakugaHref(c);
   for (const it of items) {
     const yv = ytId(it.url);
-    if (yv) return `${VIEWER_URL}?_=${VCB}&v=${encodeURIComponent(yv.id)}${yv.t ? "&t=" + encodeURIComponent(String(yv.t).replace(/s$/, "")) : ""}&title=${encodeURIComponent(`${nm(c)} · ${it.label || "영상"}`)}&c=${encodeURIComponent(c.id)}`;
+    if (yv) return `${VIEWER_URL}?_=${VCB}&v=${encodeURIComponent(yv.id)}${yv.t ? "&t=" + encodeURIComponent(String(yv.t).replace(/s$/, "")) : ""}&title=${encodeURIComponent(`${nm(c)} · ${it.label || "영상"}`)}&c=${encodeURIComponent(c.id)}&r=${rateOf(c)}`;
   }
   return items.length ? items[0].url : "";
 }
@@ -735,7 +735,7 @@ function cardFor(c) {
   } else if (first) {
     const lbl = first.it.label || "영상 1";
     const pv = document.createElement("a"); pv.className = "cplay"; pv.target = "_blank"; pv.rel = "noopener";
-    pv.href = `${VIEWER_URL}?_=${VCB}&v=${encodeURIComponent(first.yv.id)}${first.yv.t ? "&t=" + encodeURIComponent(String(first.yv.t).replace(/s$/, "")) : ""}&title=${encodeURIComponent(`${nm(c)} · ${lbl}`)}&c=${encodeURIComponent(c.id)}`;
+    pv.href = `${VIEWER_URL}?_=${VCB}&v=${encodeURIComponent(first.yv.id)}${first.yv.t ? "&t=" + encodeURIComponent(String(first.yv.t).replace(/s$/, "")) : ""}&title=${encodeURIComponent(`${nm(c)} · ${lbl}`)}&c=${encodeURIComponent(c.id)}&r=${rateOf(c)}`;
     pv.textContent = "▶ 보기"; pv.title = "프레임 뷰어로 보기";
     foot.appendChild(pv);
   } else if (items.length) {
@@ -810,7 +810,7 @@ function rowFor(c) {
     const yv = ytId(it.url);
     if (yv) {
       const pv = document.createElement("a"); pv.className = "play"; pv.target = "_blank"; pv.rel = "noopener";
-      pv.href = `${VIEWER_URL}?_=${VCB}&v=${encodeURIComponent(yv.id)}${yv.t ? "&t=" + encodeURIComponent(String(yv.t).replace(/s$/, "")) : ""}&title=${encodeURIComponent(`${nm(c)} · ${lbl}`)}&c=${encodeURIComponent(c.id)}`;
+      pv.href = `${VIEWER_URL}?_=${VCB}&v=${encodeURIComponent(yv.id)}${yv.t ? "&t=" + encodeURIComponent(String(yv.t).replace(/s$/, "")) : ""}&title=${encodeURIComponent(`${nm(c)} · ${lbl}`)}&c=${encodeURIComponent(c.id)}&r=${rateOf(c)}`;
       pv.textContent = "▶"; pv.title = "프레임 뷰어로 보기";
       pv.setAttribute("aria-label", `${nm(c)} ${lbl} 프레임 뷰어로 보기`);
       chip.appendChild(pv);
