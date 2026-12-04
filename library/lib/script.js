@@ -2,7 +2,7 @@ const DATA = /*__GAME_DATA__*/;
 
 const COLORS = { phys:"--e-phys", fire:"--e-fire", ice:"--e-ice", light:"--e-light", wind:"--e-wind", quant:"--e-quant", imag:"--e-imag", ether:"--e-ether", dark:"--e-dark", water:"--e-water", wood:"--e-wood" };
 const FALLBACK = ["--e-fire","--e-ice","--e-light","--e-wind","--e-imag","--e-dark","--e-ether","--e-phys","--e-quant","--e-wood","--e-water"];
-const VIEWER_URL = "https://hun0.github.io/skill_viewer/";
+const VIEWER_URL = "https://hun0.github.io/skill_viewer/index.html"; /* the folder URL (…/skill_viewer/?…) hit a "보안 오류" page in Chrome on 2026-12-04; index.html loads fine */
 const VCB = Math.floor(Date.now() / 60000).toString(36); /* cache-buster so the viewer is always the latest build */
 const BILI_KEYS = [["궁극기","大招"],["스킬모음","全技能"],["스킬플레이","实机"]];
 const BILI_KEYS_BOSS = [["보스전","boss战"],["연출","演出"]];
