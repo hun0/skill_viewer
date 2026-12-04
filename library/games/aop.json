@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘one_piece effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 20개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘one_piece effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 305개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=one_piece+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · One Piece</a>",
  "roster": [
   {
@@ -495,6 +495,6632 @@
    "sk": {
     "p": 204496,
     "u": "https://www.sakugabooru.com/data/2dcb4f1e3ecc3801b21ec1c61819da51.mp4"
+   }
+  },
+  {
+   "id": "aop-237891",
+   "ko": "Akiko Sugizono, Ayaka Tsuji 외 21명",
+   "en": "One Piece · OP25",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2725,
+   "arts": "Akiko Sugizono, Ayaka Tsuji, Bahi Jd, Fasto, He Ziwei, Isuta Meister, Kazutaka Sugiyama, Masami Mori, Odashi, Ryo Onishi, Shoutarou Ban, Shun, Shun Takeda, Shuu Sugita, Sota Shigetsugu, Takahiro Watabe, Takashi Kojima, Tomoyuki Takahashi, Vincent Chansard, Weilin Zhang, Yen Bm, Yong-ce Tu, Yoshihiko Umakoshi",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 237891,
+    "u": "https://www.sakugabooru.com/data/4998ee2f4908d665d1f3e4de7145aa22.mp4"
+   }
+  },
+  {
+   "id": "aop-198002",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1025",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2700,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 198002,
+    "u": "https://www.sakugabooru.com/data/2987e3e22b2455ffa79108db2879be3f.mp4"
+   }
+  },
+  {
+   "id": "aop-251213",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2694,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "번개",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 251213,
+    "u": "https://www.sakugabooru.com/data/1439e0a03f24d83025aac9b2f3731ff7.mp4"
+   }
+  },
+  {
+   "id": "aop-227414",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1061",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2686,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 227414,
+    "u": "https://www.sakugabooru.com/data/af00c8131a4e76b4b74152d0bfcc7bdb.mp4"
+   }
+  },
+  {
+   "id": "aop-147337",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0965",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2673,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 147337,
+    "u": "https://www.sakugabooru.com/data/926e42619a3b4578f5e4a0ff18bb5861.mp4"
+   }
+  },
+  {
+   "id": "aop-247781",
+   "ko": "Ilya Kuvshinov, Masami Mori 외 2명",
+   "en": "One Piece · OP26",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2663,
+   "arts": "Unknown, Ilya Kuvshinov, Masami Mori, Sumin Oh, Yen Bm",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247781,
+    "u": "https://www.sakugabooru.com/data/1283d31dedd7cad52b909a8fddd6f01b.mp4"
+   }
+  },
+  {
+   "id": "aop-195921",
+   "ko": "Masami Mori",
+   "en": "We Are One",
+   "zh": "",
+   "rarity": "",
+   "attr": "We Are One",
+   "role": "",
+   "ver": "",
+   "score": 2646,
+   "arts": "Masami Mori",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 195921,
+    "u": "https://www.sakugabooru.com/data/cd7b3e3ce818ad45a73c9ac022cbb9f5.mp4"
+   }
+  },
+  {
+   "id": "aop-234415",
+   "ko": "Masami Mori",
+   "en": "One Piece · #0870",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2638,
+   "arts": "Masami Mori",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 234415,
+    "u": "https://www.sakugabooru.com/data/55c63593e66aafd934660d8f8c710ac5.mp4"
+   }
+  },
+  {
+   "id": "aop-254147",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2617,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254147,
+    "u": "https://www.sakugabooru.com/data/cd42b361c39a4ae6e22f8dcb7b2a7348.mp4"
+   }
+  },
+  {
+   "id": "aop-254155",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2545,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254155,
+    "u": "https://www.sakugabooru.com/data/7a035ae421aa598352701c70bd89aaac.mp4"
+   }
+  },
+  {
+   "id": "aop-283900",
+   "ko": "Masami Mori",
+   "en": "One Piece · #0966",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2543,
+   "arts": "Masami Mori",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 283900,
+    "u": "https://www.sakugabooru.com/data/e9670644962e7e8ee2c4861a03e6d3b5.mp4"
+   }
+  },
+  {
+   "id": "aop-234496",
+   "ko": "Masami Mori",
+   "en": "One Piece · #1072",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2406,
+   "arts": "Masami Mori",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 234496,
+    "u": "https://www.sakugabooru.com/data/6616b112305b0ffcb77714cacab3bf91.mp4"
+   }
+  },
+  {
+   "id": "aop-223103",
+   "ko": "Masami Mori, Shin Kashiwaguma 외 1명",
+   "en": "One Piece · #1054 (Assistant",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2403,
+   "arts": "Masami Mori, Shin Kashiwaguma, Zhiguang Liu",
+   "fx": [
+    "불",
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 223103,
+    "u": "https://www.sakugabooru.com/data/692c635beafe09b6a5d977d7defa14fc.mp4"
+   }
+  },
+  {
+   "id": "aop-248999",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1093",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2376,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 248999,
+    "u": "https://www.sakugabooru.com/data/49bd4c86eab56c6b30599f97d3752ee2.mp4"
+   }
+  },
+  {
+   "id": "aop-201166",
+   "ko": "Shuu Sugita",
+   "en": "One Piece · #1028",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2351,
+   "arts": "Shuu Sugita",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 201166,
+    "u": "https://www.sakugabooru.com/data/55db542797cbc3487d430ab7a57ecd66.mp4"
+   }
+  },
+  {
+   "id": "aop-233916",
+   "ko": "Jakisuaki, Michael Sung 외 2명",
+   "en": "One Piece · #1071",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2329,
+   "arts": "Jakisuaki, Michael Sung, Shoutarou Ban, Yen Bm",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 233916,
+    "u": "https://www.sakugabooru.com/data/8bbba8f5dfd6243f9fe39e1a00e58e77.mp4"
+   }
+  },
+  {
+   "id": "aop-261828",
+   "ko": "Masami Mori",
+   "en": "One Piece · #0957",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2325,
+   "arts": "Masami Mori",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 261828,
+    "u": "https://www.sakugabooru.com/data/57818e3501f48965ba52a53e27cd5f1f.mp4"
+   }
+  },
+  {
+   "id": "aop-180818",
+   "ko": "Hisashi Mori",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 2324,
+   "arts": "Hisashi Mori",
+   "fx": [
+    "물·액체"
+   ],
+   "sk": {
+    "p": 180818,
+    "u": "https://www.sakugabooru.com/data/cfdd6fb894ddaf935ae1798e0fede0fa.mp4"
+   }
+  },
+  {
+   "id": "aop-180809",
+   "ko": "Hiroyuki Imaishi",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 2292,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 180809,
+    "u": "https://www.sakugabooru.com/data/979399fa41d3540cd6a6230fa096fa6b.mp4"
+   }
+  },
+  {
+   "id": "aop-192649",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1019",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2291,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 192649,
+    "u": "https://www.sakugabooru.com/data/25ff276ee9e8303e562765fcc8fe5aa1.mp4"
+   }
+  },
+  {
+   "id": "aop-188358",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1015",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2229,
+   "arts": "Yen Bm",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 188358,
+    "u": "https://www.sakugabooru.com/data/5a8d976dc7d7f19b59dea2d70eae2199.mp4"
+   }
+  },
+  {
+   "id": "aop-191198",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2188,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "번개",
+    "임팩트 프레임",
+    "변형"
+   ],
+   "sk": {
+    "p": 191198,
+    "u": "https://www.sakugabooru.com/data/62b0e3fc2e21f818997f97a81c188229.mp4"
+   }
+  },
+  {
+   "id": "aop-204506",
+   "ko": "Lise Légier, Vincent Chansard",
+   "en": "One Piece · #1033",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2179,
+   "arts": "Lise Légier, Vincent Chansard",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204506,
+    "u": "https://www.sakugabooru.com/data/03afc30b0796e70d935d0c551e407538.mp4"
+   }
+  },
+  {
+   "id": "aop-260931",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1112",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2169,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 260931,
+    "u": "https://www.sakugabooru.com/data/af923313d49a851a987fa096be938986.mp4"
+   }
+  },
+  {
+   "id": "aop-292431",
+   "ko": "Takashi Kojima",
+   "en": "One Piece · #0972",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2158,
+   "arts": "Takashi Kojima",
+   "fx": [
+    "불",
+    "번개",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 292431,
+    "u": "https://www.sakugabooru.com/data/9d1d76fc67af988f89080b2d87ac5b43.mp4"
+   }
+  },
+  {
+   "id": "aop-283890",
+   "ko": "Takashi Kojima",
+   "en": "One Piece · #0905",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2115,
+   "arts": "Takashi Kojima",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 283890,
+    "u": "https://www.sakugabooru.com/data/edb71b14701ddfb4a6313e31cf6d543b.mp4"
+   }
+  },
+  {
+   "id": "aop-107853",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0914",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2074,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 107853,
+    "u": "https://www.sakugabooru.com/data/de4d0a09bfd9a855f7ef70ce348c63a4.mp4"
+   }
+  },
+  {
+   "id": "aop-283899",
+   "ko": "Takashi Kojima",
+   "en": "One Piece · #0943",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 2050,
+   "arts": "Takashi Kojima",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 283899,
+    "u": "https://www.sakugabooru.com/data/8806c96a7245f198a848cb24bee73bc3.mp4"
+   }
+  },
+  {
+   "id": "aop-300167",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece Film: Gold · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film: Gold",
+   "role": "",
+   "ver": "",
+   "score": 2039,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 300167,
+    "u": "https://www.sakugabooru.com/data/5d4bd3b73a7167378c1bd5005b71377f.mp4"
+   }
+  },
+  {
+   "id": "aop-163569",
+   "ko": "Katsumi Ishizuka",
+   "en": "We Are One",
+   "zh": "",
+   "rarity": "",
+   "attr": "We Are One",
+   "role": "",
+   "ver": "",
+   "score": 2010,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 163569,
+    "u": "https://www.sakugabooru.com/data/cedceb580a348550f27baa2b2d83cdbc.mp4"
+   }
+  },
+  {
+   "id": "aop-268135",
+   "ko": "Bs Kim, Fasto 외 4명",
+   "en": "Fan Letter",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fan Letter",
+   "role": "",
+   "ver": "",
+   "score": 1942,
+   "arts": "Unknown, Bs Kim, Fasto, Fuma Tashiro, Takashi Kojima, Vincent Chansard, Yen Bm",
+   "fx": [
+    "폭발",
+    "빔",
+    "얼음",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 268135,
+    "u": "https://www.sakugabooru.com/data/d4ed9ef85f066bf59c57785986f277a3.mp4"
+   }
+  },
+  {
+   "id": "aop-254574",
+   "ko": "Kaito Tomioka",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1936,
+   "arts": "Kaito Tomioka",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254574,
+    "u": "https://www.sakugabooru.com/data/739029e72c680e42bd2f428d2465cce1.mp4"
+   }
+  },
+  {
+   "id": "aop-200487",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1028",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1932,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 200487,
+    "u": "https://www.sakugabooru.com/data/bae837fea9598b5b89060b10d4c95a6b.mp4"
+   }
+  },
+  {
+   "id": "aop-260403",
+   "ko": "Shoutarou Ban",
+   "en": "One Piece · #1109",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1902,
+   "arts": "Shoutarou Ban",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 260403,
+    "u": "https://www.sakugabooru.com/data/2ec45175b79d2d9311b0dd449c8a84a5.mp4"
+   }
+  },
+  {
+   "id": "aop-179619",
+   "ko": "Norio Matsumoto",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 1900,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 179619,
+    "u": "https://www.sakugabooru.com/data/85eb0efedfd363f22a35cdeb9e604cc9.mp4"
+   }
+  },
+  {
+   "id": "aop-271811",
+   "ko": "Ryo Onishi",
+   "en": "One Piece Film: Z · BD (Effects",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film: Z",
+   "role": "",
+   "ver": "",
+   "score": 1892,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "폭발",
+    "빔",
+    "물·액체",
+    "바람",
+    "파편"
+   ],
+   "sk": {
+    "p": 271811,
+    "u": "https://www.sakugabooru.com/data/54e368db1c9093e617194b55fe2a13e6.mp4"
+   }
+  },
+  {
+   "id": "aop-215246",
+   "ko": "Naoki Tate, Naotoshi Shida 외 1명",
+   "en": "One Piece · NCOP11",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1858,
+   "arts": "Naoki Tate, Naotoshi Shida, Ryo Onishi",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215246,
+    "u": "https://www.sakugabooru.com/data/f19001e5dd6571fd113154ae47cde7c0.mp4"
+   }
+  },
+  {
+   "id": "aop-255441",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1101",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1850,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255441,
+    "u": "https://www.sakugabooru.com/data/c5da78c87d2fbf38755605d933a7cdf9.mp4"
+   }
+  },
+  {
+   "id": "aop-223783",
+   "ko": "Sota Shigetsugu",
+   "en": "One Piece · #1055",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1850,
+   "arts": "Sota Shigetsugu",
+   "fx": [
+    "불",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 223783,
+    "u": "https://www.sakugabooru.com/data/de6ccf96b8629eb4a0a48ba081447c46.mp4"
+   }
+  },
+  {
+   "id": "aop-283892",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0906",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1849,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 283892,
+    "u": "https://www.sakugabooru.com/data/85a8025841875af2a77621a0ad083b86.mp4"
+   }
+  },
+  {
+   "id": "aop-310527",
+   "ko": "Ken Takahashi (2), Masami Mori 외 1명",
+   "en": "One Piece: Stampede · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Stampede",
+   "role": "",
+   "ver": "",
+   "score": 1838,
+   "arts": "Ken Takahashi (2), Masami Mori, Takeru Shinozuka",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 310527,
+    "u": "https://www.sakugabooru.com/data/6241fcab5e155683a07108247ca2d05a.mp4"
+   }
+  },
+  {
+   "id": "aop-121861",
+   "ko": "Takashi Kojima",
+   "en": "One Piece · #0892",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1828,
+   "arts": "Takashi Kojima",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 121861,
+    "u": "https://www.sakugabooru.com/data/5adcfbc6f72db84d4ff2198b2ead7000.mp4"
+   }
+  },
+  {
+   "id": "aop-254140",
+   "ko": "Shin Kashiwaguma",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1814,
+   "arts": "Shin Kashiwaguma",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254140,
+    "u": "https://www.sakugabooru.com/data/9c68247a869f4a192b68e5c77f6068b5.mp4"
+   }
+  },
+  {
+   "id": "aop-283896",
+   "ko": "Takashi Kojima",
+   "en": "One Piece · #0961",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1802,
+   "arts": "Takashi Kojima",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 283896,
+    "u": "https://www.sakugabooru.com/data/8d198abb264e9205ef4dde7baf806e24.mp4"
+   }
+  },
+  {
+   "id": "aop-204510",
+   "ko": "Takeshi Maenami",
+   "en": "One Piece · #1033",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1797,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204510,
+    "u": "https://www.sakugabooru.com/data/fdbe034ead3ba105e8d901a23744e6d5.mp4"
+   }
+  },
+  {
+   "id": "aop-227416",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1061",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1796,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 227416,
+    "u": "https://www.sakugabooru.com/data/4e8ece0a4ca8049cab8b70bdb8d1c028.mp4"
+   }
+  },
+  {
+   "id": "aop-234975",
+   "ko": "Ryo Onishi",
+   "en": "One Piece · #1072",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1773,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 234975,
+    "u": "https://www.sakugabooru.com/data/5ad4e72479cb781d32ef132ff96e6256.mp4"
+   }
+  },
+  {
+   "id": "aop-174451",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1004",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1772,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 174451,
+    "u": "https://www.sakugabooru.com/data/85d3a150669ec07eb3ff0516d53c236e.mp4"
+   }
+  },
+  {
+   "id": "aop-302073",
+   "ko": "Hisashi Mori",
+   "en": "One Piece: Episode of Chopper · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of Chopper",
+   "role": "",
+   "ver": "",
+   "score": 1758,
+   "arts": "Hisashi Mori",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302073,
+    "u": "https://www.sakugabooru.com/data/d88a6183a5a3b4a14d38471f3a01b000.mp4"
+   }
+  },
+  {
+   "id": "aop-232321",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1069",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1758,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "번개",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 232321,
+    "u": "https://www.sakugabooru.com/data/904e9a899517cb8d89e67b107fb8e7d9.mp4"
+   }
+  },
+  {
+   "id": "aop-159272",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0982",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1752,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 159272,
+    "u": "https://www.sakugabooru.com/data/7c9cc8c1025f9ca03cb84cdd822ff3d1.mp4"
+   }
+  },
+  {
+   "id": "aop-281446",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1127",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1743,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 281446,
+    "u": "https://www.sakugabooru.com/data/244ecf58c20a029d837a68d6382113d6.mp4"
+   }
+  },
+  {
+   "id": "aop-213021",
+   "ko": "Masami Mori",
+   "en": "One Piece · #1045",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1741,
+   "arts": "Masami Mori",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213021,
+    "u": "https://www.sakugabooru.com/data/e3c131f8a51db41a811acdfc21590b5d.mp4"
+   }
+  },
+  {
+   "id": "aop-191195",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1729,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 191195,
+    "u": "https://www.sakugabooru.com/data/c82fc540e83801b99937fc76e527311c.mp4"
+   }
+  },
+  {
+   "id": "aop-268149",
+   "ko": "Daniel Kim, Itsuki Tsuchigami 외 2명",
+   "en": "Fan Letter",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fan Letter",
+   "role": "",
+   "ver": "",
+   "score": 1711,
+   "arts": "Unknown, Daniel Kim, Itsuki Tsuchigami, Shin Kashiwaguma, Shinnosuke Tanaka",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 268149,
+    "u": "https://www.sakugabooru.com/data/017cfe5d124ca66e8f65b51a263a20e3.mp4"
+   }
+  },
+  {
+   "id": "aop-115390",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0925",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1710,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 115390,
+    "u": "https://www.sakugabooru.com/data/d7ce3cb42bd3ab5716feda55912203ad.mp4"
+   }
+  },
+  {
+   "id": "aop-255448",
+   "ko": "Anno, Levent 외 3명",
+   "en": "One Piece · #1101",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1701,
+   "arts": "Anno, Levent, Lon, Rayjii, Yen Bm",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255448,
+    "u": "https://www.sakugabooru.com/data/e19b74599a4d9be101f306d8788446a1.mp4"
+   }
+  },
+  {
+   "id": "aop-121876",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0899",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1698,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "번개",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 121876,
+    "u": "https://www.sakugabooru.com/data/7a36820cd22a39aed95533138808ff8a.mp4"
+   }
+  },
+  {
+   "id": "aop-180734",
+   "ko": "Keisuke Masunaga",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 1679,
+   "arts": "Keisuke Masunaga",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 180734,
+    "u": "https://www.sakugabooru.com/data/446ffb81159e8e149d814f08ed569e1c.mp4"
+   }
+  },
+  {
+   "id": "aop-121868",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0893",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1678,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 121868,
+    "u": "https://www.sakugabooru.com/data/f4041040c8f79a2e7fce13cf6aab4948.mp4"
+   }
+  },
+  {
+   "id": "aop-204907",
+   "ko": "Naoki Tate",
+   "en": "One Piece · #0304",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1676,
+   "arts": "Naoki Tate",
+   "fx": [
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204907,
+    "u": "https://www.sakugabooru.com/data/d6796d3a24c310d055a81f15a1a92920.mp4"
+   }
+  },
+  {
+   "id": "aop-265409",
+   "ko": "Yuki Hayashi",
+   "en": "One Piece 3d2y · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece 3d2y",
+   "role": "",
+   "ver": "",
+   "score": 1664,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 265409,
+    "u": "https://www.sakugabooru.com/data/8d145187d565a2bac53aca4b9bae5d7b.mp4"
+   }
+  },
+  {
+   "id": "aop-108343",
+   "ko": "Takeshi Maenami",
+   "en": "One Piece · #0915",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1659,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 108343,
+    "u": "https://www.sakugabooru.com/data/0bc93353b699a3e2a17dcb512d1b5e9c.mp4"
+   }
+  },
+  {
+   "id": "aop-260943",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1112 (2nd KA: Zixua",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1637,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 260943,
+    "u": "https://www.sakugabooru.com/data/64de9d381c0565e7c6b9764848530996.mp4"
+   }
+  },
+  {
+   "id": "aop-254161",
+   "ko": "Hiroto Saito, Shin Kashiwaguma",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1615,
+   "arts": "Hiroto Saito, Shin Kashiwaguma",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편"
+   ],
+   "sk": {
+    "p": 254161,
+    "u": "https://www.sakugabooru.com/data/bc9938ac440e817479636073f21ba367.mp4"
+   }
+  },
+  {
+   "id": "aop-243972",
+   "ko": "Takeshi Maenami",
+   "en": "One Piece · NCOP1000",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1596,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 243972,
+    "u": "https://www.sakugabooru.com/data/253b5d4ed2dfc8d5b14d6a6415b20951.mp4"
+   }
+  },
+  {
+   "id": "aop-228597",
+   "ko": "Fasto, Shoutarou Ban",
+   "en": "One Piece · #1062",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1588,
+   "arts": "Fasto, Shoutarou Ban",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228597,
+    "u": "https://www.sakugabooru.com/data/b3832ddad752c165134008acb1c5f0f3.mp4"
+   }
+  },
+  {
+   "id": "aop-69799",
+   "ko": "Katsumi Ishizuka, Yong-ce Tu",
+   "en": "One Piece · #0870",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1588,
+   "arts": "Katsumi Ishizuka, Yong-ce Tu",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 69799,
+    "u": "https://www.sakugabooru.com/data/edfb55c7054ef4612c075a80edd4dcfa.mp4"
+   }
+  },
+  {
+   "id": "aop-108344",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0915",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1585,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 108344,
+    "u": "https://www.sakugabooru.com/data/c2ab083b4b8ad0e77bf778a2eacbfc00.mp4"
+   }
+  },
+  {
+   "id": "aop-254163",
+   "ko": "Rui",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1584,
+   "arts": "Rui",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254163,
+    "u": "https://www.sakugabooru.com/data/f8ce1651d649ea1616cace1ba61c3555.mp4"
+   }
+  },
+  {
+   "id": "aop-251212",
+   "ko": "Fuma Tashiro, Kohei Hirota 외 1명",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1571,
+   "arts": "Fuma Tashiro, Kohei Hirota, Yen Bm",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 251212,
+    "u": "https://www.sakugabooru.com/data/aa7174763d0e34ce04e575ba7218c6b3.mp4"
+   }
+  },
+  {
+   "id": "aop-243984",
+   "ko": "Bahi Jd",
+   "en": "One Piece · NCOP24",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1571,
+   "arts": "Bahi Jd",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 243984,
+    "u": "https://www.sakugabooru.com/data/e96178a76c54e398092d2202b8cc2c3f.mp4"
+   }
+  },
+  {
+   "id": "aop-231181",
+   "ko": "Christopher Conforti, Hiroki Itai 외 9명",
+   "en": "One Piece · #1066",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1566,
+   "arts": "Unknown, Christopher Conforti, Hiroki Itai, Ian Jones Quartey, Jeremy Pires, Jonghyun Jungboix, Jose Rebolledo, Katie Wendt, Lizzy Akana, Rejean Dubois, Remy Clarke, S. T",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 231181,
+    "u": "https://www.sakugabooru.com/data/39129c318d4852db866bce32383ae7ab.mp4"
+   }
+  },
+  {
+   "id": "aop-248997",
+   "ko": "Fasto, Fuyuko Iwata 외 2명",
+   "en": "One Piece · #1093",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1565,
+   "arts": "Fasto, Fuyuko Iwata, Shun, Yen Bm",
+   "fx": [
+    "번개",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 248997,
+    "u": "https://www.sakugabooru.com/data/6daf459775e7150e034f42d250a0f8a8.mp4"
+   }
+  },
+  {
+   "id": "aop-228601",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1062",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1554,
+   "arts": "Unknown, Yen Bm",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228601,
+    "u": "https://www.sakugabooru.com/data/0347bb1f87db8bb41bf7e9add7be2fb7.mp4"
+   }
+  },
+  {
+   "id": "aop-254158",
+   "ko": "Aimman Ibrahim, Jack-amin Ibrahim",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1546,
+   "arts": "Aimman Ibrahim, Jack-amin Ibrahim",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254158,
+    "u": "https://www.sakugabooru.com/data/ee76f8dbba2a1c5fb2a3b7ee6e9a929b.mp4"
+   }
+  },
+  {
+   "id": "aop-121950",
+   "ko": "Masami Mori",
+   "en": "One Piece · OP21",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1543,
+   "arts": "Masami Mori",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편"
+   ],
+   "sk": {
+    "p": 121950,
+    "u": "https://www.sakugabooru.com/data/0dc471f3267bf51c7222ca0431142eb3.mp4"
+   }
+  },
+  {
+   "id": "aop-236317",
+   "ko": "Hiromi Ishigami, Hiroyuki Takashima 외 3명",
+   "en": "One Piece · #1074",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1533,
+   "arts": "Hiromi Ishigami, Hiroyuki Takashima, Kazutaka Sugiyama, Shun, Sota Shigetsugu",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 236317,
+    "u": "https://www.sakugabooru.com/data/7e77ea1d7d44cba8418ccd7cf9a7ebb6.mp4"
+   }
+  },
+  {
+   "id": "aop-267329",
+   "ko": "Bahi Jd, Mehdi Bengoudifa",
+   "en": "One Piece · #1121",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1528,
+   "arts": "Bahi Jd, Mehdi Bengoudifa",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 267329,
+    "u": "https://www.sakugabooru.com/data/59cd44f83b01161e627f3fd88bdcf90b.mp4"
+   }
+  },
+  {
+   "id": "aop-213015",
+   "ko": "Masami Mori, Shin Kashiwaguma",
+   "en": "One Piece · #1045 (Assistant",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1525,
+   "arts": "Masami Mori, Shin Kashiwaguma",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213015,
+    "u": "https://www.sakugabooru.com/data/94a5ebfbb31c88e645021d1a6431b2a2.mp4"
+   }
+  },
+  {
+   "id": "aop-204500",
+   "ko": "Dorian Coulon",
+   "en": "One Piece · #1033",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1503,
+   "arts": "Dorian Coulon",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204500,
+    "u": "https://www.sakugabooru.com/data/1b4440a3bf9551b1264615e8f5b56407.mp4"
+   }
+  },
+  {
+   "id": "aop-22069",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0309",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1500,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 22069,
+    "u": "https://www.sakugabooru.com/data/46fa4631f180a58e7f2b3aaff5c2db7f.mp4"
+   }
+  },
+  {
+   "id": "aop-283901",
+   "ko": "Takeshi Maenami",
+   "en": "One Piece · #0966",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1496,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "번개",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 283901,
+    "u": "https://www.sakugabooru.com/data/348f7e6f16657734a7b80e8cdb5c5788.mp4"
+   }
+  },
+  {
+   "id": "aop-223468",
+   "ko": "Sota Shigetsugu",
+   "en": "One Piece Film Red",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film Red",
+   "role": "",
+   "ver": "",
+   "score": 1491,
+   "arts": "Sota Shigetsugu",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "미사일",
+    "CG"
+   ],
+   "sk": {
+    "p": 223468,
+    "u": "https://www.sakugabooru.com/data/21bebebb919716f924e38eb9d297662e.mp4"
+   }
+  },
+  {
+   "id": "aop-188350",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1015",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1489,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 188350,
+    "u": "https://www.sakugabooru.com/data/306fc0312b5b1c40b39410d7d5936f74.mp4"
+   }
+  },
+  {
+   "id": "aop-192170",
+   "ko": "Norio Matsumoto",
+   "en": "One Piece: Episode of Luffy · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of Luffy",
+   "role": "",
+   "ver": "",
+   "score": 1487,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "폭발",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 192170,
+    "u": "https://www.sakugabooru.com/data/f813ba12b1a1e628f86a107606503345.mp4"
+   }
+  },
+  {
+   "id": "aop-267757",
+   "ko": "Anikari, Takahiro Watabe 외 2명",
+   "en": "One Piece · #1122",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1479,
+   "arts": "Anikari, Takahiro Watabe, Tomoyuki Takahashi, Yen Bm",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 267757,
+    "u": "https://www.sakugabooru.com/data/1be02607928d76b8d743391976fa5221.mp4"
+   }
+  },
+  {
+   "id": "aop-136237",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0948",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1478,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 136237,
+    "u": "https://www.sakugabooru.com/data/191767e2613c90ed16ebd7c56bc8d9ef.mp4"
+   }
+  },
+  {
+   "id": "aop-260937",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1112",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1461,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "불",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 260937,
+    "u": "https://www.sakugabooru.com/data/4bddf426bee0da9daafd46561336095e.mp4"
+   }
+  },
+  {
+   "id": "aop-268152",
+   "ko": "Fasto, Koudai Watanabe",
+   "en": "Fan Letter",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fan Letter",
+   "role": "",
+   "ver": "",
+   "score": 1459,
+   "arts": "Unknown, Fasto, Koudai Watanabe",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 268152,
+    "u": "https://www.sakugabooru.com/data/1e1e9c212d0fbd93ea4820ed1130f96f.mp4"
+   }
+  },
+  {
+   "id": "aop-188347",
+   "ko": "Hiroto Nakagawa, Masami Mori",
+   "en": "One Piece · #1015",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1452,
+   "arts": "Hiroto Nakagawa, Masami Mori",
+   "fx": [
+    "불",
+    "연기"
+   ],
+   "sk": {
+    "p": 188347,
+    "u": "https://www.sakugabooru.com/data/1f007a733c80e0b5a40da37e7c3dbbe2.mp4"
+   }
+  },
+  {
+   "id": "aop-215150",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1046",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1448,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215150,
+    "u": "https://www.sakugabooru.com/data/3afc3089eb6a2fd21a48b0c92783b6bb.mp4"
+   }
+  },
+  {
+   "id": "aop-49449",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0834",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1447,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 49449,
+    "u": "https://www.sakugabooru.com/data/875dc0a6b44fb5345c463c7dc2b8b142.mp4"
+   }
+  },
+  {
+   "id": "aop-222170",
+   "ko": "Ken Yamamoto",
+   "en": "One Piece Film Red",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film Red",
+   "role": "",
+   "ver": "",
+   "score": 1439,
+   "arts": "Ken Yamamoto",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 222170,
+    "u": "https://www.sakugabooru.com/data/9d182dd16570d5292fa38752801b69ab.mp4"
+   }
+  },
+  {
+   "id": "aop-191274",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1436,
+   "arts": "Yen Bm",
+   "fx": [
+    "불",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 191274,
+    "u": "https://www.sakugabooru.com/data/01b8887cb360bcc6c07c66641a3f6057.mp4"
+   }
+  },
+  {
+   "id": "aop-172478",
+   "ko": "Sota Shigetsugu",
+   "en": "One Piece · #1001",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1424,
+   "arts": "Sota Shigetsugu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 172478,
+    "u": "https://www.sakugabooru.com/data/b791341aef8ac2741fd11818b322e2c3.mp4"
+   }
+  },
+  {
+   "id": "aop-271846",
+   "ko": "Yoshihiko Umakoshi",
+   "en": "One Piece Film: Z · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film: Z",
+   "role": "",
+   "ver": "",
+   "score": 1422,
+   "arts": "Yoshihiko Umakoshi",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 271846,
+    "u": "https://www.sakugabooru.com/data/cc5b39362ef63f5b4b4c161147f2bfa1.mp4"
+   }
+  },
+  {
+   "id": "aop-213950",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0463",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1418,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "불",
+    "폭발",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213950,
+    "u": "https://www.sakugabooru.com/data/ba32fb7ba6bdabea488b848f90a28c0f.mp4"
+   }
+  },
+  {
+   "id": "aop-249003",
+   "ko": "Henry Thurlow, Juny",
+   "en": "One Piece · #1093",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1416,
+   "arts": "Henry Thurlow, Juny",
+   "fx": [
+    "얼음",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 249003,
+    "u": "https://www.sakugabooru.com/data/883a2d74a38a20218542486536471bf0.mp4"
+   }
+  },
+  {
+   "id": "aop-168887",
+   "ko": "Archiel",
+   "en": "One Piece · #0996",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1414,
+   "arts": "Archiel",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 168887,
+    "u": "https://www.sakugabooru.com/data/1f32ac7c4e2238b52b4012c113e511b3.mp4"
+   }
+  },
+  {
+   "id": "aop-292429",
+   "ko": "Jakisuaki, Vercreek",
+   "en": "One Piece · #0972",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1405,
+   "arts": "Jakisuaki, Vercreek",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 292429,
+    "u": "https://www.sakugabooru.com/data/99c810c8926fc3f30e102253e597d367.mp4"
+   }
+  },
+  {
+   "id": "aop-180808",
+   "ko": "Yoshihiko Umakoshi",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 1400,
+   "arts": "Yoshihiko Umakoshi",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 180808,
+    "u": "https://www.sakugabooru.com/data/82f9d27d958d84e7981a03c4c0a74eb7.mp4"
+   }
+  },
+  {
+   "id": "aop-153353",
+   "ko": "Juansheng Shi, Yong-ce Tu",
+   "en": "One Piece · #0972",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1398,
+   "arts": "Juansheng Shi, Yong-ce Tu",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 153353,
+    "u": "https://www.sakugabooru.com/data/529d2f9442f2965f846a7edbd5f85c31.mp4"
+   }
+  },
+  {
+   "id": "aop-258416",
+   "ko": "Shin Kashiwaguma",
+   "en": "One Piece · #1108",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1394,
+   "arts": "Shin Kashiwaguma",
+   "fx": [
+    "불",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 258416,
+    "u": "https://www.sakugabooru.com/data/af0240bd186224fa3f85de3151e56400.mp4"
+   }
+  },
+  {
+   "id": "aop-231180",
+   "ko": "Henry Thurlow, Jose Rebolledo 외 6명",
+   "en": "One Piece · #1066",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1390,
+   "arts": "Henry Thurlow, Jose Rebolledo, Kieca, Kofi Fiagome, Masayuki Kouda, Ole Christian Loken, Rangel Abreu, Rejean Dubois",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 231180,
+    "u": "https://www.sakugabooru.com/data/977776b8fe64974acf988b2921bee276.mp4"
+   }
+  },
+  {
+   "id": "aop-222228",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece Film Red",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film Red",
+   "role": "",
+   "ver": "",
+   "score": 1386,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 222228,
+    "u": "https://www.sakugabooru.com/data/cf539c682a088972d5e7e2ba20777c8c.mp4"
+   }
+  },
+  {
+   "id": "aop-267760",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1122",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1381,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "번개",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 267760,
+    "u": "https://www.sakugabooru.com/data/843c9bb5ff7674a95beacb4c3bb7383b.mp4"
+   }
+  },
+  {
+   "id": "aop-310549",
+   "ko": "Ryo Onishi",
+   "en": "One Piece: Stampede · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Stampede",
+   "role": "",
+   "ver": "",
+   "score": 1378,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 310549,
+    "u": "https://www.sakugabooru.com/data/175002cc673cc86e9ec6cd79fa2cc9fb.mp4"
+   }
+  },
+  {
+   "id": "aop-292433",
+   "ko": "Itsuki Tsuchigami",
+   "en": "One Piece · #0990",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1376,
+   "arts": "Itsuki Tsuchigami",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 292433,
+    "u": "https://www.sakugabooru.com/data/0f604b4938faf5277f5e4901ea2fa398.mp4"
+   }
+  },
+  {
+   "id": "aop-230992",
+   "ko": "Husain Untoro, Jonghyun Jungboix 외 2명",
+   "en": "One Piece · #1066",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1373,
+   "arts": "Husain Untoro, Jonghyun Jungboix, Mitchell Gonzales, Vincent Chansard",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 230992,
+    "u": "https://www.sakugabooru.com/data/716ef6864918b4a8bb4b94fed69d82cf.mp4"
+   }
+  },
+  {
+   "id": "aop-213949",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0450",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1372,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 213949,
+    "u": "https://www.sakugabooru.com/data/004df08aedad6559ee2e258945e40724.mp4"
+   }
+  },
+  {
+   "id": "aop-278843",
+   "ko": "Henry Thurlow, Yong-ce Tu",
+   "en": "One Piece · #0995",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1368,
+   "arts": "Henry Thurlow, Yong-ce Tu",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 278843,
+    "u": "https://www.sakugabooru.com/data/5316afdc1ee296ec2110d00c0ad01f9a.mp4"
+   }
+  },
+  {
+   "id": "aop-310535",
+   "ko": "Yuya Takahashi",
+   "en": "One Piece: Stampede · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Stampede",
+   "role": "",
+   "ver": "",
+   "score": 1366,
+   "arts": "Yuya Takahashi",
+   "fx": [
+    "물·액체",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 310535,
+    "u": "https://www.sakugabooru.com/data/496a06f492e1676e958c13573e735e3c.mp4"
+   }
+  },
+  {
+   "id": "aop-142977",
+   "ko": "Bahi Jd",
+   "en": "One Piece",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1356,
+   "arts": "Bahi Jd",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 142977,
+    "u": "https://www.sakugabooru.com/data/edb08be6f136ebc9105bd164def42b3a.mp4"
+   }
+  },
+  {
+   "id": "aop-230984",
+   "ko": "Jeremy Pires, Jocelyn Charles",
+   "en": "One Piece · #1066",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1350,
+   "arts": "Jeremy Pires, Jocelyn Charles",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 230984,
+    "u": "https://www.sakugabooru.com/data/fd3dabb105ede1f8c3e6132501b76a05.mp4"
+   }
+  },
+  {
+   "id": "aop-204512",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1033",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1334,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204512,
+    "u": "https://www.sakugabooru.com/data/4107a0f4e9247f16a8296b5e97e3dc3e.mp4"
+   }
+  },
+  {
+   "id": "aop-129391",
+   "ko": "Junwen Tan, Katsumi Ishizuka 외 1명",
+   "en": "One Piece · NCOP23",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1331,
+   "arts": "Junwen Tan, Katsumi Ishizuka, Shuu Sugita",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 129391,
+    "u": "https://www.sakugabooru.com/data/7e20f533bbad0e15f9e934db814a282b.mp4"
+   }
+  },
+  {
+   "id": "aop-132826",
+   "ko": "Hiromi Ishigami",
+   "en": "One Piece · #0467",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1331,
+   "arts": "Hiromi Ishigami",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 132826,
+    "u": "https://www.sakugabooru.com/data/34dbdbc570dc11c65cd21d9bc325b482.mp4"
+   }
+  },
+  {
+   "id": "aop-174447",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #1004",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1329,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174447,
+    "u": "https://www.sakugabooru.com/data/e3d3766c07c375bb77437f6e1773ae13.mp4"
+   }
+  },
+  {
+   "id": "aop-228777",
+   "ko": "Tatsuya Miki",
+   "en": "One Piece · #1062",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1316,
+   "arts": "Tatsuya Miki",
+   "fx": [
+    "불",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228777,
+    "u": "https://www.sakugabooru.com/data/b2ce9e613b13ed06afc467a0f455fbee.mp4"
+   }
+  },
+  {
+   "id": "aop-278926",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0963",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1314,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 278926,
+    "u": "https://www.sakugabooru.com/data/8ae7e0cd55a04247a4a3a3ec7b671885.mp4"
+   }
+  },
+  {
+   "id": "aop-236302",
+   "ko": "Fasto, Shoutarou Ban",
+   "en": "One Piece · #1074",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1310,
+   "arts": "Fasto, Shoutarou Ban",
+   "fx": [
+    "불",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 236302,
+    "u": "https://www.sakugabooru.com/data/8ead1a328a199e174f38f89c449dd5a6.mp4"
+   }
+  },
+  {
+   "id": "aop-198874",
+   "ko": "Jordan Rear",
+   "en": "One Piece · #1026",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1299,
+   "arts": "Jordan Rear",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 198874,
+    "u": "https://www.sakugabooru.com/data/1099c4aae7ce9e9b4cd82d173f24abeb.mp4"
+   }
+  },
+  {
+   "id": "aop-258413",
+   "ko": "Hiroto Saito",
+   "en": "One Piece · #1108",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1296,
+   "arts": "Hiroto Saito",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 258413,
+    "u": "https://www.sakugabooru.com/data/27d1c2b395d47efb1f35516a93e7dcf1.mp4"
+   }
+  },
+  {
+   "id": "aop-254162",
+   "ko": "Hayato Kurosaki, Takahiro Watabe",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1295,
+   "arts": "Unknown, Hayato Kurosaki, Takahiro Watabe",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 254162,
+    "u": "https://www.sakugabooru.com/data/a88bc1d0ae0438ee04a6f5905e0c3e8e.mp4"
+   }
+  },
+  {
+   "id": "aop-257084",
+   "ko": "Riki Miura, Shoutarou Ban",
+   "en": "One Piece · #1105",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1291,
+   "arts": "Unknown, Riki Miura, Shoutarou Ban",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257084,
+    "u": "https://www.sakugabooru.com/data/60c15e6a5e72510712335d99bf56c1a1.mp4"
+   }
+  },
+  {
+   "id": "aop-115418",
+   "ko": "Shuu Sugita",
+   "en": "One Piece · #0925",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1273,
+   "arts": "Shuu Sugita",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 115418,
+    "u": "https://www.sakugabooru.com/data/2c9e2c79d201f789a8ee6df4a1d5f2fa.mp4"
+   }
+  },
+  {
+   "id": "aop-138813",
+   "ko": "Junwen Tan, Yong-ce Tu",
+   "en": "One Piece · #0953",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1269,
+   "arts": "Junwen Tan, Yong-ce Tu",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 138813,
+    "u": "https://www.sakugabooru.com/data/d7da1bdba99cf81e8fab0c3c1d4a836d.mp4"
+   }
+  },
+  {
+   "id": "aop-108353",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0915",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1262,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 108353,
+    "u": "https://www.sakugabooru.com/data/d1a64a0ffa169a39c3f02d6ae60729b3.mp4"
+   }
+  },
+  {
+   "id": "aop-132687",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0611",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1262,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "연기"
+   ],
+   "sk": {
+    "p": 132687,
+    "u": "https://www.sakugabooru.com/data/a54c5c580557af77986d4d2ba4b318b1.mp4"
+   }
+  },
+  {
+   "id": "aop-262931",
+   "ko": "Shoutarou Ban",
+   "en": "One Piece · #1115",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1261,
+   "arts": "Shoutarou Ban",
+   "fx": [
+    "번개",
+    "얼음",
+    "연기",
+    "바람",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 262931,
+    "u": "https://www.sakugabooru.com/data/fab97aa0116b41e254d7c38842a2ba7a.mp4"
+   }
+  },
+  {
+   "id": "aop-213016",
+   "ko": "Masami Mori, Zhiguang Liu",
+   "en": "One Piece · #1045 (Assistant",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1261,
+   "arts": "Masami Mori, Zhiguang Liu",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213016,
+    "u": "https://www.sakugabooru.com/data/bfd8b5d084eb25d56443f5a4c1e5fd5a.mp4"
+   }
+  },
+  {
+   "id": "aop-234517",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1072",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1258,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 234517,
+    "u": "https://www.sakugabooru.com/data/88e8d3ddfbeada9263abb79b2f37f2eb.mp4"
+   }
+  },
+  {
+   "id": "aop-262965",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1115",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1231,
+   "arts": "Yen Bm",
+   "fx": [
+    "번개",
+    "얼음",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 262965,
+    "u": "https://www.sakugabooru.com/data/167b06544d25216e1227ef1e04e0cbb0.mp4"
+   }
+  },
+  {
+   "id": "aop-107362",
+   "ko": "Tetsuro Niregi",
+   "en": "One Piece · #0913",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1225,
+   "arts": "Tetsuro Niregi",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "빔",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 107362,
+    "u": "https://www.sakugabooru.com/data/9c000a819c107a6d9992dfed9098d70d.mp4"
+   }
+  },
+  {
+   "id": "aop-255444",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1101",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1206,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 255444,
+    "u": "https://www.sakugabooru.com/data/dd3abee5209d19fe638b3d1979c2598d.mp4"
+   }
+  },
+  {
+   "id": "aop-256483",
+   "ko": "Namaita",
+   "en": "One Piece · #1103",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1205,
+   "arts": "Namaita",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 256483,
+    "u": "https://www.sakugabooru.com/data/c7da4f10567b0e5fe168e04117e4509e.mp4"
+   }
+  },
+  {
+   "id": "aop-38057",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece: Episode of East Blue",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of East Blue",
+   "role": "",
+   "ver": "",
+   "score": 1192,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 38057,
+    "u": "https://www.sakugabooru.com/data/fad6ac01d4bd1cfd861ec2bb1b241d52.mp4"
+   }
+  },
+  {
+   "id": "aop-234485",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1072",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1188,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "불",
+    "물·액체",
+    "바람",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 234485,
+    "u": "https://www.sakugabooru.com/data/c43d03bd4c6bd6a651aecbec2dc9d526.mp4"
+   }
+  },
+  {
+   "id": "aop-310541",
+   "ko": "Yuya Takahashi",
+   "en": "One Piece: Stampede · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Stampede",
+   "role": "",
+   "ver": "",
+   "score": 1185,
+   "arts": "Yuya Takahashi",
+   "fx": [
+    "불",
+    "물·액체",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 310541,
+    "u": "https://www.sakugabooru.com/data/d8d5c20a1fab969fe83f82365aee352b.mp4"
+   }
+  },
+  {
+   "id": "aop-215249",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · NCOP18",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1178,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "불",
+    "번개",
+    "얼음",
+    "연기",
+    "바람",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 215249,
+    "u": "https://www.sakugabooru.com/data/fd2c449801e903431f445834e4bd5909.mp4"
+   }
+  },
+  {
+   "id": "aop-233913",
+   "ko": "Fasto",
+   "en": "One Piece · #1071",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1177,
+   "arts": "Fasto",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 233913,
+    "u": "https://www.sakugabooru.com/data/7ec480049367a150b86719ca2741405b.mp4"
+   }
+  },
+  {
+   "id": "aop-219464",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1051",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1176,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 219464,
+    "u": "https://www.sakugabooru.com/data/0a4c9fe30a3d46f5540a834f53384d07.mp4"
+   }
+  },
+  {
+   "id": "aop-176574",
+   "ko": "Unknown",
+   "en": "One Piece · #1005",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1166,
+   "arts": "Unknown",
+   "fx": [
+    "물·액체",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 176574,
+    "u": "https://www.sakugabooru.com/data/79bad8004c7d2898428cad79ede411c7.mp4"
+   }
+  },
+  {
+   "id": "aop-45001",
+   "ko": "Kenji Kuroyanagi",
+   "en": "One Piece · #0468",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1160,
+   "arts": "Kenji Kuroyanagi",
+   "fx": [
+    "얼음",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 45001,
+    "u": "https://www.sakugabooru.com/data/2b1b6fc1600cd3f2625a95d3deef84ec.mp4"
+   }
+  },
+  {
+   "id": "aop-122210",
+   "ko": "Katsumi Ishizuka, Yong-ce Tu",
+   "en": "One Piece · #0867",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1156,
+   "arts": "Katsumi Ishizuka, Yong-ce Tu",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 122210,
+    "u": "https://www.sakugabooru.com/data/9356a78aa4056f83787de6981c0eadcf.mp4"
+   }
+  },
+  {
+   "id": "aop-174448",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1004",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1152,
+   "arts": "Yen Bm",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 174448,
+    "u": "https://www.sakugabooru.com/data/c321fa506b31a28611c4918f341788df.mp4"
+   }
+  },
+  {
+   "id": "aop-255443",
+   "ko": "Mehdi Aouichaoui",
+   "en": "One Piece · #1101",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1150,
+   "arts": "Mehdi Aouichaoui",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255443,
+    "u": "https://www.sakugabooru.com/data/8185b977f38c386be49237c20caf3f91.mp4"
+   }
+  },
+  {
+   "id": "aop-262935",
+   "ko": "Shin Kashiwaguma",
+   "en": "One Piece · #1115",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1145,
+   "arts": "Shin Kashiwaguma",
+   "fx": [
+    "번개",
+    "얼음",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 262935,
+    "u": "https://www.sakugabooru.com/data/5d1947c0111cf9eeda97c2ffdc6eca35.mp4"
+   }
+  },
+  {
+   "id": "aop-191204",
+   "ko": "Aaron Rodriguez, Kazooma 외 1명",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1112,
+   "arts": "Aaron Rodriguez, Kazooma, Wang Run Ze",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 191204,
+    "u": "https://www.sakugabooru.com/data/519118b69b341ade39c1f9723c28d305.mp4"
+   }
+  },
+  {
+   "id": "aop-191192",
+   "ko": "Jordan Rear",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1094,
+   "arts": "Jordan Rear",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 191192,
+    "u": "https://www.sakugabooru.com/data/3b63ef7f542957f2b941026023af332a.mp4"
+   }
+  },
+  {
+   "id": "aop-262938",
+   "ko": "Yuu Yoshiyama",
+   "en": "One Piece · #1115",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1092,
+   "arts": "Yuu Yoshiyama",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 262938,
+    "u": "https://www.sakugabooru.com/data/fc8e2694e5c4788f8de13d24689cca33.mp4"
+   }
+  },
+  {
+   "id": "aop-21936",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0273",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1079,
+   "arts": "Unknown, Katsumi Ishizuka",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 21936,
+    "u": "https://www.sakugabooru.com/data/78698f740beff5d6809e5d34cc44e8c8.mp4"
+   }
+  },
+  {
+   "id": "aop-260407",
+   "ko": "Kabukyuu, Masami Mori 외 1명",
+   "en": "One Piece · #1111",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1076,
+   "arts": "Kabukyuu, Masami Mori, Yukiya Ataka",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 260407,
+    "u": "https://www.sakugabooru.com/data/34a36068517e99947a8e335b9af447cb.mp4"
+   }
+  },
+  {
+   "id": "aop-215007",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0192",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1067,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215007,
+    "u": "https://www.sakugabooru.com/data/b8304b0fb91669d5223823262b84076f.mp4"
+   }
+  },
+  {
+   "id": "aop-228595",
+   "ko": "Isuta Meister",
+   "en": "One Piece · #1062",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1059,
+   "arts": "Isuta Meister",
+   "fx": [
+    "불",
+    "번개",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228595,
+    "u": "https://www.sakugabooru.com/data/e2a0bb3b7386f85438b622ba9fbce1b8.mp4"
+   }
+  },
+  {
+   "id": "aop-310557",
+   "ko": "Akihiro Ota",
+   "en": "One Piece: Stampede · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Stampede",
+   "role": "",
+   "ver": "",
+   "score": 1056,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 310557,
+    "u": "https://www.sakugabooru.com/data/b623719234b6a201eb14eb87b23d28c8.mp4"
+   }
+  },
+  {
+   "id": "aop-282125",
+   "ko": "Shin Kashiwaguma, Yuki Hayashi",
+   "en": "One Piece · #1128",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1056,
+   "arts": "Shin Kashiwaguma, Yuki Hayashi",
+   "fx": [
+    "불",
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 282125,
+    "u": "https://www.sakugabooru.com/data/274366e6a163168a0d0b3b985db3a8f0.mp4"
+   }
+  },
+  {
+   "id": "aop-267324",
+   "ko": "Jonghyun Jungboix, Jose Rebolledo 외 2명",
+   "en": "One Piece · #1121",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1039,
+   "arts": "Jonghyun Jungboix, Jose Rebolledo, Li Cree, Ronan Facchini",
+   "fx": [
+    "번개",
+    "얼음",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 267324,
+    "u": "https://www.sakugabooru.com/data/19fb701d97925973d545287a8b55f01f.mp4"
+   }
+  },
+  {
+   "id": "aop-231376",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1067",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1038,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 231376,
+    "u": "https://www.sakugabooru.com/data/b5231da007f692c4b1669fb0510610dc.mp4"
+   }
+  },
+  {
+   "id": "aop-200085",
+   "ko": "Tt Taniel, Yen Bm 외 1명",
+   "en": "One Piece · #1027",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1035,
+   "arts": "Unknown, Tt Taniel, Yen Bm, Yoshihiko Umakoshi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 200085,
+    "u": "https://www.sakugabooru.com/data/c61b2384264adcee773aed9f825d723e.mp4"
+   }
+  },
+  {
+   "id": "aop-265410",
+   "ko": "Naoki Yoshibe",
+   "en": "One Piece 3d2y · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece 3d2y",
+   "role": "",
+   "ver": "",
+   "score": 1024,
+   "arts": "Naoki Yoshibe",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 265410,
+    "u": "https://www.sakugabooru.com/data/23a9cb3c5eb93cadbe049b799ccda367.mp4"
+   }
+  },
+  {
+   "id": "aop-259239",
+   "ko": "Unknown",
+   "en": "One Piece · #1109",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1021,
+   "arts": "Unknown",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 259239,
+    "u": "https://www.sakugabooru.com/data/08cc5f64e7d50abb88654e3ceab1de1f.mp4"
+   }
+  },
+  {
+   "id": "aop-213951",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0474",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1015,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "얼음",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213951,
+    "u": "https://www.sakugabooru.com/data/4caa03bd4aaa77a56134d74b73d17a2b.mp4"
+   }
+  },
+  {
+   "id": "aop-148875",
+   "ko": "Junwen Tan, Yong-ce Tu",
+   "en": "One Piece · #0966",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1011,
+   "arts": "Junwen Tan, Yong-ce Tu",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 148875,
+    "u": "https://www.sakugabooru.com/data/5ce3af7a46b34bf3514c4a436aa49c3b.mp4"
+   }
+  },
+  {
+   "id": "aop-291683",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1144",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 1010,
+   "arts": "Yen Bm",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 291683,
+    "u": "https://www.sakugabooru.com/data/025bfec7eda476981b9a93a3ee8bc2fe.mp4"
+   }
+  },
+  {
+   "id": "aop-237262",
+   "ko": "Masahiro Kitazaki, Toshiyuki Sato",
+   "en": "One Piece · #1076",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 997,
+   "arts": "Masahiro Kitazaki, Toshiyuki Sato",
+   "fx": [
+    "불",
+    "빔",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 237262,
+    "u": "https://www.sakugabooru.com/data/fe85437f05f18dc49ab5ad8c03112ece.mp4"
+   }
+  },
+  {
+   "id": "aop-215006",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0126",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 996,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "번개",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215006,
+    "u": "https://www.sakugabooru.com/data/09ede2d853c0209d46462ebafe3fe6b6.mp4"
+   }
+  },
+  {
+   "id": "aop-280173",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1125",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 995,
+   "arts": "Yen Bm",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 280173,
+    "u": "https://www.sakugabooru.com/data/969d7a330ef0630b8020b831426d508d.mp4"
+   }
+  },
+  {
+   "id": "aop-204503",
+   "ko": "Henry Thurlow, Ryosuke Tanaka",
+   "en": "One Piece · #1033",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 994,
+   "arts": "Henry Thurlow, Ryosuke Tanaka",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204503,
+    "u": "https://www.sakugabooru.com/data/66aae45adfccbdccd1067f1c8817d784.mp4"
+   }
+  },
+  {
+   "id": "aop-178529",
+   "ko": "Naoki Tate",
+   "en": "One Piece: Episode of Alabasta · One Piece Movie #8 S",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of Alabasta",
+   "role": "",
+   "ver": "",
+   "score": 989,
+   "arts": "Naoki Tate",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 178529,
+    "u": "https://www.sakugabooru.com/data/d22db8c576c61b2ada5fca1fb9cdc23f.mp4"
+   }
+  },
+  {
+   "id": "aop-232677",
+   "ko": "Luana Nguyen, Vincent Chansard",
+   "en": "One Piece · One Piece Day 2023",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 989,
+   "arts": "Luana Nguyen, Vincent Chansard",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "스파크",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 232677,
+    "u": "https://www.sakugabooru.com/data/da8f0ec955a262dab73c7a7ad9f6def7.mp4"
+   }
+  },
+  {
+   "id": "aop-69798",
+   "ko": "Yoshikazu Tomita",
+   "en": "One Piece · #0870",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 982,
+   "arts": "Yoshikazu Tomita",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 69798,
+    "u": "https://www.sakugabooru.com/data/ea0f75ef0eacba41907954d8e23d579c.mp4"
+   }
+  },
+  {
+   "id": "aop-213010",
+   "ko": "Vincent Chansard",
+   "en": "One Piece · #1045",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 978,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213010,
+    "u": "https://www.sakugabooru.com/data/bfa305e3e9715513f87c91e01bec5aee.mp4"
+   }
+  },
+  {
+   "id": "aop-302071",
+   "ko": "Tatsuzou Nishita",
+   "en": "One Piece: Episode of Chopper · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of Chopper",
+   "role": "",
+   "ver": "",
+   "score": 977,
+   "arts": "Tatsuzou Nishita",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302071,
+    "u": "https://www.sakugabooru.com/data/c347cf69534a2ce2c1b8ee48ad28f43a.mp4"
+   }
+  },
+  {
+   "id": "aop-21394",
+   "ko": "Sushio",
+   "en": "One Piece Film: Strong World",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film: Strong World",
+   "role": "",
+   "ver": "",
+   "score": 976,
+   "arts": "Sushio",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 21394,
+    "u": "https://www.sakugabooru.com/data/e99b4114d5724cf217c0e71f36532f27.mp4"
+   }
+  },
+  {
+   "id": "aop-259242",
+   "ko": "Unknown",
+   "en": "One Piece · #1109",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 973,
+   "arts": "Unknown",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 259242,
+    "u": "https://www.sakugabooru.com/data/092a19917a0bd73f5d9b1454b4211b05.mp4"
+   }
+  },
+  {
+   "id": "aop-208596",
+   "ko": "Junwen Tan",
+   "en": "One Piece · #0933",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 969,
+   "arts": "Junwen Tan",
+   "fx": [
+    "번개",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208596,
+    "u": "https://www.sakugabooru.com/data/13541e83a868f6fec4a791c203bdd2f9.mp4"
+   }
+  },
+  {
+   "id": "aop-198870",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1026",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 961,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 198870,
+    "u": "https://www.sakugabooru.com/data/18fc5d84ee140f15bd3599b0d478bcb3.mp4"
+   }
+  },
+  {
+   "id": "aop-38054",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece: Episode of East Blue",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of East Blue",
+   "role": "",
+   "ver": "",
+   "score": 960,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 38054,
+    "u": "https://www.sakugabooru.com/data/00efccb34f1421977e3ffa3313cbd9f2.mp4"
+   }
+  },
+  {
+   "id": "aop-213954",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0710",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 959,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213954,
+    "u": "https://www.sakugabooru.com/data/f4315f86402b044c3a44147f5360b087.mp4"
+   }
+  },
+  {
+   "id": "aop-227408",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1061",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 952,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 227408,
+    "u": "https://www.sakugabooru.com/data/8095e13cd9119c4fbdd7edb6b4af17e8.mp4"
+   }
+  },
+  {
+   "id": "aop-180806",
+   "ko": "Hiroyuki Aoyama, Takashi Hashimoto",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 940,
+   "arts": "Hiroyuki Aoyama, Takashi Hashimoto",
+   "fx": [
+    "폭발",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 180806,
+    "u": "https://www.sakugabooru.com/data/e1ddb65ad2b7b0595ad66e18bbd735f1.mp4"
+   }
+  },
+  {
+   "id": "aop-191184",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 933,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 191184,
+    "u": "https://www.sakugabooru.com/data/765c9d20eae6a5f97eb6e9f2d0c1f802.mp4"
+   }
+  },
+  {
+   "id": "aop-254152",
+   "ko": "Shunsuke Aoki",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 931,
+   "arts": "Shunsuke Aoki",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254152,
+    "u": "https://www.sakugabooru.com/data/7db76ddb7b3f99c6e6563398fdb8444c.mp4"
+   }
+  },
+  {
+   "id": "aop-219137",
+   "ko": "Yoshihiko Umakoshi",
+   "en": "One Piece Film: Strong World · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film: Strong World",
+   "role": "",
+   "ver": "",
+   "score": 931,
+   "arts": "Yoshihiko Umakoshi",
+   "fx": [
+    "번개",
+    "연기",
+    "파편",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 219137,
+    "u": "https://www.sakugabooru.com/data/06b14f7516e6e18ee506f94d70a6296e.mp4"
+   }
+  },
+  {
+   "id": "aop-218433",
+   "ko": "Sushio",
+   "en": "One Piece: Clockwork Island Adventure · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Clockwork Island Adven…",
+   "role": "",
+   "ver": "",
+   "score": 930,
+   "arts": "Sushio",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 218433,
+    "u": "https://www.sakugabooru.com/data/207b9818426b5309e434f268acb831da.mp4"
+   }
+  },
+  {
+   "id": "aop-231167",
+   "ko": "Henry Thurlow, Masahiro Kitazaki",
+   "en": "One Piece · #1066",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 925,
+   "arts": "Henry Thurlow, Masahiro Kitazaki",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 231167,
+    "u": "https://www.sakugabooru.com/data/0b09f3160fc28687b5610e77e040c8b3.mp4"
+   }
+  },
+  {
+   "id": "aop-228611",
+   "ko": "Toranosuke Hori",
+   "en": "One Piece · #1062",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 924,
+   "arts": "Toranosuke Hori",
+   "fx": [
+    "불",
+    "번개",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228611,
+    "u": "https://www.sakugabooru.com/data/cf9a81a510310a5adcdf3bca8593f3c8.mp4"
+   }
+  },
+  {
+   "id": "aop-271847",
+   "ko": "Hisashi Mori",
+   "en": "One Piece Film: Z · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film: Z",
+   "role": "",
+   "ver": "",
+   "score": 922,
+   "arts": "Hisashi Mori",
+   "fx": [
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 271847,
+    "u": "https://www.sakugabooru.com/data/2d0e6c546f4c93d42ac19622b40c33f2.mp4"
+   }
+  },
+  {
+   "id": "aop-245180",
+   "ko": "Yoshihiko Umakoshi",
+   "en": "One Piece Defeat Him the Pirate Ganzack",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Defeat Him the Pirate G…",
+   "role": "",
+   "ver": "",
+   "score": 922,
+   "arts": "Yoshihiko Umakoshi",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 245180,
+    "u": "https://www.sakugabooru.com/data/4cc84e201d06fa81261709b7433f8fd6.mp4"
+   }
+  },
+  {
+   "id": "aop-249004",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1093",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 916,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "번개",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 249004,
+    "u": "https://www.sakugabooru.com/data/249de8629e311c7d8e4899153b7ad7bf.mp4"
+   }
+  },
+  {
+   "id": "aop-228641",
+   "ko": "Ruko",
+   "en": "One Piece · #1062",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 909,
+   "arts": "Ruko",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228641,
+    "u": "https://www.sakugabooru.com/data/20de6225ea29bc62314c2ea4760bc5b2.mp4"
+   }
+  },
+  {
+   "id": "aop-225123",
+   "ko": "Yen Bm",
+   "en": "One Piece · #1057",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 888,
+   "arts": "Yen Bm",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 225123,
+    "u": "https://www.sakugabooru.com/data/d38dc17b8711be0a8293ee8bbb68abdf.mp4"
+   }
+  },
+  {
+   "id": "aop-318852",
+   "ko": "Ryo Onishi",
+   "en": "One Piece Episode of Sabo",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Episode of Sabo",
+   "role": "",
+   "ver": "",
+   "score": 885,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 318852,
+    "u": "https://www.sakugabooru.com/data/7a6f522acb3b2a97456514b89e0d0f57.mp4"
+   }
+  },
+  {
+   "id": "aop-247775",
+   "ko": "Anikari",
+   "en": "One Piece · #1092",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 885,
+   "arts": "Anikari",
+   "fx": [
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247775,
+    "u": "https://www.sakugabooru.com/data/808599f69961d59f2f2de44bc92d5b2c.mp4"
+   }
+  },
+  {
+   "id": "aop-282118",
+   "ko": "Fasto, Masami Mori",
+   "en": "One Piece · #1128",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 884,
+   "arts": "Unknown, Fasto, Masami Mori",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 282118,
+    "u": "https://www.sakugabooru.com/data/b6b89d956e4ba735555884bafc790ccf.mp4"
+   }
+  },
+  {
+   "id": "aop-254139",
+   "ko": "Toranosuke Hori",
+   "en": "One Piece · #1100",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 883,
+   "arts": "Toranosuke Hori",
+   "fx": [
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 254139,
+    "u": "https://www.sakugabooru.com/data/242126b1a3c5f1d056c2e2ef7d916d08.mp4"
+   }
+  },
+  {
+   "id": "aop-219086",
+   "ko": "Yuki Hayashi",
+   "en": "One Piece Film: Strong World · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film: Strong World",
+   "role": "",
+   "ver": "",
+   "score": 882,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 219086,
+    "u": "https://www.sakugabooru.com/data/3d536f3ba8dd7cf18c31558b3268ae4f.mp4"
+   }
+  },
+  {
+   "id": "aop-27741",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0367",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 880,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "연기",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 27741,
+    "u": "https://www.sakugabooru.com/data/ce2cbd46e3abb6f4adee8a14a9b5f190.mp4"
+   }
+  },
+  {
+   "id": "aop-281447",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1127",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 879,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 281447,
+    "u": "https://www.sakugabooru.com/data/6dcdb4aed3f7e2eab84d81cc2a32b020.mp4"
+   }
+  },
+  {
+   "id": "aop-171761",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1000",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 879,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "번개",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 171761,
+    "u": "https://www.sakugabooru.com/data/5a56e66fdb7f557c7cbc25b06296123e.mp4"
+   }
+  },
+  {
+   "id": "aop-232681",
+   "ko": "Yen Bm",
+   "en": "One Piece · One Piece Day 2023",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 876,
+   "arts": "Yen Bm",
+   "fx": [
+    "불",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 232681,
+    "u": "https://www.sakugabooru.com/data/62acbe7535db7ebc70e86373b0880471.mp4"
+   }
+  },
+  {
+   "id": "aop-167579",
+   "ko": "Junwen Tan",
+   "en": "One Piece · #0995",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 875,
+   "arts": "Junwen Tan",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 167579,
+    "u": "https://www.sakugabooru.com/data/247a7a365c388aa45697ed2b54573131.mp4"
+   }
+  },
+  {
+   "id": "aop-179768",
+   "ko": "Junwen Tan",
+   "en": "One Piece · #1010",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 873,
+   "arts": "Junwen Tan",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 179768,
+    "u": "https://www.sakugabooru.com/data/c914756f0d1752b28cad34e7713b8369.mp4"
+   }
+  },
+  {
+   "id": "aop-157336",
+   "ko": "Sute",
+   "en": "One Piece · #0978",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 873,
+   "arts": "Sute",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 157336,
+    "u": "https://www.sakugabooru.com/data/cd9a0b9ff1bc5012ba1bc99cde5b3dbc.mp4"
+   }
+  },
+  {
+   "id": "aop-262964",
+   "ko": "Momofuji",
+   "en": "One Piece · #1115",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 872,
+   "arts": "Momofuji",
+   "fx": [
+    "번개",
+    "얼음",
+    "연기",
+    "바람"
+   ],
+   "sk": {
+    "p": 262964,
+    "u": "https://www.sakugabooru.com/data/5a6f540acef386f2d580dfb119de38ec.mp4"
+   }
+  },
+  {
+   "id": "aop-234981",
+   "ko": "Ekasnwang, Ihabo Azzamo 외 3명",
+   "en": "One Piece · #1072",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 869,
+   "arts": "Unknown, Ekasnwang, Ihabo Azzamo, Jinwei Lin, Jonghyun Jungboix, Yi Pan",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 234981,
+    "u": "https://www.sakugabooru.com/data/a65aa928bc422ad164fe0b7a6de6a61d.mp4"
+   }
+  },
+  {
+   "id": "aop-256784",
+   "ko": "Hoodieboi, Tatsuya Miki",
+   "en": "One Piece · #1104",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 867,
+   "arts": "Hoodieboi, Tatsuya Miki",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 256784,
+    "u": "https://www.sakugabooru.com/data/9023dcd8b3ffc3e9f9a9d2b488f1f469.mp4"
+   }
+  },
+  {
+   "id": "aop-265413",
+   "ko": "Takashi Kojima, Yuuichi Hamano",
+   "en": "One Piece 3d2y · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece 3d2y",
+   "role": "",
+   "ver": "",
+   "score": 867,
+   "arts": "Takashi Kojima, Yuuichi Hamano",
+   "fx": [
+    "불",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 265413,
+    "u": "https://www.sakugabooru.com/data/1cbdf6da1831e5fd2bd59af19c7ea6e0.mp4"
+   }
+  },
+  {
+   "id": "aop-281445",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1127",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 867,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 281445,
+    "u": "https://www.sakugabooru.com/data/78eb5135caae21b7440b54ceb8bc45dd.mp4"
+   }
+  },
+  {
+   "id": "aop-69797",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0870",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 863,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 69797,
+    "u": "https://www.sakugabooru.com/data/368ec7b0a273939b1453ded6a117ae7d.mp4"
+   }
+  },
+  {
+   "id": "aop-204504",
+   "ko": "Yuugen Rb",
+   "en": "One Piece · #1033",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 860,
+   "arts": "Yuugen Rb",
+   "fx": [
+    "번개",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204504,
+    "u": "https://www.sakugabooru.com/data/638a0a12eff95e72eec19cc387d6a929.mp4"
+   }
+  },
+  {
+   "id": "aop-85481",
+   "ko": "Naoki Tate",
+   "en": "One Piece · #0261",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 859,
+   "arts": "Naoki Tate",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 85481,
+    "u": "https://www.sakugabooru.com/data/87c7a4d42a9c6282020d9ae2bee47b55.mp4"
+   }
+  },
+  {
+   "id": "aop-267326",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1121",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 853,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 267326,
+    "u": "https://www.sakugabooru.com/data/454cb563d1b691a2c8a7819381c77a04.mp4"
+   }
+  },
+  {
+   "id": "aop-268150",
+   "ko": "Jack-amin Ibrahim, Masaya Hasegawa 외 1명",
+   "en": "Fan Letter",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fan Letter",
+   "role": "",
+   "ver": "",
+   "score": 849,
+   "arts": "Jack-amin Ibrahim, Masaya Hasegawa, Shun Miyakawa",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 268150,
+    "u": "https://www.sakugabooru.com/data/14049537d827160af86b41117e1ad588.mp4"
+   }
+  },
+  {
+   "id": "aop-285548",
+   "ko": "Hironori Tanaka, Soichiro Matsuda",
+   "en": "One Piece: Episode of Alabasta",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of Alabasta",
+   "role": "",
+   "ver": "",
+   "score": 848,
+   "arts": "Hironori Tanaka, Soichiro Matsuda",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 285548,
+    "u": "https://www.sakugabooru.com/data/438d29896191e221031793bd88aae11b.mp4"
+   }
+  },
+  {
+   "id": "aop-257086",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1105",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 841,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 257086,
+    "u": "https://www.sakugabooru.com/data/79b1408ac0c44d6d719a6bd509e5c733.mp4"
+   }
+  },
+  {
+   "id": "aop-38055",
+   "ko": "Kazuhiro Ota",
+   "en": "One Piece: Episode of East Blue",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of East Blue",
+   "role": "",
+   "ver": "",
+   "score": 840,
+   "arts": "Kazuhiro Ota",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 38055,
+    "u": "https://www.sakugabooru.com/data/bc19e5ab6234daf30f9de5910afcf8fc.mp4"
+   }
+  },
+  {
+   "id": "aop-80165",
+   "ko": "Naoki Tate",
+   "en": "One Piece · #0369",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 835,
+   "arts": "Naoki Tate",
+   "fx": [
+    "빔",
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 80165,
+    "u": "https://www.sakugabooru.com/data/befef77bba857e8d503a549c47332b0a.mp4"
+   }
+  },
+  {
+   "id": "aop-142121",
+   "ko": "Misozune",
+   "en": "One Piece · #0914",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 835,
+   "arts": "Misozune",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 142121,
+    "u": "https://www.sakugabooru.com/data/fe05e2a8d099a1bcf1062c450946c40b.mp4"
+   }
+  },
+  {
+   "id": "aop-191271",
+   "ko": "Kamille Areopagita, Kevin Areopagita",
+   "en": "One Piece · #1017",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 833,
+   "arts": "Kamille Areopagita, Kevin Areopagita",
+   "fx": [
+    "번개",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 191271,
+    "u": "https://www.sakugabooru.com/data/5f28a8cbf58d2a5631f365b55bc5cd34.mp4"
+   }
+  },
+  {
+   "id": "aop-260410",
+   "ko": "Toranosuke Hori",
+   "en": "One Piece · #1111",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 833,
+   "arts": "Toranosuke Hori",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 260410,
+    "u": "https://www.sakugabooru.com/data/0aeffdb42bee37b6462c116fdbc34c54.mp4"
+   }
+  },
+  {
+   "id": "aop-21741",
+   "ko": "Naohiro Shintani",
+   "en": "One Piece 3d2y",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece 3d2y",
+   "role": "",
+   "ver": "",
+   "score": 829,
+   "arts": "Naohiro Shintani",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 21741,
+    "u": "https://www.sakugabooru.com/data/9d2ce8feed640932e853ab27883da7d8.mp4"
+   }
+  },
+  {
+   "id": "aop-128180",
+   "ko": "Midori Uchiyama, Tetsuro Niregi",
+   "en": "One Piece · #0934",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 828,
+   "arts": "Midori Uchiyama, Tetsuro Niregi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 128180,
+    "u": "https://www.sakugabooru.com/data/50a95f739dd1f9d1188c7740e122994a.mp4"
+   }
+  },
+  {
+   "id": "aop-157339",
+   "ko": "Akira Matsui",
+   "en": "One Piece · #0978",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 828,
+   "arts": "Akira Matsui",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 157339,
+    "u": "https://www.sakugabooru.com/data/f1ea531d6fe2374ce136edf6983202b0.mp4"
+   }
+  },
+  {
+   "id": "aop-108346",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0915",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 824,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 108346,
+    "u": "https://www.sakugabooru.com/data/5d64b5b6f1b3ffff059b3752eafaca06.mp4"
+   }
+  },
+  {
+   "id": "aop-18846",
+   "ko": "Katsumi Ishizuka",
+   "en": "One Piece · #0616",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 823,
+   "arts": "Katsumi Ishizuka",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 18846,
+    "u": "https://www.sakugabooru.com/data/6877af1bc6aa4a20edd18e42e6e0a1ec.mp4"
+   }
+  },
+  {
+   "id": "aop-249000",
+   "ko": "Shoutarou Ban",
+   "en": "One Piece · #1093",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 822,
+   "arts": "Shoutarou Ban",
+   "fx": [
+    "번개",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 249000,
+    "u": "https://www.sakugabooru.com/data/4de51f0bf1cefa162bba13ed56c4c331.mp4"
+   }
+  },
+  {
+   "id": "aop-27729",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0699",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 822,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "연기",
+    "바람",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 27729,
+    "u": "https://www.sakugabooru.com/data/c0a8ee0b5c0db1f9b4aa00a9538083ff.mp4"
+   }
+  },
+  {
+   "id": "aop-292430",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0972",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 819,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 292430,
+    "u": "https://www.sakugabooru.com/data/796b6b0b4f27c66aea6d3db40f533f20.mp4"
+   }
+  },
+  {
+   "id": "aop-256787",
+   "ko": "Zhiguang Liu",
+   "en": "One Piece · #1104",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 816,
+   "arts": "Zhiguang Liu",
+   "fx": [
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 256787,
+    "u": "https://www.sakugabooru.com/data/11adc9d9edccee7cb2131c198e464c9f.mp4"
+   }
+  },
+  {
+   "id": "aop-302072",
+   "ko": "Yuki Hayashi",
+   "en": "One Piece: Episode of Chopper · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Episode of Chopper",
+   "role": "",
+   "ver": "",
+   "score": 808,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "불",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302072,
+    "u": "https://www.sakugabooru.com/data/95fcac5237e25dbb1fea53d3712bf2a8.mp4"
+   }
+  },
+  {
+   "id": "aop-278887",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0946",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 804,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 278887,
+    "u": "https://www.sakugabooru.com/data/36c3d67f4328b34873b7197bd835c458.mp4"
+   }
+  },
+  {
+   "id": "aop-310554",
+   "ko": "Ryo Onishi",
+   "en": "One Piece: Stampede · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Stampede",
+   "role": "",
+   "ver": "",
+   "score": 803,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 310554,
+    "u": "https://www.sakugabooru.com/data/c35ed69274efbdf14784dc96a8e5880b.mp4"
+   }
+  },
+  {
+   "id": "aop-278882",
+   "ko": "Junwen Tan",
+   "en": "One Piece · #0946",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 798,
+   "arts": "Junwen Tan",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 278882,
+    "u": "https://www.sakugabooru.com/data/3bf516289a4500840d98957d5e5cfd5f.mp4"
+   }
+  },
+  {
+   "id": "aop-22003",
+   "ko": "Ryo Onishi",
+   "en": "One Piece · #0373",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 797,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 22003,
+    "u": "https://www.sakugabooru.com/data/ef87671e2b2efdd15f765a66239a03b5.mp4"
+   }
+  },
+  {
+   "id": "aop-220335",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1052",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 795,
+   "arts": "Unknown, Yong-ce Tu",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 220335,
+    "u": "https://www.sakugabooru.com/data/2404b6b72626f050de7b9efb4111cd87.mp4"
+   }
+  },
+  {
+   "id": "aop-259925",
+   "ko": "Henry Thurlow",
+   "en": "One Piece · #1110",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 792,
+   "arts": "Henry Thurlow",
+   "fx": [
+    "불",
+    "빔",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 259925,
+    "u": "https://www.sakugabooru.com/data/c0a8daec4a741e00a2eb4e30d9a57dc9.mp4"
+   }
+  },
+  {
+   "id": "aop-51229",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0553",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 792,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "물·액체",
+    "연기"
+   ],
+   "sk": {
+    "p": 51229,
+    "u": "https://www.sakugabooru.com/data/d3663f8b9e64daf1c34dfce2b13c3cde.mp4"
+   }
+  },
+  {
+   "id": "aop-265402",
+   "ko": "Naohiro Shintani",
+   "en": "One Piece 3d2y · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece 3d2y",
+   "role": "",
+   "ver": "",
+   "score": 791,
+   "arts": "Naohiro Shintani",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 265402,
+    "u": "https://www.sakugabooru.com/data/44935001ea3ae7b4294bf81bfb681e66.mp4"
+   }
+  },
+  {
+   "id": "aop-243989",
+   "ko": "Takashi Hashimoto, Takashi Kojima 외 1명",
+   "en": "One Piece · NCOP24",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 790,
+   "arts": "Takashi Hashimoto, Takashi Kojima, Yong-ce Tu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "CG"
+   ],
+   "sk": {
+    "p": 243989,
+    "u": "https://www.sakugabooru.com/data/bcad362b892114759a23419d306768b7.mp4"
+   }
+  },
+  {
+   "id": "aop-180751",
+   "ko": "Nobutake Ito",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 788,
+   "arts": "Nobutake Ito",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 180751,
+    "u": "https://www.sakugabooru.com/data/960de26694eb14dbe4a3d874d1bd5db7.mp4"
+   }
+  },
+  {
+   "id": "aop-27730",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #0473",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 786,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 27730,
+    "u": "https://www.sakugabooru.com/data/2293607b4bdb87ea449cd5a6ccd87af9.mp4"
+   }
+  },
+  {
+   "id": "aop-69790",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0870",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 785,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 69790,
+    "u": "https://www.sakugabooru.com/data/849ff3efc2a646dd0be639955110a0e6.mp4"
+   }
+  },
+  {
+   "id": "aop-227413",
+   "ko": "Tomoyuki Takahashi",
+   "en": "One Piece · #1061",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 785,
+   "arts": "Tomoyuki Takahashi",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 227413,
+    "u": "https://www.sakugabooru.com/data/4f011ff3f4a1eae723f3d768a7647f3c.mp4"
+   }
+  },
+  {
+   "id": "aop-237265",
+   "ko": "Chengxi Huang, Jay1jay1jay1",
+   "en": "One Piece · #1076",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 783,
+   "arts": "Unknown, Chengxi Huang, Jay1jay1jay1",
+   "fx": [
+    "번개",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 237265,
+    "u": "https://www.sakugabooru.com/data/2d68de38868190c01538e6ccbf0b2434.mp4"
+   }
+  },
+  {
+   "id": "aop-240320",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1080",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 783,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 240320,
+    "u": "https://www.sakugabooru.com/data/b19841680969655f78caf24980c4b5ec.mp4"
+   }
+  },
+  {
+   "id": "aop-280163",
+   "ko": "Anikari",
+   "en": "One Piece · #1125",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 782,
+   "arts": "Anikari",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 280163,
+    "u": "https://www.sakugabooru.com/data/6b176967cee5f2afac20dcd8924f75ee.mp4"
+   }
+  },
+  {
+   "id": "aop-221114",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1053",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 781,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 221114,
+    "u": "https://www.sakugabooru.com/data/f09d6a8d9f661074f683bf6633ddfe31.mp4"
+   }
+  },
+  {
+   "id": "aop-170395",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0998",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 781,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 170395,
+    "u": "https://www.sakugabooru.com/data/3ae104069eab05506a075f09e06687c4.mp4"
+   }
+  },
+  {
+   "id": "aop-177449",
+   "ko": "Dorian Coulon",
+   "en": "One Piece · #1006",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 777,
+   "arts": "Dorian Coulon",
+   "fx": [
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 177449,
+    "u": "https://www.sakugabooru.com/data/206b89f1adc68d136fe0fc407e0636ee.mp4"
+   }
+  },
+  {
+   "id": "aop-265412",
+   "ko": "Keisuke Kojima",
+   "en": "One Piece 3d2y · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece 3d2y",
+   "role": "",
+   "ver": "",
+   "score": 776,
+   "arts": "Keisuke Kojima",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 265412,
+    "u": "https://www.sakugabooru.com/data/d699d2c1b370c6e5f24654d5f8e662bf.mp4"
+   }
+  },
+  {
+   "id": "aop-237238",
+   "ko": "Shuhei Yasuda",
+   "en": "One Piece · #1076",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 774,
+   "arts": "Shuhei Yasuda",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 237238,
+    "u": "https://www.sakugabooru.com/data/2c0abf47b0ccb0166c0cd2d1983cca22.mp4"
+   }
+  },
+  {
+   "id": "aop-256788",
+   "ko": "Yoshikazu Tomita",
+   "en": "One Piece · #1104",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 773,
+   "arts": "Yoshikazu Tomita",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 256788,
+    "u": "https://www.sakugabooru.com/data/004bb143e249d4de5e2c059a32fa5bbd.mp4"
+   }
+  },
+  {
+   "id": "aop-174449",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1004",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 772,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174449,
+    "u": "https://www.sakugabooru.com/data/ed945a0a3d4f60e8759852938229a95d.mp4"
+   }
+  },
+  {
+   "id": "aop-265400",
+   "ko": "Koudai Watanabe",
+   "en": "One Piece 3d2y · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece 3d2y",
+   "role": "",
+   "ver": "",
+   "score": 770,
+   "arts": "Koudai Watanabe",
+   "fx": [
+    "불",
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 265400,
+    "u": "https://www.sakugabooru.com/data/47f0451bc475e93c0e494bb08b519d60.mp4"
+   }
+  },
+  {
+   "id": "aop-262939",
+   "ko": "Shin Kashiwaguma",
+   "en": "One Piece · #1115",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 758,
+   "arts": "Unknown, Shin Kashiwaguma",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 262939,
+    "u": "https://www.sakugabooru.com/data/bb468b55bdf9f041698f7ceb90fbfeb5.mp4"
+   }
+  },
+  {
+   "id": "aop-227462",
+   "ko": "Fasto",
+   "en": "One Piece · #1061",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 753,
+   "arts": "Fasto",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 227462,
+    "u": "https://www.sakugabooru.com/data/2c249c134f9e1557fd0f8c4c23ef3fc6.mp4"
+   }
+  },
+  {
+   "id": "aop-228596",
+   "ko": "Dorian Coulon",
+   "en": "One Piece · #1062",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 752,
+   "arts": "Dorian Coulon",
+   "fx": [
+    "불",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228596,
+    "u": "https://www.sakugabooru.com/data/03da09bb8c8bdc5e666acf03b1900b02.mp4"
+   }
+  },
+  {
+   "id": "aop-194763",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #1022",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 748,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 194763,
+    "u": "https://www.sakugabooru.com/data/ec4e4c339bf09bd2455eaa5525856e70.mp4"
+   }
+  },
+  {
+   "id": "aop-265745",
+   "ko": "He Ziwei",
+   "en": "One Piece · #1119",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 747,
+   "arts": "He Ziwei",
+   "fx": [
+    "불",
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 265745,
+    "u": "https://www.sakugabooru.com/data/eac725d0b12feb491796e00c9c8ee233.mp4"
+   }
+  },
+  {
+   "id": "aop-212319",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1044",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 747,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "얼음",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 212319,
+    "u": "https://www.sakugabooru.com/data/1cd5a06e3eeaded090bfa02918c2bd31.mp4"
+   }
+  },
+  {
+   "id": "aop-257657",
+   "ko": "Jayu",
+   "en": "One Piece · #1106",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 747,
+   "arts": "Jayu",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기"
+   ],
+   "sk": {
+    "p": 257657,
+    "u": "https://www.sakugabooru.com/data/c886c6abe92b77f6e03b069a3bffeb5a.mp4"
+   }
+  },
+  {
+   "id": "aop-262936",
+   "ko": "Eemi",
+   "en": "One Piece · #1115",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 742,
+   "arts": "Eemi",
+   "fx": [
+    "번개",
+    "얼음",
+    "연기",
+    "바람",
+    "파편"
+   ],
+   "sk": {
+    "p": 262936,
+    "u": "https://www.sakugabooru.com/data/b9890ee5b625deb0d67525aa58c6647c.mp4"
+   }
+  },
+  {
+   "id": "aop-180795",
+   "ko": "Takahiro Kagami",
+   "en": "One Piece: Baron Omatsuri and the Secret Island",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece: Baron Omatsuri and the…",
+   "role": "",
+   "ver": "",
+   "score": 741,
+   "arts": "Takahiro Kagami",
+   "fx": [
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 180795,
+    "u": "https://www.sakugabooru.com/data/eb4d022e660b39e432895d9eed4ec52b.mp4"
+   }
+  },
+  {
+   "id": "aop-264622",
+   "ko": "Riki Miura",
+   "en": "One Piece · #1117",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 741,
+   "arts": "Riki Miura",
+   "fx": [
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 264622,
+    "u": "https://www.sakugabooru.com/data/41c8f701e4d23ff4aaddadd1f9f443e1.mp4"
+   }
+  },
+  {
+   "id": "aop-260412",
+   "ko": "Yuu Yoshiyama",
+   "en": "One Piece · #1111",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 735,
+   "arts": "Yuu Yoshiyama",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 260412,
+    "u": "https://www.sakugabooru.com/data/10838582cb6f4785b9a961d89cc230d2.mp4"
+   }
+  },
+  {
+   "id": "aop-260409",
+   "ko": "Orange (animator)",
+   "en": "One Piece · #1111",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 730,
+   "arts": "Orange (animator)",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 260409,
+    "u": "https://www.sakugabooru.com/data/0eb0efab0cfd01d1b0b257129775d821.mp4"
+   }
+  },
+  {
+   "id": "aop-215010",
+   "ko": "Hiroto Nakagawa, Saranrappu",
+   "en": "One Piece · #1006",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 728,
+   "arts": "Hiroto Nakagawa, Saranrappu",
+   "fx": [
+    "번개",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215010,
+    "u": "https://www.sakugabooru.com/data/6bac532329ee112b2462aacb9cc58f99.mp4"
+   }
+  },
+  {
+   "id": "aop-167583",
+   "ko": "Yong-ce Tu",
+   "en": "One Piece · #0995",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 717,
+   "arts": "Yong-ce Tu",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 167583,
+    "u": "https://www.sakugabooru.com/data/b5eb3013ad4f0b515cace3d22fe95074.mp4"
+   }
+  },
+  {
+   "id": "aop-222194",
+   "ko": "Naoki Tate",
+   "en": "One Piece Film Red",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece Film Red",
+   "role": "",
+   "ver": "",
+   "score": 714,
+   "arts": "Naoki Tate",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 222194,
+    "u": "https://www.sakugabooru.com/data/c7b731ecba849190ec2e8cacfbacb3a3.mp4"
+   }
+  },
+  {
+   "id": "aop-281109",
+   "ko": "Kenichi Fujisawa",
+   "en": "One Piece · #0383",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 714,
+   "arts": "Kenichi Fujisawa",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 281109,
+    "u": "https://www.sakugabooru.com/data/799e475984773baec231100d2e74ce79.mp4"
+   }
+  },
+  {
+   "id": "aop-207919",
+   "ko": "Eemi",
+   "en": "One Piece · #1036",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 707,
+   "arts": "Eemi",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 207919,
+    "u": "https://www.sakugabooru.com/data/23b5f98c772a68195dcecd75e332dffc.mp4"
+   }
+  },
+  {
+   "id": "aop-232680",
+   "ko": "Yen Bm",
+   "en": "One Piece · One Piece Day 2023",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 706,
+   "arts": "Yen Bm",
+   "fx": [
+    "불",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 232680,
+    "u": "https://www.sakugabooru.com/data/6426793b07ab75a3978e00ed759ad045.mp4"
+   }
+  },
+  {
+   "id": "aop-282119",
+   "ko": "Bs Kim",
+   "en": "One Piece · #1128",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 701,
+   "arts": "Bs Kim",
+   "fx": [
+    "빔",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 282119,
+    "u": "https://www.sakugabooru.com/data/9d9e4f42bc0364f66c58d7f5f7d9247b.mp4"
+   }
+  },
+  {
+   "id": "aop-129623",
+   "ko": "Henry Thurlow",
+   "en": "One Piece · #0937",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 698,
+   "arts": "Henry Thurlow",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 129623,
+    "u": "https://www.sakugabooru.com/data/6b1f9626871d03c6e65af8a6600485fc.mp4"
+   }
+  },
+  {
+   "id": "aop-258342",
+   "ko": "Hiroto Saito",
+   "en": "One Piece",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 691,
+   "arts": "Hiroto Saito",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 258342,
+    "u": "https://www.sakugabooru.com/data/08ec4dc1608a15eabcde9e0445c02726.mp4"
+   }
+  },
+  {
+   "id": "aop-292997",
+   "ko": "Akihiro Ota",
+   "en": "One Piece · #1146",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 690,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 292997,
+    "u": "https://www.sakugabooru.com/data/ca19865d48b87e2ab3279f9f35312f8c.mp4"
+   }
+  },
+  {
+   "id": "aop-174579",
+   "ko": "Archiel",
+   "en": "One Piece · #1004",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 686,
+   "arts": "Archiel",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 174579,
+    "u": "https://www.sakugabooru.com/data/ce61ccdc443b08df0d79121a8e66fc36.mp4"
+   }
+  },
+  {
+   "id": "aop-279392",
+   "ko": "Akihiro Ota, Shoutarou Ban",
+   "en": "One Piece · OP27",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 681,
+   "arts": "Akihiro Ota, Unknown, Shoutarou Ban",
+   "fx": [
+    "불",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 279392,
+    "u": "https://www.sakugabooru.com/data/85af040b15ff03bc06c36019ca8a17a9.mp4"
+   }
+  },
+  {
+   "id": "aop-291356",
+   "ko": "Anikari",
+   "en": "One Piece · #1143",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 680,
+   "arts": "Anikari",
+   "fx": [
+    "불",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 291356,
+    "u": "https://www.sakugabooru.com/data/411f11585655d96e74836010a99469c1.mp4"
+   }
+  },
+  {
+   "id": "aop-129385",
+   "ko": "Hiromi Ishigami, Takashi Kojima 외 1명",
+   "en": "One Piece · NCOP23",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 678,
+   "arts": "Hiromi Ishigami, Takashi Kojima, Yong-ce Tu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 129385,
+    "u": "https://www.sakugabooru.com/data/7d652ee8f15bede71a250742e6332cdb.mp4"
+   }
+  },
+  {
+   "id": "aop-198003",
+   "ko": "Naotoshi Shida",
+   "en": "One Piece · #1025",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 678,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 198003,
+    "u": "https://www.sakugabooru.com/data/83c9d8d90dd5821d4d8fd0621d7c4fd6.mp4"
+   }
+  },
+  {
+   "id": "aop-282120",
+   "ko": "Anthony Nguyen, Shin Kashiwaguma 외 1명",
+   "en": "One Piece · #1128",
+   "zh": "",
+   "rarity": "",
+   "attr": "One Piece",
+   "role": "",
+   "ver": "",
+   "score": 668,
+   "arts": "Anthony Nguyen, Unknown, Shin Kashiwaguma, Shinnosuke Tanaka",
+   "fx": [
+    "번개",
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 282120,
+    "u": "https://www.sakugabooru.com/data/d32d48cfb52044981af1bd7f7b81f5d1.mp4"
    }
   }
  ],

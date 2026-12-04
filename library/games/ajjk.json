@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘jujutsu_kaisen_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 20개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘jujutsu_kaisen_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 181개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=jujutsu_kaisen_series+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · Jujutsu Kaisen</a>",
  "roster": [
   {
@@ -443,6 +443,31 @@
    }
   },
   {
+   "id": "ajjk-252434",
+   "ko": "Gem, Itsuki Tsuchigami 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #40 (S2 #16)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1861,
+   "arts": "Gem, Itsuki Tsuchigami, Riooo",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252434,
+    "u": "https://www.sakugabooru.com/data/e32bbe1bd0120104040fe79c0026f0f1.mp4"
+   }
+  },
+  {
    "id": "ajjk-252414",
    "ko": "Nakaya Onsen",
    "en": "Jujutsu Kaisen Season 2 · #40 (S2 #16)",
@@ -463,6 +488,3587 @@
    "sk": {
     "p": 252414,
     "u": "https://www.sakugabooru.com/data/eac5f7dd8f90dae6b9a319b6cc66ff6a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-149677",
+   "ko": "Keiichiro Watanabe, Kouki Fujimoto",
+   "en": "Jujutsu Kaisen · #24 (Watanabe NC)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1857,
+   "arts": "Keiichiro Watanabe, Kouki Fujimoto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 149677,
+    "u": "https://www.sakugabooru.com/data/faa4af2061f602112088ab3db02c55c5.mp4"
+   }
+  },
+  {
+   "id": "ajjk-204770",
+   "ko": "Sunghoo Park",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 1846,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204770,
+    "u": "https://www.sakugabooru.com/data/763fe5cbad1ba94d1ab5ede19cca65a8.mp4"
+   }
+  },
+  {
+   "id": "ajjk-144499",
+   "ko": "Ken Yamamoto",
+   "en": "Jujutsu Kaisen · #17",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1824,
+   "arts": "Ken Yamamoto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 144499,
+    "u": "https://www.sakugabooru.com/data/4f958d8382a6eeec226cd991d7847e8c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252464",
+   "ko": "Curie Lu, Hakuyu Go 외 7명",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17) (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1818,
+   "arts": "Curie Lu, Hakuyu Go, Kai Ikarashi, Kosuke Kato, Lise Légier, Sota Shigetsugu, Takumi Sunakohara, Tomoyuki Niho, Vincent Chansard",
+   "fx": [
+    "불",
+    "물·액체",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 252464,
+    "u": "https://www.sakugabooru.com/data/4e95e2c6f840e342e07d9c5ca38e6c08.mp4"
+   }
+  },
+  {
+   "id": "ajjk-133818",
+   "ko": "Kouki Fujimoto",
+   "en": "Jujutsu Kaisen · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1796,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 133818,
+    "u": "https://www.sakugabooru.com/data/384dad8f27a4cbedd2862fc89ea0daeb.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250161",
+   "ko": "Kosuke Kato",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1775,
+   "arts": "Kosuke Kato",
+   "fx": [
+    "물·액체",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250161,
+    "u": "https://www.sakugabooru.com/data/3583dd3af14de6123499e66bb53a51ec.mp4"
+   }
+  },
+  {
+   "id": "ajjk-298612",
+   "ko": "Mokmok",
+   "en": "Jujutsu Kaisen Season 3 · #51 (S3 #04) (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1773,
+   "arts": "Mokmok",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 298612,
+    "u": "https://www.sakugabooru.com/data/af58d4f7268240f4cf70674db971d8e8.mp4"
+   }
+  },
+  {
+   "id": "ajjk-149562",
+   "ko": "Tatsuya Yoshihara",
+   "en": "Jujutsu Kaisen · #24",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1765,
+   "arts": "Tatsuya Yoshihara",
+   "fx": [
+    "번개",
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 149562,
+    "u": "https://www.sakugabooru.com/data/0c1626b046c5582fa2a665a621c54fb4.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255364",
+   "ko": "Kohei Hirota",
+   "en": "Jujutsu Kaisen Season 2 · #44 (S2 #20) (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1761,
+   "arts": "Kohei Hirota",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255364,
+    "u": "https://www.sakugabooru.com/data/9c6a2bbc11196db6a704cd3c0e49fb63.mp4"
+   }
+  },
+  {
+   "id": "ajjk-298617",
+   "ko": "Isuta Meister, Julian Bentley 외 6명",
+   "en": "Jujutsu Kaisen Season 3 · #51 (S3 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1752,
+   "arts": "Isuta Meister, Julian Bentley, Kohei Hirota, Obrian Bennie, Proro, Saucelot, Sota Shigetsugu, Souta Yamazaki",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 298617,
+    "u": "https://www.sakugabooru.com/data/2c2def61f6c7c816731aeace3a4cb742.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257606",
+   "ko": "Yooto",
+   "en": "Jujutsu Kaisen Season 2 · #46 (S2 #22)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1751,
+   "arts": "Yooto",
+   "fx": [
+    "번개",
+    "폭발",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 257606,
+    "u": "https://www.sakugabooru.com/data/2d2d7ebb2ac8d32203ab7f148b722824.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252447",
+   "ko": "Houwa, Sota Shigetsugu 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1687,
+   "arts": "Unknown, Houwa, Sota Shigetsugu, Teppei Okuda",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252447,
+    "u": "https://www.sakugabooru.com/data/3f904e2b6a857cff7ffa53270e31b477.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257523",
+   "ko": "Kaito Tomioka",
+   "en": "Jujutsu Kaisen Season 2 · #45 (S2 #21)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1687,
+   "arts": "Kaito Tomioka",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257523,
+    "u": "https://www.sakugabooru.com/data/7e929c1c8ceeb9253e337e3dac8fb889.mp4"
+   }
+  },
+  {
+   "id": "ajjk-300374",
+   "ko": "Tam Lu",
+   "en": "Jujutsu Kaisen Season 2 · #28 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1671,
+   "arts": "Tam Lu",
+   "fx": [
+    "물·액체",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 300374,
+    "u": "https://www.sakugabooru.com/data/c33b15a641da8e16179b1fc058a4875b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245210",
+   "ko": "Q Kawa, Toshiyuki Sato",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07) (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1625,
+   "arts": "Q Kawa, Toshiyuki Sato",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 245210,
+    "u": "https://www.sakugabooru.com/data/2efe9421423bf38461b7af09ccaeeb21.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252462",
+   "ko": "Daniel Kim, Hayate Nakamura 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1619,
+   "arts": "Daniel Kim, Hayate Nakamura, Hayato Kurosaki",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252462,
+    "u": "https://www.sakugabooru.com/data/b96b7ba44e69f860e6ef31e72b1a124b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-240064",
+   "ko": "Kaito Tomioka, Masanobu Hiraoka 외 2명",
+   "en": "Jujutsu Kaisen Season 2 · NCOP3",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1570,
+   "arts": "Kaito Tomioka, Masanobu Hiraoka, Meka Aoratos, Sota Shigetsugu",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 240064,
+    "u": "https://www.sakugabooru.com/data/6c983f94eff19708848aefb3ca99ff2a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-301158",
+   "ko": "Nian41",
+   "en": "Jujutsu Kaisen Season 3 · #56 (S3 #09)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1570,
+   "arts": "Nian41",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 301158,
+    "u": "https://www.sakugabooru.com/data/630377763bac23c822c64d3357a1dc6e.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250164",
+   "ko": "Fei Hung, Haojun Zhou 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1538,
+   "arts": "Fei Hung, Haojun Zhou, Nothing Yukun",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250164,
+    "u": "https://www.sakugabooru.com/data/ffd8d448d461e2539d930fb0dd5dd302.mp4"
+   }
+  },
+  {
+   "id": "ajjk-247656",
+   "ko": "Kaito Tomioka",
+   "en": "Jujutsu Kaisen Season 2 · #33 (S2 #09)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1526,
+   "arts": "Kaito Tomioka",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247656,
+    "u": "https://www.sakugabooru.com/data/3c27b04b858b24aded2301b571b85091.mp4"
+   }
+  },
+  {
+   "id": "ajjk-204773",
+   "ko": "Kouki Fujimoto",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 1523,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 204773,
+    "u": "https://www.sakugabooru.com/data/f7470c8b564a92aa3ec2a960fac8097e.mp4"
+   }
+  },
+  {
+   "id": "ajjk-139144",
+   "ko": "Keiichiro Watanabe",
+   "en": "Jujutsu Kaisen · #11",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1508,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 139144,
+    "u": "https://www.sakugabooru.com/data/55ff96a844ce80088447e562ba3c3b19.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252415",
+   "ko": "Nakaya Onsen",
+   "en": "Jujutsu Kaisen Season 2 · #40 (S2 #16)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1492,
+   "arts": "Nakaya Onsen",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252415,
+    "u": "https://www.sakugabooru.com/data/56ae9b9be4a44aacbf635af00bff7782.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252455",
+   "ko": "Harumi Yamazaki, Nakaya Onsen 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1433,
+   "arts": "Unknown, Harumi Yamazaki, Nakaya Onsen, Shun",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252455,
+    "u": "https://www.sakugabooru.com/data/747061f187b65328c3725d3dc48030fb.mp4"
+   }
+  },
+  {
+   "id": "ajjk-149559",
+   "ko": "Sunghoo Park",
+   "en": "Jujutsu Kaisen · #24",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1427,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 149559,
+    "u": "https://www.sakugabooru.com/data/37b5aa0682ca18bda6e2f210ef53b155.mp4"
+   }
+  },
+  {
+   "id": "ajjk-318287",
+   "ko": "Tatsuya Yoshihara",
+   "en": "Jujutsu Kaisen · #17",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1410,
+   "arts": "Tatsuya Yoshihara",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 318287,
+    "u": "https://www.sakugabooru.com/data/68ed1ea4c50d4e6504d0db6c912279d4.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255346",
+   "ko": "Benjamin Faure, Dorian Coulon 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #44 (S2 #20)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1381,
+   "arts": "Benjamin Faure, Dorian Coulon, Zishuo Shao",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 255346,
+    "u": "https://www.sakugabooru.com/data/724da60f563baa0a2634dcdd99f92f54.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245216",
+   "ko": "Yooto",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1375,
+   "arts": "Yooto",
+   "fx": [
+    "빔",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 245216,
+    "u": "https://www.sakugabooru.com/data/e4ee8a32b5a53f72707410cc2d946ab3.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255353",
+   "ko": "Shota Goshozono, Yinxelh",
+   "en": "Jujutsu Kaisen Season 2 · #44 (S2 #20)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1374,
+   "arts": "Shota Goshozono, Yinxelh",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255353,
+    "u": "https://www.sakugabooru.com/data/8a4be2690de64825b3859ac5946498b2.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252453",
+   "ko": "Sota Shigetsugu",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1361,
+   "arts": "Sota Shigetsugu",
+   "fx": [
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252453,
+    "u": "https://www.sakugabooru.com/data/9e2d8f7b4b3661abe1e691b8129d344c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-144495",
+   "ko": "Shota Goshozono",
+   "en": "Jujutsu Kaisen · #17",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1338,
+   "arts": "Shota Goshozono",
+   "fx": [
+    "연기",
+    "바람",
+    "CG"
+   ],
+   "sk": {
+    "p": 144495,
+    "u": "https://www.sakugabooru.com/data/f5dfe2c8348f4057292405cd3a02f0e7.mp4"
+   }
+  },
+  {
+   "id": "ajjk-174909",
+   "ko": "Sunghoo Park",
+   "en": "Jujutsu Kaisen · #24",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1318,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174909,
+    "u": "https://www.sakugabooru.com/data/ac85a968d7d62c2a6a99868ba84d3e82.mp4"
+   }
+  },
+  {
+   "id": "ajjk-243074",
+   "ko": "Arifumi Imai, Seina Sato 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #28 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1311,
+   "arts": "Arifumi Imai, Unknown, Seina Sato, Yoshihide Ideue",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 243074,
+    "u": "https://www.sakugabooru.com/data/fe7fdfbea2638c0b1a868327ca97ae57.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250174",
+   "ko": "Rui",
+   "en": "Jujutsu Kaisen Season 2 · #38 (S2 #14)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1309,
+   "arts": "Rui",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250174,
+    "u": "https://www.sakugabooru.com/data/317439825e0afa52721a3dbe23d529f3.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255356",
+   "ko": "Doctorbean",
+   "en": "Jujutsu Kaisen Season 2 · #44 (S2 #20)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1304,
+   "arts": "Doctorbean",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 255356,
+    "u": "https://www.sakugabooru.com/data/4331675f706fe7312e44542cc28c918a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-299995",
+   "ko": "Ajin, Hakuyu Go 외 7명",
+   "en": "Jujutsu Kaisen Season 3 · #51 (S3 #04) (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1303,
+   "arts": "Ajin, Unknown, Hakuyu Go, Itsuki Tsuchigami, Mise, Nakaya Onsen, Obrian Bennie, Shinsaku Kozuma, Sou Miyazaki, Yuuto Kajino",
+   "fx": [
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 299995,
+    "u": "https://www.sakugabooru.com/data/eb35ff7115d698543aa51b38ff18a4b3.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252409",
+   "ko": "Nakaya Onsen",
+   "en": "Jujutsu Kaisen Season 2 · #40 (S2 #16)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1294,
+   "arts": "Nakaya Onsen",
+   "fx": [
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252409,
+    "u": "https://www.sakugabooru.com/data/a7211595f3529a2a302a5fb2bba354d8.mp4"
+   }
+  },
+  {
+   "id": "ajjk-297613",
+   "ko": "Masahiro Tokumaru",
+   "en": "Jujutsu Kaisen Season 3 · #48 (S3 #01)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1289,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 297613,
+    "u": "https://www.sakugabooru.com/data/30f70f6fcc3714ed8f19d67fd86fd726.mp4"
+   }
+  },
+  {
+   "id": "ajjk-240082",
+   "ko": "Yooto",
+   "en": "Jujutsu Kaisen Season 2 · #27 (S2 #03)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1279,
+   "arts": "Yooto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 240082,
+    "u": "https://www.sakugabooru.com/data/4a7a0b195c913363fc925ac813cafb5a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-298607",
+   "ko": "Itsuki Tsuchigami",
+   "en": "Jujutsu Kaisen Season 3 · #51 (S3 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1276,
+   "arts": "Itsuki Tsuchigami",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 298607,
+    "u": "https://www.sakugabooru.com/data/93d3f8443157b05786ff8d03785c48be.mp4"
+   }
+  },
+  {
+   "id": "ajjk-204785",
+   "ko": "Shinsaku Kozuma, Yoshihide Ideue",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 1273,
+   "arts": "Shinsaku Kozuma, Yoshihide Ideue",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204785,
+    "u": "https://www.sakugabooru.com/data/a67930a3ad0b4e89474cc38134099ba6.mp4"
+   }
+  },
+  {
+   "id": "ajjk-139776",
+   "ko": "Hero, Kouki Fujimoto 외 1명",
+   "en": "Jujutsu Kaisen · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1265,
+   "arts": "Hero, Kouki Fujimoto, Misozune",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 139776,
+    "u": "https://www.sakugabooru.com/data/5cf85dbc21174322e01bd2166ad27558.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250166",
+   "ko": "Doctorbean, Juny",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1237,
+   "arts": "Doctorbean, Juny",
+   "fx": [
+    "물·액체",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250166,
+    "u": "https://www.sakugabooru.com/data/038ba01b8a698574b1b08cc58feb231c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-232987",
+   "ko": "Q Kawa",
+   "en": "Jujutsu Kaisen Season 2 · #28 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1232,
+   "arts": "Q Kawa",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 232987,
+    "u": "https://www.sakugabooru.com/data/3a847fe6265b9cc9d63ea0f014370dc8.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252448",
+   "ko": "Aditya, Dorian Coulon 외 5명",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1227,
+   "arts": "Aditya, Unknown, Dorian Coulon, Itsuki Tsuchigami, Juny, Teiadam, Teppei Okuda, Zishuo Shao",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252448,
+    "u": "https://www.sakugabooru.com/data/f41958c98067872c34e39e99aa24b98f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250162",
+   "ko": "Takumi Sunakohara",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1222,
+   "arts": "Unknown, Takumi Sunakohara",
+   "fx": [
+    "번개",
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250162,
+    "u": "https://www.sakugabooru.com/data/85a85ed778fc43c7bad1a3be79f8fecd.mp4"
+   }
+  },
+  {
+   "id": "ajjk-299993",
+   "ko": "Shoutarou Ban",
+   "en": "Jujutsu Kaisen Season 3 · #51 (S3 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1212,
+   "arts": "Shoutarou Ban",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 299993,
+    "u": "https://www.sakugabooru.com/data/59e9b67543f32beb394a551d14ec6171.mp4"
+   }
+  },
+  {
+   "id": "ajjk-297631",
+   "ko": "Yakumo Crack",
+   "en": "Jujutsu Kaisen Season 3 · #49 (S3 #02)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1212,
+   "arts": "Yakumo Crack",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 297631,
+    "u": "https://www.sakugabooru.com/data/6f23d1839d1256fd67be95a108be00f1.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252466",
+   "ko": "Hakuyu Go, Kaito Tomioka 외 2명",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1208,
+   "arts": "Hakuyu Go, Kaito Tomioka, Kazuto Arai, Takumi Sunakohara",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 252466,
+    "u": "https://www.sakugabooru.com/data/f0b93f0ef3431f1b63685592da4f639c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-144489",
+   "ko": "Takeshi Maenami",
+   "en": "Jujutsu Kaisen · #17",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1207,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 144489,
+    "u": "https://www.sakugabooru.com/data/7789799b531282912f80a3b0f715ad64.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252445",
+   "ko": "Shouichi",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1204,
+   "arts": "Shouichi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252445,
+    "u": "https://www.sakugabooru.com/data/0084b2f515664963b0e90421a58c4d0a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-247653",
+   "ko": "Isuta Meister",
+   "en": "Jujutsu Kaisen Season 2 · #33 (S2 #09)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1192,
+   "arts": "Isuta Meister",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247653,
+    "u": "https://www.sakugabooru.com/data/d059386e6c7fdb10df6b2c2f8baaf25c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-141340",
+   "ko": "Hironori Tanaka, Saucelot",
+   "en": "Jujutsu Kaisen · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1184,
+   "arts": "Hironori Tanaka, Saucelot",
+   "fx": [
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 141340,
+    "u": "https://www.sakugabooru.com/data/039eaa4f678284bc93d90b1cb03c78bc.mp4"
+   }
+  },
+  {
+   "id": "ajjk-320345",
+   "ko": "Julian Bentley",
+   "en": "Jujutsu Kaisen Season 3 · #57 (S3 #10)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1183,
+   "arts": "Julian Bentley",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 320345,
+    "u": "https://www.sakugabooru.com/data/ceb5a72af321342154f3fd5f4534c0fd.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252450",
+   "ko": "Gem",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1182,
+   "arts": "Unknown, Gem",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252450,
+    "u": "https://www.sakugabooru.com/data/cc9487c72cbee5b50bbc07f1a792860f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-164045",
+   "ko": "Kenichi Kutsuna, Myoun",
+   "en": "Jujutsu Kaisen · NCOP2",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1179,
+   "arts": "Kenichi Kutsuna, Myoun",
+   "fx": [
+    "연기"
+   ],
+   "sk": {
+    "p": 164045,
+    "u": "https://www.sakugabooru.com/data/ae02469532f89c1efc0bde09a17bbf60.mp4"
+   }
+  },
+  {
+   "id": "ajjk-146023",
+   "ko": "Kouki Fujimoto",
+   "en": "Jujutsu Kaisen · #19",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1172,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "번개",
+    "물·액체",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 146023,
+    "u": "https://www.sakugabooru.com/data/53875d2256ff9e119c3d6c0695c2da6f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245199",
+   "ko": "Kaito Tomioka, Keiichiro Watanabe",
+   "en": "Jujutsu Kaisen Season 2 · NCOP4",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1164,
+   "arts": "Kaito Tomioka, Keiichiro Watanabe",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 245199,
+    "u": "https://www.sakugabooru.com/data/d29305c11b78c4edd6558b7835f01e10.mp4"
+   }
+  },
+  {
+   "id": "ajjk-208873",
+   "ko": "Riki Matsuura, Shingo Abe",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 1163,
+   "arts": "Riki Matsuura, Shingo Abe",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208873,
+    "u": "https://www.sakugabooru.com/data/e37bb75d8f56c9ef992f2f5f58a39652.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250152",
+   "ko": "Tetsuya Takeuchi",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1160,
+   "arts": "Tetsuya Takeuchi",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250152,
+    "u": "https://www.sakugabooru.com/data/252c95a223e99706917dc425cfb806d6.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255334",
+   "ko": "Yooto",
+   "en": "Jujutsu Kaisen Season 2 · #43 (S2 #19)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1141,
+   "arts": "Yooto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 255334,
+    "u": "https://www.sakugabooru.com/data/df6e6bc61eff19f2a25f7800d9b917a9.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257518",
+   "ko": "Keiichiro Watanabe",
+   "en": "Jujutsu Kaisen Season 2 · #45 (S2 #21)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1134,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257518,
+    "u": "https://www.sakugabooru.com/data/6a3be7e5eeace0375b6df24790f9454c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252451",
+   "ko": "Unknown",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1130,
+   "arts": "Unknown",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252451,
+    "u": "https://www.sakugabooru.com/data/da055511701522edaada428503e31a9e.mp4"
+   }
+  },
+  {
+   "id": "ajjk-244588",
+   "ko": "Kaito Tomioka",
+   "en": "Jujutsu Kaisen Season 2 · #26 (S2 #02)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1099,
+   "arts": "Kaito Tomioka",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 244588,
+    "u": "https://www.sakugabooru.com/data/baee9771427a4bcf2f2e2d6079351931.mp4"
+   }
+  },
+  {
+   "id": "ajjk-140420",
+   "ko": "Isaac Weston, Mitchell Gonzales",
+   "en": "Jujutsu Kaisen · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1076,
+   "arts": "Isaac Weston, Mitchell Gonzales",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 140420,
+    "u": "https://www.sakugabooru.com/data/442ec473300b82246a3e9d0133ee9583.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250151",
+   "ko": "Unknown",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1074,
+   "arts": "Unknown",
+   "fx": [
+    "물·액체",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250151,
+    "u": "https://www.sakugabooru.com/data/068975f504a24d20924d52480dd8be93.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252456",
+   "ko": "Hakuyu Go, Vercreek",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1074,
+   "arts": "Hakuyu Go, Vercreek",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252456,
+    "u": "https://www.sakugabooru.com/data/fac63b4cb4289fd5733caf9f05f24f33.mp4"
+   }
+  },
+  {
+   "id": "ajjk-243076",
+   "ko": "Nonno, Xiao Lin",
+   "en": "Jujutsu Kaisen Season 2 · #28 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1064,
+   "arts": "Nonno, Xiao Lin",
+   "fx": [
+    "물·액체",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 243076,
+    "u": "https://www.sakugabooru.com/data/2e8e7032b10a76d3baf16fbc864a484a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-137300",
+   "ko": "Sunghoo Park",
+   "en": "Jujutsu Kaisen · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1058,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 137300,
+    "u": "https://www.sakugabooru.com/data/51a77bdbe284ecaaf5671bed896a927e.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252402",
+   "ko": "Hanwen Ye, Lian Chang 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #39 (S2 #15)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1045,
+   "arts": "Hanwen Ye, Lian Chang, Nothing Yukun",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252402,
+    "u": "https://www.sakugabooru.com/data/395d8db41decb5f7612dd2f5bcf41136.mp4"
+   }
+  },
+  {
+   "id": "ajjk-184244",
+   "ko": "Tatsuya Yoshihara",
+   "en": "Jujutsu Kaisen · #19",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1043,
+   "arts": "Tatsuya Yoshihara",
+   "fx": [
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 184244,
+    "u": "https://www.sakugabooru.com/data/1f6c9a20f94908ed4624bb5961a9bcdf.mp4"
+   }
+  },
+  {
+   "id": "ajjk-240075",
+   "ko": "Kaito Tomioka",
+   "en": "Jujutsu Kaisen Season 2 · #26 (S2 #02)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1042,
+   "arts": "Kaito Tomioka",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 240075,
+    "u": "https://www.sakugabooru.com/data/254c3b763377d536097f5dcdf5fa3e81.mp4"
+   }
+  },
+  {
+   "id": "ajjk-302198",
+   "ko": "Julian Bentley",
+   "en": "Jujutsu Kaisen Season 3 · #58 (S3 #11)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1034,
+   "arts": "Julian Bentley",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 302198,
+    "u": "https://www.sakugabooru.com/data/d18ff3fa7757ea0baf9600e701ee1b84.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255325",
+   "ko": "Daniel Kim, Takafumi Mitani",
+   "en": "Jujutsu Kaisen Season 2 · #42 (S2 #18)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1033,
+   "arts": "Daniel Kim, Takafumi Mitani",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 255325,
+    "u": "https://www.sakugabooru.com/data/1932b08c4d3d4b297e2baf96d55ad764.mp4"
+   }
+  },
+  {
+   "id": "ajjk-149557",
+   "ko": "Hironori Tanaka",
+   "en": "Jujutsu Kaisen · #24",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1017,
+   "arts": "Hironori Tanaka",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 149557,
+    "u": "https://www.sakugabooru.com/data/ae5d17cafec1e3d362b3597bdcde0537.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250144",
+   "ko": "Guangxu Wu, Yushi Hori",
+   "en": "Jujutsu Kaisen Season 2 · #36 (S2 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1016,
+   "arts": "Guangxu Wu, Yushi Hori",
+   "fx": [
+    "물·액체",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250144,
+    "u": "https://www.sakugabooru.com/data/2612fcda2cdcc633c14ec25e54d44037.mp4"
+   }
+  },
+  {
+   "id": "ajjk-204734",
+   "ko": "Keiichiro Watanabe",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 1015,
+   "arts": "Unknown, Keiichiro Watanabe",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204734,
+    "u": "https://www.sakugabooru.com/data/b686579f1ba0ca883f60d048f415bc7e.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255365",
+   "ko": "Yuuki",
+   "en": "Jujutsu Kaisen Season 2 · #44 (S2 #20)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1006,
+   "arts": "Yuuki",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 255365,
+    "u": "https://www.sakugabooru.com/data/5c1ffcceafaa1be4c0889f1f3c7e981c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-174908",
+   "ko": "Eiji Komatsu, Komami Yoshida 외 1명",
+   "en": "Jujutsu Kaisen · #20",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1001,
+   "arts": "Eiji Komatsu, Komami Yoshida, Takashi Hashimoto",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "CG"
+   ],
+   "sk": {
+    "p": 174908,
+    "u": "https://www.sakugabooru.com/data/3a7410859b2bc6270ad859db0d4a3add.mp4"
+   }
+  },
+  {
+   "id": "ajjk-138326",
+   "ko": "Daniel Baron",
+   "en": "Jujutsu Kaisen · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 1000,
+   "arts": "Daniel Baron",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 138326,
+    "u": "https://www.sakugabooru.com/data/a8cd50b15e0e37e700ba5631bad091ae.mp4"
+   }
+  },
+  {
+   "id": "ajjk-228566",
+   "ko": "Ikuo Yamakado, Juansheng Shi 외 1명",
+   "en": "Jujutsu Kaisen · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 993,
+   "arts": "Ikuo Yamakado, Juansheng Shi, Satoshi Kimura",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 228566,
+    "u": "https://www.sakugabooru.com/data/20324d42c4badd2ca4ed3fdc13378d1c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250148",
+   "ko": "Hayato Kurosaki, Kazuto Arai 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 993,
+   "arts": "Unknown, Hayato Kurosaki, Kazuto Arai, Maring Song",
+   "fx": [
+    "빔",
+    "물·액체",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250148,
+    "u": "https://www.sakugabooru.com/data/c842ddd091a3269141123a4f1b6c9028.mp4"
+   }
+  },
+  {
+   "id": "ajjk-138329",
+   "ko": "Kouki Fujimoto",
+   "en": "Jujutsu Kaisen · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 974,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 138329,
+    "u": "https://www.sakugabooru.com/data/c72376de5bed69a8183f6c303ec875e8.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255328",
+   "ko": "Daniel Kim, Proro",
+   "en": "Jujutsu Kaisen Season 2 · #42 (S2 #18)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 967,
+   "arts": "Unknown, Daniel Kim, Proro",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 255328,
+    "u": "https://www.sakugabooru.com/data/6f00ccc62cc04a452ba10f9d19d78a4e.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245215",
+   "ko": "Harui Ishii, Yooto",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 964,
+   "arts": "Unknown, Harui Ishii, Yooto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 245215,
+    "u": "https://www.sakugabooru.com/data/f0800b68c9118d987858542faccc02a8.mp4"
+   }
+  },
+  {
+   "id": "ajjk-299112",
+   "ko": "Xuanjing Wang",
+   "en": "Jujutsu Kaisen Season 3 · #52 (S3 #05)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 963,
+   "arts": "Xuanjing Wang",
+   "fx": [
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 299112,
+    "u": "https://www.sakugabooru.com/data/5ef5ec730b6ac204539210bebe57209f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252459",
+   "ko": "Hakuyu Go, Hayato Kurosaki 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 963,
+   "arts": "Hakuyu Go, Hayato Kurosaki, Hiromatsu Shuu",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252459,
+    "u": "https://www.sakugabooru.com/data/25e98511003497274890c22b28d71e3b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250154",
+   "ko": "Kazuto Arai, Ken Takahashi",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 960,
+   "arts": "Kazuto Arai, Ken Takahashi",
+   "fx": [
+    "빔",
+    "바람",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250154,
+    "u": "https://www.sakugabooru.com/data/4f60bf42a9452d7089917771bec406ac.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250179",
+   "ko": "Sota Shigetsugu",
+   "en": "Jujutsu Kaisen Season 2 · #38 (S2 #14)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 954,
+   "arts": "Sota Shigetsugu",
+   "fx": [
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250179,
+    "u": "https://www.sakugabooru.com/data/3cd5954b9ff9813337e5758e4aade4ab.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250165",
+   "ko": "Hoodieboi, Vann Oba",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 951,
+   "arts": "Hoodieboi, Vann Oba",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250165,
+    "u": "https://www.sakugabooru.com/data/ccb4d7dcc2d4e5a78726017a4f138337.mp4"
+   }
+  },
+  {
+   "id": "ajjk-157155",
+   "ko": "Sayaka Koiso",
+   "en": "Jujutsu Kaisen · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 944,
+   "arts": "Sayaka Koiso",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 157155,
+    "u": "https://www.sakugabooru.com/data/560810cd8beeae94d01f4e6d1295187b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257513",
+   "ko": "Kohei Hirota, Kosuke Kato 외 2명",
+   "en": "Jujutsu Kaisen Season 2 · #45 (S2 #21) (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 934,
+   "arts": "Unknown, Kohei Hirota, Kosuke Kato, Reimi Eda, Sota Shigetsugu",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 257513,
+    "u": "https://www.sakugabooru.com/data/13376ed4ea0273672a728376d5d01276.mp4"
+   }
+  },
+  {
+   "id": "ajjk-146602",
+   "ko": "Sunghoo Park",
+   "en": "Jujutsu Kaisen · #20",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 933,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 146602,
+    "u": "https://www.sakugabooru.com/data/57aeadadfcd0f7254f29dd6b6161f335.mp4"
+   }
+  },
+  {
+   "id": "ajjk-146601",
+   "ko": "Hironori Tanaka, Takuji Miyamoto",
+   "en": "Jujutsu Kaisen · #20",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 931,
+   "arts": "Unknown, Hironori Tanaka, Takuji Miyamoto",
+   "fx": [
+    "번개",
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 146601,
+    "u": "https://www.sakugabooru.com/data/620df987518fbf631b4308dd2ce8f752.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252443",
+   "ko": "Kana Ito",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 930,
+   "arts": "Kana Ito",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 252443,
+    "u": "https://www.sakugabooru.com/data/27faf6e89b53267e0358c6953f96b186.mp4"
+   }
+  },
+  {
+   "id": "ajjk-249252",
+   "ko": "Takashi Tomioka",
+   "en": "Jujutsu Kaisen Season 2 · #28 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 925,
+   "arts": "Takashi Tomioka",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 249252,
+    "u": "https://www.sakugabooru.com/data/57359955a5e16deb928933fb97951312.mp4"
+   }
+  },
+  {
+   "id": "ajjk-232201",
+   "ko": "Ayaka Ofusa",
+   "en": "Jujutsu Kaisen Season 2 · #26 (S2 #02)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 917,
+   "arts": "Unknown, Ayaka Ofusa",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 232201,
+    "u": "https://www.sakugabooru.com/data/7cc479e2f6a98a44de013bace08c4a97.mp4"
+   }
+  },
+  {
+   "id": "ajjk-301713",
+   "ko": "Masahiro Tokumaru",
+   "en": "Jujutsu Kaisen Season 3 · #57 (S3 #10)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 913,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "번개",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 301713,
+    "u": "https://www.sakugabooru.com/data/7434a1addcbd0148b2da644b9c2ab5b4.mp4"
+   }
+  },
+  {
+   "id": "ajjk-303728",
+   "ko": "Takafumi Mitani",
+   "en": "Jujutsu Kaisen Season 3 · #48 (S3 #01)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 912,
+   "arts": "Takafumi Mitani",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 303728,
+    "u": "https://www.sakugabooru.com/data/46a30b9e151efadf50b199c82b905ac8.mp4"
+   }
+  },
+  {
+   "id": "ajjk-297634",
+   "ko": "Keiichiro Watanabe",
+   "en": "Jujutsu Kaisen Season 3 · #49 (S3 #02)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 911,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 297634,
+    "u": "https://www.sakugabooru.com/data/88c20cfc278ee61bfb6a31cd82b1a020.mp4"
+   }
+  },
+  {
+   "id": "ajjk-146042",
+   "ko": "Ikuo Geso",
+   "en": "Jujutsu Kaisen · #19",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 909,
+   "arts": "Ikuo Geso",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 146042,
+    "u": "https://www.sakugabooru.com/data/7e00e11119254c60b921f0808f395a1b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-166362",
+   "ko": "Vercreek",
+   "en": "Jujutsu Kaisen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 908,
+   "arts": "Vercreek",
+   "fx": [
+    "스파크",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 166362,
+    "u": "https://www.sakugabooru.com/data/76341426b2ffa0d9a5247d937ef838ba.mp4"
+   }
+  },
+  {
+   "id": "ajjk-302704",
+   "ko": "Xinxiong Ceng",
+   "en": "Jujutsu Kaisen Season 3 · #59 (S3 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 901,
+   "arts": "Xinxiong Ceng",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302704,
+    "u": "https://www.sakugabooru.com/data/be46f131b624abbd000d039d102a07d4.mp4"
+   }
+  },
+  {
+   "id": "ajjk-143701",
+   "ko": "Ken Arto, Sunghoo Park",
+   "en": "Jujutsu Kaisen · #16",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 893,
+   "arts": "Ken Arto, Sunghoo Park",
+   "fx": [
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 143701,
+    "u": "https://www.sakugabooru.com/data/2380ced56ece2431a33b656eedbe69ad.mp4"
+   }
+  },
+  {
+   "id": "ajjk-304966",
+   "ko": "Bs Kim, Gorou Kinoshita 외 12명",
+   "en": "Jujutsu Kaisen Modulo",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Modulo",
+   "role": "",
+   "ver": "",
+   "score": 893,
+   "arts": "Bs Kim, Gorou Kinoshita, Julian Bentley, Kaito Tomioka, Mayu Inoue, Shoutarou Ban, Shouya Sakaguchi, Shun Miyakawa, Sota Shigetsugu, Souta Matsunaga, Tadashi Hiramatsu, Teiadam, Yen Bm, Yurika Nakanishi",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 304966,
+    "u": "https://www.sakugabooru.com/data/f20cc67fd4615804ff00f533078e770d.mp4"
+   }
+  },
+  {
+   "id": "ajjk-297615",
+   "ko": "Teppei Okuda",
+   "en": "Jujutsu Kaisen Season 3 · #48 (S3 #01)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 886,
+   "arts": "Teppei Okuda",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 297615,
+    "u": "https://www.sakugabooru.com/data/e060a6b9abe6f5edf86880f0f104d4cc.mp4"
+   }
+  },
+  {
+   "id": "ajjk-140428",
+   "ko": "Toru Iwazawa, Toshiyuki Sato",
+   "en": "Jujutsu Kaisen · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 873,
+   "arts": "Toru Iwazawa, Toshiyuki Sato",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 140428,
+    "u": "https://www.sakugabooru.com/data/933a6fb771c7d7d89a848f74534d71fa.mp4"
+   }
+  },
+  {
+   "id": "ajjk-204767",
+   "ko": "Yoshihide Ideue",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 863,
+   "arts": "Yoshihide Ideue",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 204767,
+    "u": "https://www.sakugabooru.com/data/1a5d2fdc4eb7adee9d6de04cd370a6df.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250160",
+   "ko": "Unknown",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 846,
+   "arts": "Unknown",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250160,
+    "u": "https://www.sakugabooru.com/data/5f449f08eae86f004a19c04de378a763.mp4"
+   }
+  },
+  {
+   "id": "ajjk-302712",
+   "ko": "Kaito Tomioka",
+   "en": "Jujutsu Kaisen Season 3 · #59 (S3 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 842,
+   "arts": "Kaito Tomioka",
+   "fx": [
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302712,
+    "u": "https://www.sakugabooru.com/data/43eccf4145a7b4035f68315e722aa5f0.mp4"
+   }
+  },
+  {
+   "id": "ajjk-247657",
+   "ko": "Lzyboost",
+   "en": "Jujutsu Kaisen Season 2 · #35 (S2 #11)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 839,
+   "arts": "Lzyboost",
+   "fx": [
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247657,
+    "u": "https://www.sakugabooru.com/data/5207017b4c03220fefc9c8a9d2866c79.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257504",
+   "ko": "Takahiro Watabe",
+   "en": "Jujutsu Kaisen Season 2 · #45 (S2 #21)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 837,
+   "arts": "Takahiro Watabe",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257504,
+    "u": "https://www.sakugabooru.com/data/9332ce975621a9c9c211193c193b3881.mp4"
+   }
+  },
+  {
+   "id": "ajjk-303017",
+   "ko": "Run Yang",
+   "en": "Jujutsu Kaisen Season 3 · #59 (S3 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 836,
+   "arts": "Run Yang",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 303017,
+    "u": "https://www.sakugabooru.com/data/1eb8cde38fee1f9425c29476f9c86f22.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257510",
+   "ko": "Takafumi Mitani",
+   "en": "Jujutsu Kaisen Season 2 · #45 (S2 #21)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 834,
+   "arts": "Unknown, Takafumi Mitani",
+   "fx": [
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 257510,
+    "u": "https://www.sakugabooru.com/data/0f358fc8ae330376a0943df3ec285822.mp4"
+   }
+  },
+  {
+   "id": "ajjk-136095",
+   "ko": "Eiji Komatsu, Norimoto Tokura 외 1명",
+   "en": "Jujutsu Kaisen · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 834,
+   "arts": "Eiji Komatsu, Norimoto Tokura, Shota Goshozono",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 136095,
+    "u": "https://www.sakugabooru.com/data/76728e6e110bf2176c8ffa576f071da5.mp4"
+   }
+  },
+  {
+   "id": "ajjk-148746",
+   "ko": "Eiji Komatsu, Masahiro Sunaga",
+   "en": "Jujutsu Kaisen · #23",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 830,
+   "arts": "Eiji Komatsu, Masahiro Sunaga",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 148746,
+    "u": "https://www.sakugabooru.com/data/5f64147be16de7021271d4e8e0f418bb.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257508",
+   "ko": "Bs Kim",
+   "en": "Jujutsu Kaisen Season 2 · #45 (S2 #21)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 826,
+   "arts": "Bs Kim",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257508,
+    "u": "https://www.sakugabooru.com/data/e2b996755726c29569a123a2ffbc7a79.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250145",
+   "ko": "Atsushi Nakagawa, Guangxu Wu 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #36 (S2 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 823,
+   "arts": "Atsushi Nakagawa, Guangxu Wu, Tomoyo Nakayama",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250145,
+    "u": "https://www.sakugabooru.com/data/7f163d5e2c3e74198eb82d05fb974c67.mp4"
+   }
+  },
+  {
+   "id": "ajjk-240076",
+   "ko": "Gem",
+   "en": "Jujutsu Kaisen Season 2 · #26 (S2 #02)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 821,
+   "arts": "Unknown, Gem",
+   "fx": [
+    "물·액체",
+    "바람",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 240076,
+    "u": "https://www.sakugabooru.com/data/ac25cba77e28c20f62c5cf7acaef263f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-237586",
+   "ko": "Yurika Nakanishi",
+   "en": "Jujutsu Kaisen Season 2 · #33 (S2 #09)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 820,
+   "arts": "Yurika Nakanishi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 237586,
+    "u": "https://www.sakugabooru.com/data/b889f7996b1ad0980ac50c8aa34f44c6.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245208",
+   "ko": "Benjamin Faure, Hayato Kurosaki",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 818,
+   "arts": "Benjamin Faure, Hayato Kurosaki",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 245208,
+    "u": "https://www.sakugabooru.com/data/3e0354cfe36924e3fd4689b86da38341.mp4"
+   }
+  },
+  {
+   "id": "ajjk-238801",
+   "ko": "Dorian Coulon, Glasround 외 2명",
+   "en": "Jujutsu Kaisen Season 2 · #35 (S2 #11)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 818,
+   "arts": "Dorian Coulon, Glasround, Hayato Kurosaki, Yuuki",
+   "fx": [
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 238801,
+    "u": "https://www.sakugabooru.com/data/f1a97cde8ac39920f1af900dbc9ba8ec.mp4"
+   }
+  },
+  {
+   "id": "ajjk-301175",
+   "ko": "Daniel Kim, Teiadam",
+   "en": "Jujutsu Kaisen Season 3 · #56 (S3 #09)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 818,
+   "arts": "Daniel Kim, Teiadam",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 301175,
+    "u": "https://www.sakugabooru.com/data/6c7df4d396fe1236bd487acc8f0a6e57.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250150",
+   "ko": "Kazuto Arai, Satoshi Sakai",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 814,
+   "arts": "Kazuto Arai, Satoshi Sakai",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250150,
+    "u": "https://www.sakugabooru.com/data/4d1d819010e5ca82f9d6b19157e7499f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245207",
+   "ko": "Fei Hung",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 811,
+   "arts": "Fei Hung",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 245207,
+    "u": "https://www.sakugabooru.com/data/c915fe985e66d08165411cfdc4bf2773.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257573",
+   "ko": "Hachi, Masayuki Tachibana 외 1명",
+   "en": "Jujutsu Kaisen Season 2 · #46 (S2 #22)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 811,
+   "arts": "Unknown, Hachi, Masayuki Tachibana, Souta Yamazaki",
+   "fx": [
+    "얼음",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257573,
+    "u": "https://www.sakugabooru.com/data/67855d33019bc3a35cce577380367c32.mp4"
+   }
+  },
+  {
+   "id": "ajjk-243078",
+   "ko": "Proro, Takahito Katayama",
+   "en": "Jujutsu Kaisen Season 2 · #28 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 808,
+   "arts": "Proro, Takahito Katayama",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 243078,
+    "u": "https://www.sakugabooru.com/data/a5d72488d120d438fd3e58a981f8fb1c.mp4"
+   }
+  },
+  {
+   "id": "ajjk-247665",
+   "ko": "Dorian Coulon",
+   "en": "Jujutsu Kaisen Season 2 · #35 (S2 #11)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 805,
+   "arts": "Dorian Coulon",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 247665,
+    "u": "https://www.sakugabooru.com/data/e0a3c4f161bfcc6f88a997229597d91f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245205",
+   "ko": "Kaito Tomioka",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 798,
+   "arts": "Kaito Tomioka",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 245205,
+    "u": "https://www.sakugabooru.com/data/bbb1da069ebcdc9bfe57133e7fad1935.mp4"
+   }
+  },
+  {
+   "id": "ajjk-204757",
+   "ko": "Hayato Kurosaki, Takashi Tomioka",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 793,
+   "arts": "Hayato Kurosaki, Takashi Tomioka",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204757,
+    "u": "https://www.sakugabooru.com/data/3588611dd11e7a065f4797507edc470b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-139775",
+   "ko": "Hiroya Iijima, Sunghoo Park",
+   "en": "Jujutsu Kaisen · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 792,
+   "arts": "Unknown, Hiroya Iijima, Sunghoo Park",
+   "fx": [
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 139775,
+    "u": "https://www.sakugabooru.com/data/2fbfda0543375a1fe8d0546171ce6918.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250159",
+   "ko": "Juny",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 790,
+   "arts": "Juny",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250159,
+    "u": "https://www.sakugabooru.com/data/4592bb61a9a78199934e7862ece2ca9f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-299108",
+   "ko": "Yooto",
+   "en": "Jujutsu Kaisen Season 3 · #52 (S3 #05)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 778,
+   "arts": "Yooto",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 299108,
+    "u": "https://www.sakugabooru.com/data/de6112e28571fa1df7d6c24b6e1b43a7.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245493",
+   "ko": "Shinsaku Kozuma",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 777,
+   "arts": "Shinsaku Kozuma",
+   "fx": [
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 245493,
+    "u": "https://www.sakugabooru.com/data/c9602be0b7d4ad2586b602dadc39a888.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245206",
+   "ko": "Kosuke Kato",
+   "en": "Jujutsu Kaisen Season 2 · #31 (S2 #07)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 764,
+   "arts": "Kosuke Kato",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 245206,
+    "u": "https://www.sakugabooru.com/data/d2f4fc6b71c038f68db9dbee89eb61a3.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255360",
+   "ko": "Bebert, Glasround 외 4명",
+   "en": "Jujutsu Kaisen Season 2 · #44 (S2 #20)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 762,
+   "arts": "Bebert, Glasround, Hayato Kurosaki, Mitchell Gonzales, Toshiyuki Sato, Yuji Tokuno",
+   "fx": [
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255360,
+    "u": "https://www.sakugabooru.com/data/b6f500bbfee84378d9d8ea6be83277dc.mp4"
+   }
+  },
+  {
+   "id": "ajjk-228564",
+   "ko": "Ryu Nakayama",
+   "en": "Jujutsu Kaisen · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 750,
+   "arts": "Ryu Nakayama",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228564,
+    "u": "https://www.sakugabooru.com/data/8fb668c7969f59db7b164330899684a7.mp4"
+   }
+  },
+  {
+   "id": "ajjk-170704",
+   "ko": "Lzyboost, Sunghoo Park",
+   "en": "Jujutsu Kaisen · #06 (SD: Sunghoo Par",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 749,
+   "arts": "Lzyboost, Sunghoo Park",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 170704,
+    "u": "https://www.sakugabooru.com/data/429296db5bd4011c17b6e59495c15d67.mp4"
+   }
+  },
+  {
+   "id": "ajjk-302722",
+   "ko": "Yen Bm",
+   "en": "Jujutsu Kaisen Season 3 · #59 (S3 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 746,
+   "arts": "Yen Bm",
+   "fx": [
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302722,
+    "u": "https://www.sakugabooru.com/data/d41e391ed80f29b310307867ce147644.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257571",
+   "ko": "Akiko Kudo, Sota Shigetsugu",
+   "en": "Jujutsu Kaisen Season 2 · #46 (S2 #22)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 745,
+   "arts": "Akiko Kudo, Unknown, Sota Shigetsugu",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257571,
+    "u": "https://www.sakugabooru.com/data/54d530fd110bbae3d30cfc8148cc17a9.mp4"
+   }
+  },
+  {
+   "id": "ajjk-148744",
+   "ko": "Sunghoo Park",
+   "en": "Jujutsu Kaisen · #23",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 740,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 148744,
+    "u": "https://www.sakugabooru.com/data/20cdafe2361f4901162d951a90af4b5f.mp4"
+   }
+  },
+  {
+   "id": "ajjk-313446",
+   "ko": "Kazuto Arai, Takumi Sunakohara",
+   "en": "Jujutsu Kaisen Season 3 · #59 (S3 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 733,
+   "arts": "Kazuto Arai, Takumi Sunakohara",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 313446,
+    "u": "https://www.sakugabooru.com/data/1791e45cf6a72c0ce979e247d988eecb.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250175",
+   "ko": "Shouichi",
+   "en": "Jujutsu Kaisen Season 2 · #38 (S2 #14)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 730,
+   "arts": "Shouichi",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250175,
+    "u": "https://www.sakugabooru.com/data/c6f25833992d7a975b637f041743fe74.mp4"
+   }
+  },
+  {
+   "id": "ajjk-170089",
+   "ko": "Mehdi Aouichaoui",
+   "en": "Jujutsu Kaisen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 727,
+   "arts": "Mehdi Aouichaoui",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 170089,
+    "u": "https://www.sakugabooru.com/data/6d904466fc5e751c984c35e7a450c7f1.mp4"
+   }
+  },
+  {
+   "id": "ajjk-255351",
+   "ko": "Daisuke Murata",
+   "en": "Jujutsu Kaisen Season 2 · #44 (S2 #20)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 721,
+   "arts": "Daisuke Murata",
+   "fx": [
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 255351,
+    "u": "https://www.sakugabooru.com/data/d93d37f01b3325395d07e9c3e635bf3b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-299996",
+   "ko": "Daniel Kim",
+   "en": "Jujutsu Kaisen Season 3 · #51 (S3 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 721,
+   "arts": "Daniel Kim",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 299996,
+    "u": "https://www.sakugabooru.com/data/aba8ccde1dedd37e3c69549878085652.mp4"
+   }
+  },
+  {
+   "id": "ajjk-245203",
+   "ko": "Shinsaku Kozuma",
+   "en": "Jujutsu Kaisen Season 2 · #30 (S2 #06)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 720,
+   "arts": "Shinsaku Kozuma",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 245203,
+    "u": "https://www.sakugabooru.com/data/3dabc2ac1c0622602b0fde47210e5f4a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-299109",
+   "ko": "Obrian Bennie",
+   "en": "Jujutsu Kaisen Season 3 · #52 (S3 #05)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 716,
+   "arts": "Obrian Bennie",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 299109,
+    "u": "https://www.sakugabooru.com/data/b7c8f6574876bf030ef0b4a7500e5e72.mp4"
+   }
+  },
+  {
+   "id": "ajjk-166375",
+   "ko": "Vercreek",
+   "en": "Jujutsu Kaisen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 706,
+   "arts": "Vercreek",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 166375,
+    "u": "https://www.sakugabooru.com/data/1cde960552af31ffd4d42fd99fc167c6.mp4"
+   }
+  },
+  {
+   "id": "ajjk-233002",
+   "ko": "Yoshihide Ideue",
+   "en": "Jujutsu Kaisen Season 2 · #28 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 705,
+   "arts": "Yoshihide Ideue",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 233002,
+    "u": "https://www.sakugabooru.com/data/ee62a66f3ed4d453104a6114fc140d5a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-137799",
+   "ko": "Norimoto Tokura, Shota Goshozono 외 1명",
+   "en": "Jujutsu Kaisen · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 701,
+   "arts": "Unknown, Norimoto Tokura, Shota Goshozono, Vincent Cooper",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 137799,
+    "u": "https://www.sakugabooru.com/data/9d7ca71932956cf09be899502a3930b9.mp4"
+   }
+  },
+  {
+   "id": "ajjk-146041",
+   "ko": "Tatsuya Yoshihara",
+   "en": "Jujutsu Kaisen · #19",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen",
+   "role": "",
+   "ver": "",
+   "score": 700,
+   "arts": "Tatsuya Yoshihara",
+   "fx": [
+    "번개",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 146041,
+    "u": "https://www.sakugabooru.com/data/53ccb0697bf435771de1a9912117da8b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-250149",
+   "ko": "Kazuto Arai",
+   "en": "Jujutsu Kaisen Season 2 · #37 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 698,
+   "arts": "Unknown, Kazuto Arai",
+   "fx": [
+    "빔",
+    "물·액체",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 250149,
+    "u": "https://www.sakugabooru.com/data/ed705a5d7bed875dfbadbee0672ed65b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-208866",
+   "ko": "Yuki Sato",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 692,
+   "arts": "Yuki Sato",
+   "fx": [
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208866,
+    "u": "https://www.sakugabooru.com/data/c78f7815c15b962f799189ffa94dfe7b.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257506",
+   "ko": "Shota Goshozono",
+   "en": "Jujutsu Kaisen Season 2 · #45 (S2 #21)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 691,
+   "arts": "Shota Goshozono",
+   "fx": [
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 257506,
+    "u": "https://www.sakugabooru.com/data/033eb265bf53214ae29d8c78c43c3d6a.mp4"
+   }
+  },
+  {
+   "id": "ajjk-302702",
+   "ko": "Masahiro Tokumaru, Shoutarou Tamemizu",
+   "en": "Jujutsu Kaisen Season 3 · #59 (S3 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 689,
+   "arts": "Masahiro Tokumaru, Shoutarou Tamemizu",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 302702,
+    "u": "https://www.sakugabooru.com/data/c2970996d73fd6df7d58a7e4c0bb5cae.mp4"
+   }
+  },
+  {
+   "id": "ajjk-252446",
+   "ko": "Eri Taguchi",
+   "en": "Jujutsu Kaisen Season 2 · #41 (S2 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 688,
+   "arts": "Eri Taguchi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252446,
+    "u": "https://www.sakugabooru.com/data/40244bd44226be72152f87e67afe7c85.mp4"
+   }
+  },
+  {
+   "id": "ajjk-204769",
+   "ko": "Sunghoo Park",
+   "en": "Jujutsu Kaisen 0 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen 0",
+   "role": "",
+   "ver": "",
+   "score": 687,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 204769,
+    "u": "https://www.sakugabooru.com/data/5a4fd5cdc80ef3546c8f2c82d428bcb3.mp4"
+   }
+  },
+  {
+   "id": "ajjk-257570",
+   "ko": "Hoodieboi",
+   "en": "Jujutsu Kaisen Season 2 · #46 (S2 #22)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 2",
+   "role": "",
+   "ver": "",
+   "score": 677,
+   "arts": "Unknown, Hoodieboi",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 257570,
+    "u": "https://www.sakugabooru.com/data/4cf264f1ab7f9f294b45b868ff50fa31.mp4"
+   }
+  },
+  {
+   "id": "ajjk-302716",
+   "ko": "Takumi Sunakohara",
+   "en": "Jujutsu Kaisen Season 3 · #59 (S3 #12)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jujutsu Kaisen Season 3",
+   "role": "",
+   "ver": "",
+   "score": 675,
+   "arts": "Takumi Sunakohara",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302716,
+    "u": "https://www.sakugabooru.com/data/52d878267d9a835474ba539cb2150c4e.mp4"
    }
   }
  ],

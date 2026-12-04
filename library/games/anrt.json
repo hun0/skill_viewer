@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘naruto -boruto:_naruto_next_generations -boruto:_naruto_the_movie effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 50개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘naruto -boruto:_naruto_next_generations -boruto:_naruto_the_movie effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 74개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=naruto+-boruto:_naruto_next_generations+-boruto:_naruto_the_movie+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · Naruto</a>",
  "roster": [
   {
@@ -1110,6 +1110,527 @@
    "sk": {
     "p": 111551,
     "u": "https://www.sakugabooru.com/data/f24ba0da50e2f889384b181b1bee614f.mp4"
+   }
+  },
+  {
+   "id": "anrt-154076",
+   "ko": "Naoki Kobayashi",
+   "en": "Naruto Shippuuden · NCOP19v1",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 862,
+   "arts": "Naoki Kobayashi",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 154076,
+    "u": "https://www.sakugabooru.com/data/7b29520adc12a4b32dc1aa1dc58dc8aa.mp4"
+   }
+  },
+  {
+   "id": "anrt-118549",
+   "ko": "Norio Matsumoto",
+   "en": "Naruto Sd: Rock Lee no Seishun Full-power Ninden · #51",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Sd: Rock Lee no Seishun Fu…",
+   "role": "",
+   "ver": "",
+   "score": 850,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 118549,
+    "u": "https://www.sakugabooru.com/data/871cb0bbc236f0e8b63c7b263c612e9e.mp4"
+   }
+  },
+  {
+   "id": "anrt-175385",
+   "ko": "Hiroyuki Yamashita",
+   "en": "Naruto Shippuuden · NCOP6",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 826,
+   "arts": "Hiroyuki Yamashita",
+   "fx": [
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 175385,
+    "u": "https://www.sakugabooru.com/data/41488d3f34db00d99017897e3ef62e38.mp4"
+   }
+  },
+  {
+   "id": "anrt-196837",
+   "ko": "Chengxi Huang",
+   "en": "Naruto Shippuuden · #477",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 824,
+   "arts": "Chengxi Huang",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196837,
+    "u": "https://www.sakugabooru.com/data/9d06ec67f2bc9c44fd0bc88f54a980be.mp4"
+   }
+  },
+  {
+   "id": "anrt-103514",
+   "ko": "Tokuyuki Matsutake",
+   "en": "Naruto Shippuuden · #166",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 816,
+   "arts": "Unknown, Tokuyuki Matsutake",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "CG"
+   ],
+   "sk": {
+    "p": 103514,
+    "u": "https://www.sakugabooru.com/data/4ac9d5f9d9b9b8c90dc6a348e8956010.mp4"
+   }
+  },
+  {
+   "id": "anrt-121918",
+   "ko": "Norio Matsumoto",
+   "en": "Naruto (2002) · #071",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto (2002)",
+   "role": "",
+   "ver": "",
+   "score": 812,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "물·액체",
+    "파편"
+   ],
+   "sk": {
+    "p": 121918,
+    "u": "https://www.sakugabooru.com/data/aa6c8d501ae72b26c32e8e88fc000590.mp4"
+   }
+  },
+  {
+   "id": "anrt-164552",
+   "ko": "Tokuyuki Matsutake",
+   "en": "Naruto (2002) · #133",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto (2002)",
+   "role": "",
+   "ver": "",
+   "score": 806,
+   "arts": "Tokuyuki Matsutake",
+   "fx": [
+    "불",
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 164552,
+    "u": "https://www.sakugabooru.com/data/dfae97fd4fc3723a62b00296c8b41bbe.mp4"
+   }
+  },
+  {
+   "id": "anrt-249885",
+   "ko": "Hiroyuki Yamashita",
+   "en": "Naruto Shippuuden · #137",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 795,
+   "arts": "Hiroyuki Yamashita",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 249885,
+    "u": "https://www.sakugabooru.com/data/2b9d7ac414ab1f8bc27f54287a8a3240.mp4"
+   }
+  },
+  {
+   "id": "anrt-196826",
+   "ko": "Teruaki Tokumaru",
+   "en": "Naruto Shippuuden · #476",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 786,
+   "arts": "Teruaki Tokumaru",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196826,
+    "u": "https://www.sakugabooru.com/data/3734088659a25f7f8766ac37f5488e69.mp4"
+   }
+  },
+  {
+   "id": "anrt-196840",
+   "ko": "Eri Taguchi",
+   "en": "Naruto Shippuuden · #477",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 774,
+   "arts": "Eri Taguchi",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196840,
+    "u": "https://www.sakugabooru.com/data/b1b683ac910ff91c9a47ef0baf117c62.mp4"
+   }
+  },
+  {
+   "id": "anrt-121921",
+   "ko": "Norio Matsumoto",
+   "en": "Naruto (2002) · #071",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto (2002)",
+   "role": "",
+   "ver": "",
+   "score": 773,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "파편"
+   ],
+   "sk": {
+    "p": 121921,
+    "u": "https://www.sakugabooru.com/data/a3241e02097e41bd9c051065546f930e.mp4"
+   }
+  },
+  {
+   "id": "anrt-175546",
+   "ko": "Ryu Nakayama, Shingo Yamashita",
+   "en": "Naruto Shippuuden · NCOP13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 769,
+   "arts": "Ryu Nakayama, Shingo Yamashita",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 175546,
+    "u": "https://www.sakugabooru.com/data/985f0faf71a279ee405617b36fbaafa4.mp4"
+   }
+  },
+  {
+   "id": "anrt-272120",
+   "ko": "Nozomu Abe",
+   "en": "Naruto (2002) · #124",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto (2002)",
+   "role": "",
+   "ver": "",
+   "score": 767,
+   "arts": "Nozomu Abe",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 272120,
+    "u": "https://www.sakugabooru.com/data/87b67b38a9012821e891894a48fed08e.mp4"
+   }
+  },
+  {
+   "id": "anrt-206046",
+   "ko": "Hiroyuki Yamashita",
+   "en": "Naruto Shippuuden · NCED29",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 765,
+   "arts": "Hiroyuki Yamashita",
+   "fx": [
+    "번개",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 206046,
+    "u": "https://www.sakugabooru.com/data/df6073fc29125c7420455b7d57b14c66.mp4"
+   }
+  },
+  {
+   "id": "anrt-121582",
+   "ko": "Unknown",
+   "en": "Naruto (2002) · #017",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto (2002)",
+   "role": "",
+   "ver": "",
+   "score": 762,
+   "arts": "Unknown",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 121582,
+    "u": "https://www.sakugabooru.com/data/b8f83d4746e5f43255219574b7f3fc46.mp4"
+   }
+  },
+  {
+   "id": "anrt-111549",
+   "ko": "Shingo Yamashita",
+   "en": "Naruto Shippuuden · #167",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 749,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 111549,
+    "u": "https://www.sakugabooru.com/data/c5afc1a46f025ea2bf541845df82f491.mp4"
+   }
+  },
+  {
+   "id": "anrt-248496",
+   "ko": "Hiroyuki Yamashita",
+   "en": "Naruto Shippuuden · #123",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 734,
+   "arts": "Hiroyuki Yamashita",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 248496,
+    "u": "https://www.sakugabooru.com/data/25b70f993faf7ef1ca44004e57c8ad59.mp4"
+   }
+  },
+  {
+   "id": "anrt-164556",
+   "ko": "Norio Matsumoto",
+   "en": "Naruto (2002) · #133",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto (2002)",
+   "role": "",
+   "ver": "",
+   "score": 704,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 164556,
+    "u": "https://www.sakugabooru.com/data/89a40a21ead1c33bfab41c27f76ae65a.mp4"
+   }
+  },
+  {
+   "id": "anrt-175389",
+   "ko": "Norio Matsumoto",
+   "en": "Naruto Shippuuden · NCOP6",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 701,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "물·액체"
+   ],
+   "sk": {
+    "p": 175389,
+    "u": "https://www.sakugabooru.com/data/cb384cabdc9c5c2166d8956d25219f87.mp4"
+   }
+  },
+  {
+   "id": "anrt-154087",
+   "ko": "Hidetsugu Ito",
+   "en": "Naruto Shippuuden · NCOP20",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 692,
+   "arts": "Unknown, Hidetsugu Ito",
+   "fx": [
+    "번개",
+    "물·액체",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 154087,
+    "u": "https://www.sakugabooru.com/data/2c1f62e60210971bb3dc189352f02c31.mp4"
+   }
+  },
+  {
+   "id": "anrt-196835",
+   "ko": "Shingo Fujii",
+   "en": "Naruto Shippuuden · #477",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 692,
+   "arts": "Shingo Fujii",
+   "fx": [
+    "번개"
+   ],
+   "sk": {
+    "p": 196835,
+    "u": "https://www.sakugabooru.com/data/1f67ed1028f3e1e9dd4736eaa41b8242.mp4"
+   }
+  },
+  {
+   "id": "anrt-196830",
+   "ko": "Chengxi Huang",
+   "en": "Naruto Shippuuden · #476",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 687,
+   "arts": "Chengxi Huang",
+   "fx": [
+    "번개",
+    "폭발",
+    "물·액체",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196830,
+    "u": "https://www.sakugabooru.com/data/c31f049d6f89337a10be7a4747a4992d.mp4"
+   }
+  },
+  {
+   "id": "anrt-118144",
+   "ko": "Shinji Hashimoto",
+   "en": "Naruto Movie 2: Legend of the Stone of Gelel",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Movie 2: Legend of the Sto…",
+   "role": "",
+   "ver": "",
+   "score": 684,
+   "arts": "Shinji Hashimoto",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 118144,
+    "u": "https://www.sakugabooru.com/data/9f17933c303caa42863708d738be125a.mp4"
+   }
+  },
+  {
+   "id": "anrt-196839",
+   "ko": "Hiroyuki Yamashita",
+   "en": "Naruto Shippuuden · #477 (ED/",
+   "zh": "",
+   "rarity": "",
+   "attr": "Naruto Shippuuden",
+   "role": "",
+   "ver": "",
+   "score": 677,
+   "arts": "Unknown, Hiroyuki Yamashita",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196839,
+    "u": "https://www.sakugabooru.com/data/075c3d7aee2368fb809d005db3355488.mp4"
    }
   }
  ],

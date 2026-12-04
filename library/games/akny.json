@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘kimetsu_no_yaiba_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 20개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘kimetsu_no_yaiba_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 27개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=kimetsu_no_yaiba_series+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · Demon Slayer</a>",
  "roster": [
   {
@@ -480,6 +480,169 @@
    "sk": {
     "p": 229077,
     "u": "https://www.sakugabooru.com/data/6e74aed18394e240ce995e6ccafe06c9.mp4"
+   }
+  },
+  {
+   "id": "akny-259893",
+   "ko": "Nozomu Abe",
+   "en": "Kimetsu no Yaiba Hashira Geiko-hen · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kimetsu no Yaiba Hashira Geiko-hen",
+   "role": "",
+   "ver": "",
+   "score": 790,
+   "arts": "Nozomu Abe",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 259893,
+    "u": "https://www.sakugabooru.com/data/3c7b04dd8583f634434cc84d02af69dd.mp4"
+   }
+  },
+  {
+   "id": "akny-179613",
+   "ko": "Masayuki Kunihiro",
+   "en": "Kimetsu no Yaiba Mugen Train · Movie",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kimetsu no Yaiba Mugen Train",
+   "role": "",
+   "ver": "",
+   "score": 788,
+   "arts": "Masayuki Kunihiro",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 179613,
+    "u": "https://www.sakugabooru.com/data/465b8d2804f7c0a19a04f1a9102ef805.mp4"
+   }
+  },
+  {
+   "id": "akny-192370",
+   "ko": "Masayuki Kunihiro",
+   "en": "Kimetsu no Yaiba Yuukaku-hen · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kimetsu no Yaiba Yuukaku-hen",
+   "role": "",
+   "ver": "",
+   "score": 775,
+   "arts": "Masayuki Kunihiro",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 192370,
+    "u": "https://www.sakugabooru.com/data/febcbcf8b2da85bd131c8a2951fe8735.mp4"
+   }
+  },
+  {
+   "id": "akny-199446",
+   "ko": "Kazuhiro Miwa, Shun Yamaoka",
+   "en": "Kimetsu no Yaiba Yuukaku-hen · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kimetsu no Yaiba Yuukaku-hen",
+   "role": "",
+   "ver": "",
+   "score": 770,
+   "arts": "Kazuhiro Miwa, Shun Yamaoka",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 199446,
+    "u": "https://www.sakugabooru.com/data/d26d7369f2e6e5254abadc74e7e02fa0.mp4"
+   }
+  },
+  {
+   "id": "akny-246041",
+   "ko": "Masayuki Kunihiro",
+   "en": "Kimetsu no Yaiba Katanakaji no Sato-hen · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kimetsu no Yaiba Katanakaji no Sa…",
+   "role": "",
+   "ver": "",
+   "score": 749,
+   "arts": "Masayuki Kunihiro",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 246041,
+    "u": "https://www.sakugabooru.com/data/86688d5795c379bb48f909462be048f7.mp4"
+   }
+  },
+  {
+   "id": "akny-246117",
+   "ko": "Masayuki Kunihiro",
+   "en": "Kimetsu no Yaiba Katanakaji no Sato-hen · #11",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kimetsu no Yaiba Katanakaji no Sa…",
+   "role": "",
+   "ver": "",
+   "score": 720,
+   "arts": "Unknown, Masayuki Kunihiro",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 246117,
+    "u": "https://www.sakugabooru.com/data/c7bd0aef88f20f97fddce7ee02265a1a.mp4"
+   }
+  },
+  {
+   "id": "akny-195946",
+   "ko": "Masayuki Kunihiro",
+   "en": "Kimetsu no Yaiba Yuukaku-hen · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kimetsu no Yaiba Yuukaku-hen",
+   "role": "",
+   "ver": "",
+   "score": 712,
+   "arts": "Masayuki Kunihiro",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 195946,
+    "u": "https://www.sakugabooru.com/data/0133f9a15480106ebd9c2d47dacf1d77.mp4"
    }
   }
  ],

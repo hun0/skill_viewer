@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘my_hero_academia_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 50개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘my_hero_academia_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 76개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=my_hero_academia_series+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · My Hero Academia</a>",
  "roster": [
   {
@@ -1211,6 +1211,613 @@
    "sk": {
     "p": 290888,
     "u": "https://www.sakugabooru.com/data/26d83d1b59b2141a87f243979165b654.mp4"
+   }
+  },
+  {
+   "id": "amha-217317",
+   "ko": "Yuki Hayashi",
+   "en": "My Hero Academia · #117 (S6 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 817,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 217317,
+    "u": "https://www.sakugabooru.com/data/6885c8995a4c12f3567465f962549038.mp4"
+   }
+  },
+  {
+   "id": "amha-229840",
+   "ko": "Shuhei Fukuda",
+   "en": "My Hero Academia · #132 (S6 #19)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 798,
+   "arts": "Shuhei Fukuda",
+   "fx": [
+    "번개",
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 229840,
+    "u": "https://www.sakugabooru.com/data/a9bd8927c05095720af0db8ebb6c999e.mp4"
+   }
+  },
+  {
+   "id": "amha-280191",
+   "ko": "Yuuta Kiso",
+   "en": "My Hero Academia Movie 1: Two Heroes · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 1: Two Her…",
+   "role": "",
+   "ver": "",
+   "score": 798,
+   "arts": "Yuuta Kiso",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "미사일",
+    "CG"
+   ],
+   "sk": {
+    "p": 280191,
+    "u": "https://www.sakugabooru.com/data/64b574b28f7f75cff1132d994f8f00b1.mp4"
+   }
+  },
+  {
+   "id": "amha-208548",
+   "ko": "Sakiko Uda",
+   "en": "My Hero Academia · #061 (S3 #23)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 796,
+   "arts": "Sakiko Uda",
+   "fx": [
+    "번개",
+    "물·액체",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208548,
+    "u": "https://www.sakugabooru.com/data/5e9bc265b2439aa8bf93a65f4355fdbc.mp4"
+   }
+  },
+  {
+   "id": "amha-145782",
+   "ko": "Shuhei Fukuda",
+   "en": "My Hero Academia · #088 (S4 #25)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 788,
+   "arts": "Shuhei Fukuda",
+   "fx": [
+    "불",
+    "빔",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 145782,
+    "u": "https://www.sakugabooru.com/data/2b28be52fd6720eb5000d1d2ab778b73.mp4"
+   }
+  },
+  {
+   "id": "amha-263693",
+   "ko": "Kouki Fujimoto",
+   "en": "My Hero Academia · #059 (S3 #21)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 784,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "불",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 263693,
+    "u": "https://www.sakugabooru.com/data/9e00e7fc9a48996355d516027e671105.mp4"
+   }
+  },
+  {
+   "id": "amha-268657",
+   "ko": "Kouki Fujimoto",
+   "en": "My Hero Academia · #085 (S4 #22)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 774,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "번개",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 268657,
+    "u": "https://www.sakugabooru.com/data/2a412d4bd55b3da7c8503e0358bd3c2d.mp4"
+   }
+  },
+  {
+   "id": "amha-201366",
+   "ko": "Itsuki Tsuchigami",
+   "en": "My Hero Academia · #007",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 774,
+   "arts": "Itsuki Tsuchigami",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 201366,
+    "u": "https://www.sakugabooru.com/data/e7aea21c0d2aea61c199b3866f400ca6.mp4"
+   }
+  },
+  {
+   "id": "amha-280204",
+   "ko": "Yuki Hayashi",
+   "en": "My Hero Academia Movie 1: Two Heroes · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 1: Two Her…",
+   "role": "",
+   "ver": "",
+   "score": 770,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 280204,
+    "u": "https://www.sakugabooru.com/data/8f7383fb6607e0e8216d604ed7e573d1.mp4"
+   }
+  },
+  {
+   "id": "amha-290887",
+   "ko": "Chihching Lai, Yoshimichi Kameda",
+   "en": "My Hero Academia Movie 4: You're Next · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 4: You're …",
+   "role": "",
+   "ver": "",
+   "score": 770,
+   "arts": "Chihching Lai, Yoshimichi Kameda",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 290887,
+    "u": "https://www.sakugabooru.com/data/d38493821543e7cbfa986cb1078ff48f.mp4"
+   }
+  },
+  {
+   "id": "amha-127378",
+   "ko": "Norimitsu Suzuki",
+   "en": "My Hero Academia Movie 2: Heroes Rising · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 2: Heroes …",
+   "role": "",
+   "ver": "",
+   "score": 767,
+   "arts": "Norimitsu Suzuki",
+   "fx": [
+    "빔",
+    "연기",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 127378,
+    "u": "https://www.sakugabooru.com/data/1997c355e8f05059aebb356dbecf5f89.mp4"
+   }
+  },
+  {
+   "id": "amha-192128",
+   "ko": "Yuki Sato",
+   "en": "My Hero Academia · #041 (S3 #03)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 749,
+   "arts": "Yuki Sato",
+   "fx": [
+    "불",
+    "번개",
+    "빔",
+    "얼음",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 192128,
+    "u": "https://www.sakugabooru.com/data/454d766cc6c8bb63e06e1c2275c8ff57.mp4"
+   }
+  },
+  {
+   "id": "amha-280457",
+   "ko": "Osamu Murata, Shuu Sugita 외 2명",
+   "en": "My Hero Academia Movie 2: Heroes Rising · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 2: Heroes …",
+   "role": "",
+   "ver": "",
+   "score": 743,
+   "arts": "Osamu Murata, Shuu Sugita, Takafumi Mitani, Washio",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 280457,
+    "u": "https://www.sakugabooru.com/data/09168ce92cfcb538a084e5b5c95d54a9.mp4"
+   }
+  },
+  {
+   "id": "amha-281242",
+   "ko": "Sakiko Uda",
+   "en": "My Hero Academia · #042 (S3 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 731,
+   "arts": "Sakiko Uda",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편"
+   ],
+   "sk": {
+    "p": 281242,
+    "u": "https://www.sakugabooru.com/data/4e516c5d7c2f9c881cc97575f0c47038.mp4"
+   }
+  },
+  {
+   "id": "amha-268660",
+   "ko": "Kouki Fujimoto",
+   "en": "My Hero Academia · #085 (S4 #22)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 730,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 268660,
+    "u": "https://www.sakugabooru.com/data/eb6218d5c0414dc9ffc429bf25289956.mp4"
+   }
+  },
+  {
+   "id": "amha-180101",
+   "ko": "Yuki Hayashi",
+   "en": "My Hero Academia Movie 3: World Heroes Mission",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 3: World H…",
+   "role": "",
+   "ver": "",
+   "score": 719,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "번개",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 180101,
+    "u": "https://www.sakugabooru.com/data/19bab2993ea9e96c929f5f587289c855.mp4"
+   }
+  },
+  {
+   "id": "amha-290880",
+   "ko": "Toshiyuki Sato",
+   "en": "My Hero Academia Movie 4: You're Next · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 4: You're …",
+   "role": "",
+   "ver": "",
+   "score": 714,
+   "arts": "Toshiyuki Sato",
+   "fx": [
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 290880,
+    "u": "https://www.sakugabooru.com/data/ad60fe953a12d3d9c5b079e634580ba9.mp4"
+   }
+  },
+  {
+   "id": "amha-145790",
+   "ko": "Yuki Hayashi",
+   "en": "My Hero Academia · #088 (S4 #25)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 699,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "불",
+    "바람"
+   ],
+   "sk": {
+    "p": 145790,
+    "u": "https://www.sakugabooru.com/data/35936950889487d9f151b084f430cd65.mp4"
+   }
+  },
+  {
+   "id": "amha-293412",
+   "ko": "Ryoma Hattori",
+   "en": "My Hero Academia · #163 (S8 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 693,
+   "arts": "Ryoma Hattori",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "물·액체",
+    "스파크",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 293412,
+    "u": "https://www.sakugabooru.com/data/551d780e6bc6e6c4683b2da9c1b114cc.mp4"
+   }
+  },
+  {
+   "id": "amha-206948",
+   "ko": "Haruka Iida",
+   "en": "My Hero Academia · #115 (S6 #02)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 693,
+   "arts": "Haruka Iida",
+   "fx": [
+    "번개",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 206948,
+    "u": "https://www.sakugabooru.com/data/70ccf44b4008165ed813b087c92aea7e.mp4"
+   }
+  },
+  {
+   "id": "amha-268999",
+   "ko": "Norimitsu Suzuki",
+   "en": "My Hero Academia · #149 (S7 #11)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 691,
+   "arts": "Norimitsu Suzuki",
+   "fx": [
+    "빔",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 268999,
+    "u": "https://www.sakugabooru.com/data/0c69b8c28d1a7ede387cb5a1b7b29a78.mp4"
+   }
+  },
+  {
+   "id": "amha-185236",
+   "ko": "Hakuyu Go",
+   "en": "My Hero Academia · NCOP01",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 689,
+   "arts": "Hakuyu Go",
+   "fx": [
+    "파편"
+   ],
+   "sk": {
+    "p": 185236,
+    "u": "https://www.sakugabooru.com/data/4e15359d7f62edd5244de3d1b1299f11.mp4"
+   }
+  },
+  {
+   "id": "amha-281567",
+   "ko": "Sakiko Uda",
+   "en": "My Hero Academia · #068 (S4 #05)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 682,
+   "arts": "Sakiko Uda",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크"
+   ],
+   "sk": {
+    "p": 281567,
+    "u": "https://www.sakugabooru.com/data/34918735c0e310800e93205ef90f1897.mp4"
+   }
+  },
+  {
+   "id": "amha-180128",
+   "ko": "Yuki Sato",
+   "en": "My Hero Academia Movie 3: World Heroes Mission",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 3: World H…",
+   "role": "",
+   "ver": "",
+   "score": 673,
+   "arts": "Yuki Sato",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 180128,
+    "u": "https://www.sakugabooru.com/data/3bb949275ebde9524ce5eeec03e658e6.mp4"
+   }
+  },
+  {
+   "id": "amha-194823",
+   "ko": "Cedric Herole",
+   "en": "My Hero Academia · #049 (S3 #11)",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia",
+   "role": "",
+   "ver": "",
+   "score": 672,
+   "arts": "Cedric Herole",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 194823,
+    "u": "https://www.sakugabooru.com/data/c4e3de0caeb4cf028cd773bcb9620688.mp4"
+   }
+  },
+  {
+   "id": "amha-205011",
+   "ko": "Mai Toda",
+   "en": "My Hero Academia Movie 1: Two Heroes · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "My Hero Academia Movie 1: Two Her…",
+   "role": "",
+   "ver": "",
+   "score": 672,
+   "arts": "Mai Toda",
+   "fx": [
+    "불",
+    "폭발",
+    "얼음",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 205011,
+    "u": "https://www.sakugabooru.com/data/1621593e303219cd559f0c7e4c6a755b.mp4"
    }
   }
  ],

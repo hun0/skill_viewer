@@ -386,11 +386,11 @@ function esc(s) { return String(s ?? "").replace(/[&<>"]/g, ch => ({ "&":"&amp;"
 
 /* ---------- game switching ---------- */
 /* top level: 게임 (character libraries + 게임영상 모음) | 애니 (Sakugabooru titles, 전체 first) */
-/* 전투 연출이 특히 화려한 작품: 클립 50개씩, 드롭다운 맨 위 */
+/* 전투 연출이 특히 화려한 작품: 드롭다운 맨 위. 기타(aetc)는 작품별 맨 끝 */
 const ANI_TOP = ["anrt","abrt","amha","aopm","afate"].filter(k => ANI_KEYS.includes(k));
 const VIDEO_GROUPS = [
   ["전체", ["aall"]],
-  ["화려한 전투 (50개)", ANI_TOP],
+  ["화려한 전투", ANI_TOP],
   ["작품별", ANI_KEYS.filter(k => !ANI_TOP.includes(k))]
 ];
 const isVideo = g => !!(g && g.ani);

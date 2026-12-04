@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘pokemon effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 20개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘pokemon effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 21개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=pokemon+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · Pokémon</a>",
  "roster": [
   {
@@ -48,6 +48,27 @@
    "sk": {
     "p": 252543,
     "u": "https://www.sakugabooru.com/data/28cb9bef4772dc748d28a3e1cc4a80e5.mp4"
+   }
+  },
+  {
+   "id": "apkm-322428",
+   "ko": "Weilin Zhang",
+   "en": "Pokemon: Twilight Wings",
+   "zh": "",
+   "rarity": "",
+   "attr": "Pokemon: Twilight Wings",
+   "role": "",
+   "ver": "",
+   "score": 2182,
+   "arts": "Weilin Zhang",
+   "fx": [
+    "불",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 322428,
+    "u": "https://www.sakugabooru.com/data/60635379fea62a375500c5f32d307065.mp4"
    }
   },
   {

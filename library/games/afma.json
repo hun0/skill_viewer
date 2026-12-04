@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘fullmetal_alchemist effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 20개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘fullmetal_alchemist effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 33개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=fullmetal_alchemist+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · Fullmetal Alchemist</a>",
  "roster": [
   {
@@ -456,6 +456,295 @@
    "sk": {
     "p": 210213,
     "u": "https://www.sakugabooru.com/data/ea48599e5fec27f5bfdc8047e4867c85.mp4"
+   }
+  },
+  {
+   "id": "afma-215929",
+   "ko": "Hidetsugu Ito",
+   "en": "Fullmetal Alchemist Brotherhood · NCOP4",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist Brotherhood",
+   "role": "",
+   "ver": "",
+   "score": 1050,
+   "arts": "Hidetsugu Ito",
+   "fx": [
+    "번개",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215929,
+    "u": "https://www.sakugabooru.com/data/cbf90bbde53893208055cffa7850743c.mp4"
+   }
+  },
+  {
+   "id": "afma-185754",
+   "ko": "Satoru Utsunomiya",
+   "en": "Fullmetal Alchemist the Sacred Star of Milos · (Assistant",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist the Sacred St…",
+   "role": "",
+   "ver": "",
+   "score": 1045,
+   "arts": "Satoru Utsunomiya",
+   "fx": [
+    "번개",
+    "얼음",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 185754,
+    "u": "https://www.sakugabooru.com/data/be73219a534cb4935e5341048cf734cb.mp4"
+   }
+  },
+  {
+   "id": "afma-185755",
+   "ko": "Shingo Yamashita",
+   "en": "Fullmetal Alchemist the Sacred Star of Milos",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist the Sacred St…",
+   "role": "",
+   "ver": "",
+   "score": 991,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 185755,
+    "u": "https://www.sakugabooru.com/data/43f72bde21d027c86f1c1b67e5df3415.mp4"
+   }
+  },
+  {
+   "id": "afma-213666",
+   "ko": "Ryo-timo",
+   "en": "Fullmetal Alchemist Brotherhood · #23",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist Brotherhood",
+   "role": "",
+   "ver": "",
+   "score": 970,
+   "arts": "Ryo-timo",
+   "fx": [
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 213666,
+    "u": "https://www.sakugabooru.com/data/d97a91d9c74ff308797a84fac3047ca7.mp4"
+   }
+  },
+  {
+   "id": "afma-185713",
+   "ko": "Kiyotaka Oshiyama",
+   "en": "Fullmetal Alchemist the Sacred Star of Milos",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist the Sacred St…",
+   "role": "",
+   "ver": "",
+   "score": 951,
+   "arts": "Kiyotaka Oshiyama",
+   "fx": [
+    "불",
+    "번개",
+    "얼음",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 185713,
+    "u": "https://www.sakugabooru.com/data/efd7b11e72e1b41a75ce91b3d0037908.mp4"
+   }
+  },
+  {
+   "id": "afma-69067",
+   "ko": "Masahiro Sato, Yutaka Nakamura",
+   "en": "Fullmetal Alchemist (2003) · NCOP3",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist (2003)",
+   "role": "",
+   "ver": "",
+   "score": 923,
+   "arts": "Masahiro Sato, Yutaka Nakamura",
+   "fx": [
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 69067,
+    "u": "https://www.sakugabooru.com/data/58db691709fc087904bf19db169887bf.mp4"
+   }
+  },
+  {
+   "id": "afma-69064",
+   "ko": "Norimitsu Suzuki",
+   "en": "Fullmetal Alchemist (2003) · NCED4 (Solo KA)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist (2003)",
+   "role": "",
+   "ver": "",
+   "score": 913,
+   "arts": "Norimitsu Suzuki",
+   "fx": [
+    "번개",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 69064,
+    "u": "https://www.sakugabooru.com/data/1fff9324dade4765248a73abc82b9488.mp4"
+   }
+  },
+  {
+   "id": "afma-215930",
+   "ko": "Ikuo Kuwana, Shinichi Kurita 외 1명",
+   "en": "Fullmetal Alchemist Brotherhood · NCOP4",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist Brotherhood",
+   "role": "",
+   "ver": "",
+   "score": 905,
+   "arts": "Ikuo Kuwana, Shinichi Kurita, Yoshimichi Kameda",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215930,
+    "u": "https://www.sakugabooru.com/data/51d2eebc75bb61ac7af8195ded1bcd4d.mp4"
+   }
+  },
+  {
+   "id": "afma-193237",
+   "ko": "Yoshimichi Kameda",
+   "en": "Fullmetal Alchemist Brotherhood · #14",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist Brotherhood",
+   "role": "",
+   "ver": "",
+   "score": 850,
+   "arts": "Yoshimichi Kameda",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 193237,
+    "u": "https://www.sakugabooru.com/data/0204627550a7ef526d057e0d2040bbd5.mp4"
+   }
+  },
+  {
+   "id": "afma-69069",
+   "ko": "Yoshihiko Umakoshi, Yutaka Nakamura",
+   "en": "Fullmetal Alchemist (2003) · NCOP4",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist (2003)",
+   "role": "",
+   "ver": "",
+   "score": 754,
+   "arts": "Yoshihiko Umakoshi, Yutaka Nakamura",
+   "fx": [
+    "불",
+    "폭발",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 69069,
+    "u": "https://www.sakugabooru.com/data/6b39bebbb3892b20a67473058b235fc6.mp4"
+   }
+  },
+  {
+   "id": "afma-189607",
+   "ko": "Hironori Tanaka",
+   "en": "Fullmetal Alchemist Brotherhood · #43",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist Brotherhood",
+   "role": "",
+   "ver": "",
+   "score": 752,
+   "arts": "Hironori Tanaka",
+   "fx": [
+    "번개",
+    "얼음",
+    "물·액체",
+    "연기",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 189607,
+    "u": "https://www.sakugabooru.com/data/3a51204352f46c722c36d32ae50b471a.mp4"
+   }
+  },
+  {
+   "id": "afma-215922",
+   "ko": "Hidetsugu Ito",
+   "en": "Fullmetal Alchemist Brotherhood · NCOP1",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist Brotherhood",
+   "role": "",
+   "ver": "",
+   "score": 728,
+   "arts": "Hidetsugu Ito",
+   "fx": [
+    "폭발",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 215922,
+    "u": "https://www.sakugabooru.com/data/147b031486fb02808d44c9a90b949641.mp4"
+   }
+  },
+  {
+   "id": "afma-210343",
+   "ko": "Yutaka Nakamura",
+   "en": "Fullmetal Alchemist (2003) · #47",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fullmetal Alchemist (2003)",
+   "role": "",
+   "ver": "",
+   "score": 690,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 210343,
+    "u": "https://www.sakugabooru.com/data/5d854d7f6c432cd2de71e0197f475bcb.mp4"
    }
   }
  ],

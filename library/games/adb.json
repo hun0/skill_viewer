@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘dragon_ball_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 20개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘dragon_ball_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 54개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=dragon_ball_series+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · Dragon Ball</a>",
  "roster": [
   {
@@ -476,6 +476,784 @@
    "sk": {
     "p": 232952,
     "u": "https://www.sakugabooru.com/data/840f7922f0493497e97506d83f28374f.mp4"
+   }
+  },
+  {
+   "id": "adb-25197",
+   "ko": "Tadayoshi Yamamuro",
+   "en": "Dragon Ball Z · #232",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z",
+   "role": "",
+   "ver": "",
+   "score": 1080,
+   "arts": "Tadayoshi Yamamuro",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 25197,
+    "u": "https://www.sakugabooru.com/data/ac70393f61c93169d788b41c54e604df.mp4"
+   }
+  },
+  {
+   "id": "adb-179575",
+   "ko": "Takumi Yamamoto",
+   "en": "Dragon Ball Super: Broly",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super: Broly",
+   "role": "",
+   "ver": "",
+   "score": 1074,
+   "arts": "Takumi Yamamoto",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 179575,
+    "u": "https://www.sakugabooru.com/data/0a652ae899b58149db7474f076cff883.mp4"
+   }
+  },
+  {
+   "id": "adb-293851",
+   "ko": "Yuya Takahashi",
+   "en": "Dragon Ball Super · #131",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 1065,
+   "arts": "Yuya Takahashi",
+   "fx": [
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 293851,
+    "u": "https://www.sakugabooru.com/data/dc36f6a2d252a8d987f1f7e2ee08b62f.mp4"
+   }
+  },
+  {
+   "id": "adb-85375",
+   "ko": "Naotoshi Shida",
+   "en": "Dragon Ball Z 12: Fusion Reborn · DBZ Movie #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z 12: Fusion Reborn",
+   "role": "",
+   "ver": "",
+   "score": 1037,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "폭발",
+    "연기",
+    "변형"
+   ],
+   "sk": {
+    "p": 85375,
+    "u": "https://www.sakugabooru.com/data/1334403f330b625303e5c3f6cb844f84.mp4"
+   }
+  },
+  {
+   "id": "adb-275566",
+   "ko": "Ryo Onishi",
+   "en": "Dragon Ball Daima · #17",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Daima",
+   "role": "",
+   "ver": "",
+   "score": 1029,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 275566,
+    "u": "https://www.sakugabooru.com/data/9dc4e5a3bf0f992c4f56722a67310c6b.mp4"
+   }
+  },
+  {
+   "id": "adb-293819",
+   "ko": "Naotoshi Shida",
+   "en": "Dragon Ball Super · #095",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 1007,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "물·액체",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 293819,
+    "u": "https://www.sakugabooru.com/data/635ce69a3a6d7fdf4b6610b05b9cd57d.mp4"
+   }
+  },
+  {
+   "id": "adb-31390",
+   "ko": "Chisato Ikehira, Masayuki Sato",
+   "en": "Dragon Ball Z · #279",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z",
+   "role": "",
+   "ver": "",
+   "score": 999,
+   "arts": "Chisato Ikehira, Masayuki Sato",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 31390,
+    "u": "https://www.sakugabooru.com/data/75b9a864990fadd5e99cbff46fbac0b6.mp4"
+   }
+  },
+  {
+   "id": "adb-52459",
+   "ko": "Naotoshi Shida",
+   "en": "Dragon Ball Z · #088",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z",
+   "role": "",
+   "ver": "",
+   "score": 981,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 52459,
+    "u": "https://www.sakugabooru.com/data/3237a20296c154d1566793615cc79367.mp4"
+   }
+  },
+  {
+   "id": "adb-208501",
+   "ko": "Koudai Watanabe",
+   "en": "Dragon Ball Z: Resurrection F · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z: Resurrection F",
+   "role": "",
+   "ver": "",
+   "score": 979,
+   "arts": "Koudai Watanabe",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208501,
+    "u": "https://www.sakugabooru.com/data/5f8ba2f8315b079b39ed1a55521b63fa.mp4"
+   }
+  },
+  {
+   "id": "adb-293831",
+   "ko": "Futoshi Higashide, Ken Otsuka 외 2명",
+   "en": "Dragon Ball Super · #116",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 979,
+   "arts": "Futoshi Higashide, Ken Otsuka, Kenta Yokoya, Shuuichiro Manabe",
+   "fx": [
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 293831,
+    "u": "https://www.sakugabooru.com/data/adf15da45f1b1a549861325655cddb26.mp4"
+   }
+  },
+  {
+   "id": "adb-288351",
+   "ko": "Yuki Hayashi",
+   "en": "Dragon Ball Z: Resurrection F · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z: Resurrection F",
+   "role": "",
+   "ver": "",
+   "score": 950,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 288351,
+    "u": "https://www.sakugabooru.com/data/fb1518ed2852da48e82ec895365747d8.mp4"
+   }
+  },
+  {
+   "id": "adb-63182",
+   "ko": "Isao Sugimoto, Keisuke Masunaga 외 1명",
+   "en": "Dragon Ball Z 12: Fusion Reborn · DBZ Movie #12 Remast",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z 12: Fusion Reborn",
+   "role": "",
+   "ver": "",
+   "score": 939,
+   "arts": "Isao Sugimoto, Keisuke Masunaga, Tadayoshi Yamamuro",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 63182,
+    "u": "https://www.sakugabooru.com/data/c1c12be074e3bb4471b0544ed9503157.mp4"
+   }
+  },
+  {
+   "id": "adb-293825",
+   "ko": "Naoki Tate",
+   "en": "Dragon Ball Super · #110",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 932,
+   "arts": "Naoki Tate",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 293825,
+    "u": "https://www.sakugabooru.com/data/c28f0e589392fa497e940d75342be5aa.mp4"
+   }
+  },
+  {
+   "id": "adb-214123",
+   "ko": "Futoshi Higashide",
+   "en": "Dragon Ball Super: Broly",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super: Broly",
+   "role": "",
+   "ver": "",
+   "score": 893,
+   "arts": "Futoshi Higashide",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 214123,
+    "u": "https://www.sakugabooru.com/data/7e78f093eb0d8db2f3cb0ef630c6f592.mp4"
+   }
+  },
+  {
+   "id": "adb-293856",
+   "ko": "Naotoshi Shida",
+   "en": "Dragon Ball Super · NCOP2",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 886,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 293856,
+    "u": "https://www.sakugabooru.com/data/9b146f555138203015aa67a8ea78731c.mp4"
+   }
+  },
+  {
+   "id": "adb-293841",
+   "ko": "Naoki Tate",
+   "en": "Dragon Ball Super · #130",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 881,
+   "arts": "Naoki Tate",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 293841,
+    "u": "https://www.sakugabooru.com/data/a7a2ed1f0f312a3899c8bba8b7c2ea48.mp4"
+   }
+  },
+  {
+   "id": "adb-289024",
+   "ko": "Takumi Yamamoto",
+   "en": "Dragon Ball Super: Broly · BD (Part",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super: Broly",
+   "role": "",
+   "ver": "",
+   "score": 865,
+   "arts": "Takumi Yamamoto",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 289024,
+    "u": "https://www.sakugabooru.com/data/bc15315ab662c90cd6c7b57c82c2df8b.mp4"
+   }
+  },
+  {
+   "id": "adb-75529",
+   "ko": "Kazuya Hisada",
+   "en": "Dragon Ball Z · #166",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z",
+   "role": "",
+   "ver": "",
+   "score": 853,
+   "arts": "Kazuya Hisada",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 75529,
+    "u": "https://www.sakugabooru.com/data/fa2b31c37e7133282f0cbaac85155c7f.mp4"
+   }
+  },
+  {
+   "id": "adb-24889",
+   "ko": "Masahiro Shimanuki",
+   "en": "Dragon Ball Z · #031",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z",
+   "role": "",
+   "ver": "",
+   "score": 842,
+   "arts": "Masahiro Shimanuki",
+   "fx": [
+    "번개",
+    "빔",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 24889,
+    "u": "https://www.sakugabooru.com/data/29528b34383316afe0c38ac6b7bcc64f.mp4"
+   }
+  },
+  {
+   "id": "adb-270990",
+   "ko": "Naotoshi Shida",
+   "en": "Dragon Ball Daima · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Daima",
+   "role": "",
+   "ver": "",
+   "score": 791,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 270990,
+    "u": "https://www.sakugabooru.com/data/662f3c824b8b41deba417451d7248935.mp4"
+   }
+  },
+  {
+   "id": "adb-165674",
+   "ko": "Yutaka Nakamura",
+   "en": "Dragon Ball Z 5: the Strongest Rivals · DBZ Movie #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z 5: the Strongest Ri…",
+   "role": "",
+   "ver": "",
+   "score": 787,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 165674,
+    "u": "https://www.sakugabooru.com/data/9b75f8abec38d3930574f995eb9dad68.mp4"
+   }
+  },
+  {
+   "id": "adb-289017",
+   "ko": "Naoki Tate, Takahito Katayama",
+   "en": "Dragon Ball Super: Broly · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super: Broly",
+   "role": "",
+   "ver": "",
+   "score": 779,
+   "arts": "Naoki Tate, Takahito Katayama",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 289017,
+    "u": "https://www.sakugabooru.com/data/6a700f84e3ced8faf9394b221a4431a8.mp4"
+   }
+  },
+  {
+   "id": "adb-288990",
+   "ko": "Isami Takara",
+   "en": "Dragon Ball Super: Broly · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super: Broly",
+   "role": "",
+   "ver": "",
+   "score": 777,
+   "arts": "Isami Takara",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 288990,
+    "u": "https://www.sakugabooru.com/data/a186ae0c8ea7656e3c9ac516be12df5b.mp4"
+   }
+  },
+  {
+   "id": "adb-267655",
+   "ko": "Toru Iwazawa",
+   "en": "Dragon Ball Daima · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Daima",
+   "role": "",
+   "ver": "",
+   "score": 753,
+   "arts": "Toru Iwazawa",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 267655,
+    "u": "https://www.sakugabooru.com/data/a421fa8a6ce5863762f04c24805bf323.mp4"
+   }
+  },
+  {
+   "id": "adb-212291",
+   "ko": "Yoshihiro Kanno",
+   "en": "Dragon Ball Z: Battle of Gods · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z: Battle of Gods",
+   "role": "",
+   "ver": "",
+   "score": 735,
+   "arts": "Yoshihiro Kanno",
+   "fx": [
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 212291,
+    "u": "https://www.sakugabooru.com/data/3d6f7dea4ddd6126197c0c877d8c4f75.mp4"
+   }
+  },
+  {
+   "id": "adb-159873",
+   "ko": "Ryo Onishi",
+   "en": "Dragon Ball Super · #014",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 727,
+   "arts": "Ryo Onishi",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 159873,
+    "u": "https://www.sakugabooru.com/data/1f863b23d902111160062df8f81af80a.mp4"
+   }
+  },
+  {
+   "id": "adb-80591",
+   "ko": "Naotoshi Shida",
+   "en": "Dragon Ball Z 13: Dragon Fist Explosion!! · DBZ Movie #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z 13: Dragon Fist Exp…",
+   "role": "",
+   "ver": "",
+   "score": 724,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 80591,
+    "u": "https://www.sakugabooru.com/data/b43f1280a7b35fba720b32124e2a55fa.mp4"
+   }
+  },
+  {
+   "id": "adb-289010",
+   "ko": "Yuichi Karasawa",
+   "en": "Dragon Ball Super: Broly · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super: Broly",
+   "role": "",
+   "ver": "",
+   "score": 719,
+   "arts": "Yuichi Karasawa",
+   "fx": [
+    "폭발",
+    "빔",
+    "얼음",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 289010,
+    "u": "https://www.sakugabooru.com/data/fc359bb64cad16efe83a2849a62d4034.mp4"
+   }
+  },
+  {
+   "id": "adb-288081",
+   "ko": "Naotoshi Shida",
+   "en": "Dragon Ball Z 2: the Strongest Guy in the World",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z 2: the Strongest Gu…",
+   "role": "",
+   "ver": "",
+   "score": 707,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "바람",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 288081,
+    "u": "https://www.sakugabooru.com/data/d246c4567b59f9ae0cbc63a241fe90a1.mp4"
+   }
+  },
+  {
+   "id": "adb-270972",
+   "ko": "Naoki Tate",
+   "en": "Dragon Ball Super · #086",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super",
+   "role": "",
+   "ver": "",
+   "score": 707,
+   "arts": "Naoki Tate",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 270972,
+    "u": "https://www.sakugabooru.com/data/33842e25d01bfba78b4595c9c7b938dc.mp4"
+   }
+  },
+  {
+   "id": "adb-267656",
+   "ko": "Yuya Takahashi",
+   "en": "Dragon Ball Daima · Pilot",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Daima",
+   "role": "",
+   "ver": "",
+   "score": 702,
+   "arts": "Yuya Takahashi",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 267656,
+    "u": "https://www.sakugabooru.com/data/619f2ba2afac536a1f089a7aec4749cf.mp4"
+   }
+  },
+  {
+   "id": "adb-289013",
+   "ko": "Atsushi Nikaido",
+   "en": "Dragon Ball Super: Broly · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Super: Broly",
+   "role": "",
+   "ver": "",
+   "score": 697,
+   "arts": "Atsushi Nikaido",
+   "fx": [
+    "얼음",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 289013,
+    "u": "https://www.sakugabooru.com/data/7997a222abb4722d9ae2c747038777d4.mp4"
+   }
+  },
+  {
+   "id": "adb-276833",
+   "ko": "Chikashi Kubota, Ken Otsuka 외 2명",
+   "en": "Dragon Ball Daima · #20",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Daima",
+   "role": "",
+   "ver": "",
+   "score": 696,
+   "arts": "Chikashi Kubota, Ken Otsuka, Takumi Yamamoto, Youhei Sasaki",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 276833,
+    "u": "https://www.sakugabooru.com/data/5e2e9d4d410fe341cb7da5300e9bc0ab.mp4"
+   }
+  },
+  {
+   "id": "adb-24671",
+   "ko": "Kazuya Hisada, Masahiro Shimanuki",
+   "en": "Dragon Ball Z · #087",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dragon Ball Z",
+   "role": "",
+   "ver": "",
+   "score": 684,
+   "arts": "Kazuya Hisada, Masahiro Shimanuki",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 24671,
+    "u": "https://www.sakugabooru.com/data/ebe831f71f8db25a46754d3833c70d5e.mp4"
    }
   }
  ],

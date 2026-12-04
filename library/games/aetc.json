@@ -1,0 +1,9388 @@
+{
+ "note": "Sakugabooru ‘effects fighting’ 점수순(order:score) 상위 클립 중에서 위 작품 목록에 없는 작품의 클립 420개를 모았어요. 이름 자리는 원화가, 아래 줄은 작품·화수, 작품 칩으로 작품별로 좁혀 볼 수 있어요.",
+ "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · effects fighting</a>",
+ "roster": [
+  {
+   "id": "aetc-165486",
+   "ko": "Yutaka Nakamura",
+   "en": "Kekkai Sensen · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen",
+   "role": "",
+   "ver": "",
+   "score": 5980,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 165486,
+    "u": "https://www.sakugabooru.com/data/eacf693ddb0c5cc3a8bbbef108f2f1b1.mp4"
+   }
+  },
+  {
+   "id": "aetc-306329",
+   "ko": "Yutaka Nakamura",
+   "en": "Sword of the Stranger · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword of the Stranger",
+   "role": "",
+   "ver": "",
+   "score": 4145,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "얼음",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 306329,
+    "u": "https://www.sakugabooru.com/data/4a50e8fb3a8cf68f92258f0f98e52d21.mp4"
+   }
+  },
+  {
+   "id": "aetc-293698",
+   "ko": "Shinji Otsuka, Yoh Yoshinari",
+   "en": "FLCL · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 3849,
+   "arts": "Shinji Otsuka, Yoh Yoshinari",
+   "fx": [
+    "폭발",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 293698,
+    "u": "https://www.sakugabooru.com/data/f10e98658aca3e3f248c2566ab0f1f56.mp4"
+   }
+  },
+  {
+   "id": "aetc-224239",
+   "ko": "Weilin Zhang",
+   "en": "Hitori no Shita the Outcast 3 · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hitori no Shita the Outcast 3",
+   "role": "",
+   "ver": "",
+   "score": 3663,
+   "arts": "Weilin Zhang",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 224239,
+    "u": "https://www.sakugabooru.com/data/5a87d92c224f4940c651252d7aeef2fd.mp4"
+   }
+  },
+  {
+   "id": "aetc-213601",
+   "ko": "Yutaka Nakamura",
+   "en": "Concrete Revolutio Choujin Gensou · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Concrete Revolutio Choujin Gensou",
+   "role": "",
+   "ver": "",
+   "score": 3310,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213601,
+    "u": "https://www.sakugabooru.com/data/637ecc2ed90053102d8d0129158dc01d.mp4"
+   }
+  },
+  {
+   "id": "aetc-205406",
+   "ko": "Yutaka Nakamura",
+   "en": "Kekkai Sensen & Beyond · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen & Beyond",
+   "role": "",
+   "ver": "",
+   "score": 3237,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 205406,
+    "u": "https://www.sakugabooru.com/data/0e91c0b62a6eb035c6c716ee6b65bd9a.mp4"
+   }
+  },
+  {
+   "id": "aetc-167077",
+   "ko": "Shingo Yamashita",
+   "en": "Yozakura Quartet Hoshi no Umi · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yozakura Quartet Hoshi no Umi",
+   "role": "",
+   "ver": "",
+   "score": 2950,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 167077,
+    "u": "https://www.sakugabooru.com/data/f0633ed8037c9733885db7a5191083b3.mp4"
+   }
+  },
+  {
+   "id": "aetc-172203",
+   "ko": "Hiroto Nagata",
+   "en": "Magia Record: Mahou Shoujo Madoka Magica Gaiden Second Season · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Magia Record: Mahou Shoujo Madoka…",
+   "role": "",
+   "ver": "",
+   "score": 2863,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 172203,
+    "u": "https://www.sakugabooru.com/data/fca9379f197e2a6be3f4f0ca45f08616.mp4"
+   }
+  },
+  {
+   "id": "aetc-227508",
+   "ko": "Yutaka Nakamura",
+   "en": "Space Dandy · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Space Dandy",
+   "role": "",
+   "ver": "",
+   "score": 2850,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 227508,
+    "u": "https://www.sakugabooru.com/data/882743296478185c6d50d56fe29bbc71.mp4"
+   }
+  },
+  {
+   "id": "aetc-239068",
+   "ko": "Yutaka Nakamura",
+   "en": "Concrete Revolutio Choujin Gensou · #21",
+   "zh": "",
+   "rarity": "",
+   "attr": "Concrete Revolutio Choujin Gensou",
+   "role": "",
+   "ver": "",
+   "score": 2615,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "미사일"
+   ],
+   "sk": {
+    "p": 239068,
+    "u": "https://www.sakugabooru.com/data/1e259561cc76e03768daeba07be60eeb.mp4"
+   }
+  },
+  {
+   "id": "aetc-192889",
+   "ko": "Bahi Jd, Hiromitsu Seki 외 5명",
+   "en": "Blade Smash (Video Game) · PV",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blade Smash (Video Game)",
+   "role": "",
+   "ver": "",
+   "score": 2527,
+   "arts": "Bahi Jd, Hiromitsu Seki, Itsuki Tsuchigami, Keiichiro Watanabe, Mise, Nakaya Onsen, Shingo Yamashita",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "CG"
+   ],
+   "sk": {
+    "p": 192889,
+    "u": "https://www.sakugabooru.com/data/490513c0c39297209e719c8ea3af5be1.mp4"
+   }
+  },
+  {
+   "id": "aetc-208303",
+   "ko": "Hiromitsu Seki, Itsuki Tsuchigami 외 3명",
+   "en": "Sousei no Onmyouji · NCOP2",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sousei no Onmyouji",
+   "role": "",
+   "ver": "",
+   "score": 2517,
+   "arts": "Hiromitsu Seki, Itsuki Tsuchigami, Masanao Murayama, Shun Enokido, Yuki Satou",
+   "fx": [
+    "불",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 208303,
+    "u": "https://www.sakugabooru.com/data/823e90d3873949fcd4917b2f8c265a40.mp4"
+   }
+  },
+  {
+   "id": "aetc-221876",
+   "ko": "Yoh Yoshinari",
+   "en": "FLCL · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 2391,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 221876,
+    "u": "https://www.sakugabooru.com/data/90df2b752802fc95831b4d23266db947.mp4"
+   }
+  },
+  {
+   "id": "aetc-129853",
+   "ko": "Chengxi Huang, Gem 외 3명",
+   "en": "Hades (Video Game) · Animated Trailer",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hades (Video Game)",
+   "role": "",
+   "ver": "",
+   "score": 2380,
+   "arts": "Chengxi Huang, Gem, Hartova Maverick, Spencer Wan, Weilin Zhang",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 129853,
+    "u": "https://www.sakugabooru.com/data/4cbfbf23422745216cd7ba98281c284d.mp4"
+   }
+  },
+  {
+   "id": "aetc-221906",
+   "ko": "Hiroyuki Imaishi",
+   "en": "FLCL · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 2346,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 221906,
+    "u": "https://www.sakugabooru.com/data/ed93121f4ba6b455445406d38087406d.mp4"
+   }
+  },
+  {
+   "id": "aetc-174685",
+   "ko": "Kenichi Fujisawa, Norimitsu Suzuki 외 3명",
+   "en": "Line Novel",
+   "zh": "",
+   "rarity": "",
+   "attr": "Line Novel",
+   "role": "",
+   "ver": "",
+   "score": 2261,
+   "arts": "Kenichi Fujisawa, Norimitsu Suzuki, Shingo Fujii, Tatsurou Kawano, Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174685,
+    "u": "https://www.sakugabooru.com/data/5521300fd3b31784c6de702543ed71f3.mp4"
+   }
+  },
+  {
+   "id": "aetc-239063",
+   "ko": "Yutaka Nakamura",
+   "en": "Concrete Revolutio Choujin Gensou · #15",
+   "zh": "",
+   "rarity": "",
+   "attr": "Concrete Revolutio Choujin Gensou",
+   "role": "",
+   "ver": "",
+   "score": 2176,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "불",
+    "번개",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 239063,
+    "u": "https://www.sakugabooru.com/data/234eb371d2b4036392fd34f4c74d0221.mp4"
+   }
+  },
+  {
+   "id": "aetc-200340",
+   "ko": "Gen'ichirou Abe, Ryo Imamura",
+   "en": "Bakemonogatari · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Bakemonogatari",
+   "role": "",
+   "ver": "",
+   "score": 2150,
+   "arts": "Gen'ichirou Abe, Ryo Imamura",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 200340,
+    "u": "https://www.sakugabooru.com/data/23aeeecbb369b3bffcbbeeb46bfc2e90.mp4"
+   }
+  },
+  {
+   "id": "aetc-250758",
+   "ko": "Yutaka Nakamura",
+   "en": "Star Driver the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Driver the Movie",
+   "role": "",
+   "ver": "",
+   "score": 2141,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250758,
+    "u": "https://www.sakugabooru.com/data/bfc24dfd5ba457138c0bd7581da92d1e.mp4"
+   }
+  },
+  {
+   "id": "aetc-306898",
+   "ko": "Yutaka Nakamura",
+   "en": "Cowboy Bebop · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop",
+   "role": "",
+   "ver": "",
+   "score": 2109,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 306898,
+    "u": "https://www.sakugabooru.com/data/4692f65c6f10a6a61b54b249001f246a.mp4"
+   }
+  },
+  {
+   "id": "aetc-193129",
+   "ko": "Keiichiro Watanabe, Kei Suezawa 외 2명",
+   "en": "Macross Card Fighter",
+   "zh": "",
+   "rarity": "",
+   "attr": "Macross Card Fighter",
+   "role": "",
+   "ver": "",
+   "score": 2101,
+   "arts": "Keiichiro Watanabe, Kei Suezawa, Kiyotaka Oshiyama, Mitsuo Iso",
+   "fx": [
+    "번개",
+    "폭발",
+    "파편",
+    "미사일"
+   ],
+   "sk": {
+    "p": 193129,
+    "u": "https://www.sakugabooru.com/data/5d33892fb49e9533f8eb4b287da16f07.mp4"
+   }
+  },
+  {
+   "id": "aetc-77991",
+   "ko": "Ryo Araki, Tetsuya Takeuchi",
+   "en": "Hinamatsuri · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hinamatsuri",
+   "role": "",
+   "ver": "",
+   "score": 2082,
+   "arts": "Ryo Araki, Tetsuya Takeuchi",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 77991,
+    "u": "https://www.sakugabooru.com/data/9e9ea45130bc69c2a9a10fd19c888640.mp4"
+   }
+  },
+  {
+   "id": "aetc-228299",
+   "ko": "Hiroyuki Okiura, Kouji Komurakata 외 3명",
+   "en": "Ghost in the Shell",
+   "zh": "",
+   "rarity": "",
+   "attr": "Ghost in the Shell",
+   "role": "",
+   "ver": "",
+   "score": 2004,
+   "arts": "Hiroyuki Okiura, Kouji Komurakata, Mitsuo Iso, Toshiyuki Inoue, Toyoaki Emura",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 228299,
+    "u": "https://www.sakugabooru.com/data/695a9c0c423dedac658fcc6a91b366ac.mp4"
+   }
+  },
+  {
+   "id": "aetc-149587",
+   "ko": "Hiroto Nagata",
+   "en": "Assault Lily: Bouquet · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Assault Lily: Bouquet",
+   "role": "",
+   "ver": "",
+   "score": 1999,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 149587,
+    "u": "https://www.sakugabooru.com/data/10305a1eca112f135f759a238dca4afc.mp4"
+   }
+  },
+  {
+   "id": "aetc-167006",
+   "ko": "Yuki Hayashi",
+   "en": "Yozakura Quartet Hana no Uta · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yozakura Quartet Hana no Uta",
+   "role": "",
+   "ver": "",
+   "score": 1958,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 167006,
+    "u": "https://www.sakugabooru.com/data/6f861ac225de80cd41b8acf2ceaa9d60.mp4"
+   }
+  },
+  {
+   "id": "aetc-178989",
+   "ko": "Ryuuki Hashimoto",
+   "en": "Tantei wa Mou Shindeiru · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tantei wa Mou Shindeiru",
+   "role": "",
+   "ver": "",
+   "score": 1945,
+   "arts": "Ryuuki Hashimoto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 178989,
+    "u": "https://www.sakugabooru.com/data/cbecb8cacfe4011a02280669c29cb9a2.mp4"
+   }
+  },
+  {
+   "id": "aetc-180984",
+   "ko": "Kou Yoshinari",
+   "en": "Kizumonogatari Part 3: Reiketsu · kizumonogatari III R",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kizumonogatari Part 3: Reiketsu",
+   "role": "",
+   "ver": "",
+   "score": 1920,
+   "arts": "Kou Yoshinari",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 180984,
+    "u": "https://www.sakugabooru.com/data/497514a1bca047754c7363493864d3bd.mp4"
+   }
+  },
+  {
+   "id": "aetc-203173",
+   "ko": "Shingo Yamashita",
+   "en": "Tetsuwan Birdy Decode 2 · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode 2",
+   "role": "",
+   "ver": "",
+   "score": 1898,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 203173,
+    "u": "https://www.sakugabooru.com/data/1eb582fac49948e5da73635c7b6cdcb5.mp4"
+   }
+  },
+  {
+   "id": "aetc-220613",
+   "ko": "Chikashi Kubota, Kiyotaka Oshiyama 외 2명",
+   "en": "Space Dandy · #26",
+   "zh": "",
+   "rarity": "",
+   "attr": "Space Dandy",
+   "role": "",
+   "ver": "",
+   "score": 1896,
+   "arts": "Chikashi Kubota, Kiyotaka Oshiyama, Norifumi Kugai, Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 220613,
+    "u": "https://www.sakugabooru.com/data/ac6591e4d8272d539c44a8a761e1226c.mp4"
+   }
+  },
+  {
+   "id": "aetc-255097",
+   "ko": "Akihiro Ota",
+   "en": "Kitarou Tanjou Gegege no Nazo",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kitarou Tanjou Gegege no Nazo",
+   "role": "",
+   "ver": "",
+   "score": 1873,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255097,
+    "u": "https://www.sakugabooru.com/data/4f4ab35d932fca8afffe5cda409c6449.mp4"
+   }
+  },
+  {
+   "id": "aetc-221863",
+   "ko": "Yoh Yoshinari",
+   "en": "FLCL · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1812,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 221863,
+    "u": "https://www.sakugabooru.com/data/23cef7e9506c3d35fea43dd0b1611d50.mp4"
+   }
+  },
+  {
+   "id": "aetc-203553",
+   "ko": "Bahi Jd",
+   "en": "Blade Runner Black Out 2022 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blade Runner Black Out 2022",
+   "role": "",
+   "ver": "",
+   "score": 1804,
+   "arts": "Bahi Jd",
+   "fx": [
+    "파편"
+   ],
+   "sk": {
+    "p": 203553,
+    "u": "https://www.sakugabooru.com/data/11cb2360b9bf5c5d295da1935584ee84.mp4"
+   }
+  },
+  {
+   "id": "aetc-184090",
+   "ko": "Eri Irei, Harumi Yamazaki 외 2명",
+   "en": "Princess Connect Re:dive Season 2 · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Princess Connect Re:dive Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1770,
+   "arts": "Unknown, Eri Irei, Harumi Yamazaki, Shingo Yamashita, Yukina Kosaka",
+   "fx": [
+    "번개",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 184090,
+    "u": "https://www.sakugabooru.com/data/3126a13191666dc4d5d7e157b3c9beb2.mp4"
+   }
+  },
+  {
+   "id": "aetc-256847",
+   "ko": "Hisashi Eguchi, Yutaka Nakamura",
+   "en": "Cowboy Bebop the Movie",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 1739,
+   "arts": "Hisashi Eguchi, Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 256847,
+    "u": "https://www.sakugabooru.com/data/1bbd738f8e3948291fd044b69e634664.mp4"
+   }
+  },
+  {
+   "id": "aetc-271644",
+   "ko": "Hidetsugu Ito, Hirofumi Masuda 외 2명",
+   "en": "Towa no Quon · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Towa no Quon",
+   "role": "",
+   "ver": "",
+   "score": 1734,
+   "arts": "Hidetsugu Ito, Hirofumi Masuda, Yoshimichi Kameda, Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 271644,
+    "u": "https://www.sakugabooru.com/data/1fa6deefc170f0e16b120a11acc0ee57.mp4"
+   }
+  },
+  {
+   "id": "aetc-205408",
+   "ko": "Yutaka Nakamura",
+   "en": "Kekkai Sensen & Beyond · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen & Beyond",
+   "role": "",
+   "ver": "",
+   "score": 1701,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 205408,
+    "u": "https://www.sakugabooru.com/data/15d3b90bbfc30efb57f5edaf0ddc9fc7.mp4"
+   }
+  },
+  {
+   "id": "aetc-266741",
+   "ko": "Akihiko Yamashita, Hiroyuki Okiura",
+   "en": "Robot On the Road · #34",
+   "zh": "",
+   "rarity": "",
+   "attr": "Robot On the Road",
+   "role": "",
+   "ver": "",
+   "score": 1668,
+   "arts": "Akihiko Yamashita, Hiroyuki Okiura",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 266741,
+    "u": "https://www.sakugabooru.com/data/f67bb41ff33f1da97a104e9851b0ecf4.mp4"
+   }
+  },
+  {
+   "id": "aetc-213078",
+   "ko": "Shinji Hashimoto",
+   "en": "Spriggan · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Spriggan",
+   "role": "",
+   "ver": "",
+   "score": 1659,
+   "arts": "Unknown, Shinji Hashimoto",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 213078,
+    "u": "https://www.sakugabooru.com/data/742fe265ae2770e26aa7c7b453168040.mp4"
+   }
+  },
+  {
+   "id": "aetc-308312",
+   "ko": "Arifumi Imai",
+   "en": "Vinland Saga · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vinland Saga",
+   "role": "",
+   "ver": "",
+   "score": 1653,
+   "arts": "Arifumi Imai",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 308312,
+    "u": "https://www.sakugabooru.com/data/530106cceed8514fa40873bdcd9d167c.mp4"
+   }
+  },
+  {
+   "id": "aetc-233738",
+   "ko": "Hiroto Nagata",
+   "en": "Rwby Hyousetsu Teikoku · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rwby Hyousetsu Teikoku",
+   "role": "",
+   "ver": "",
+   "score": 1622,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 233738,
+    "u": "https://www.sakugabooru.com/data/f63e832ee9250dc4c3a9cc002f77edf1.mp4"
+   }
+  },
+  {
+   "id": "aetc-83655",
+   "ko": "Masashi Ishihama, Shinji Hashimoto 외 1명",
+   "en": "FLCL · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1617,
+   "arts": "Masashi Ishihama, Shinji Hashimoto, Shinya Ohira",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 83655,
+    "u": "https://www.sakugabooru.com/data/71bdf7ef1c4cb85d6f85ad1934aa921e.mp4"
+   }
+  },
+  {
+   "id": "aetc-177524",
+   "ko": "Tetsuya Nishio",
+   "en": "FLCL · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1609,
+   "arts": "Tetsuya Nishio",
+   "fx": [
+    "번개",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 177524,
+    "u": "https://www.sakugabooru.com/data/b4d482677ee7bf5fff0232846ede5ac4.mp4"
+   }
+  },
+  {
+   "id": "aetc-182710",
+   "ko": "Takeshi Ito, Yutaka Nakamura",
+   "en": "Cowboy Bebop the Movie · (Action",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 1606,
+   "arts": "Takeshi Ito, Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 182710,
+    "u": "https://www.sakugabooru.com/data/9b05c348b8cf9a806d7c282cca0c6835.mp4"
+   }
+  },
+  {
+   "id": "aetc-264582",
+   "ko": "Keisuke Okura",
+   "en": "The Elusive Samurai · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Elusive Samurai",
+   "role": "",
+   "ver": "",
+   "score": 1605,
+   "arts": "Keisuke Okura",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 264582,
+    "u": "https://www.sakugabooru.com/data/dba163eab23d407d2688819e73cbcf94.mp4"
+   }
+  },
+  {
+   "id": "aetc-202176",
+   "ko": "Yutaka Nakamura",
+   "en": "Black Rock Shooter Ova · OVA",
+   "zh": "",
+   "rarity": "",
+   "attr": "Black Rock Shooter Ova",
+   "role": "",
+   "ver": "",
+   "score": 1595,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 202176,
+    "u": "https://www.sakugabooru.com/data/b5787b37c6c99172431a8a3ed6c5ce74.mp4"
+   }
+  },
+  {
+   "id": "aetc-127259",
+   "ko": "Keiichiro Watanabe",
+   "en": "The God of High School · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "The God of High School",
+   "role": "",
+   "ver": "",
+   "score": 1592,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 127259,
+    "u": "https://www.sakugabooru.com/data/d401118f1bf5cd6ac26377442626af4c.mp4"
+   }
+  },
+  {
+   "id": "aetc-286238",
+   "ko": "Vincent Chansard, Yuuta Haruna",
+   "en": "Re: Zero Kara Hajimeru Isekai Seikatsu Season 3 · #63 (S3 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Re: Zero Kara Hajimeru Isekai Sei…",
+   "role": "",
+   "ver": "",
+   "score": 1591,
+   "arts": "Vincent Chansard, Yuuta Haruna",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 286238,
+    "u": "https://www.sakugabooru.com/data/bc05ff324a588c64e01bcc428eacff27.mp4"
+   }
+  },
+  {
+   "id": "aetc-106857",
+   "ko": "Masami Goto",
+   "en": "Cowboy Bebop the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 1589,
+   "arts": "Masami Goto",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "미사일"
+   ],
+   "sk": {
+    "p": 106857,
+    "u": "https://www.sakugabooru.com/data/64dd34e66ae18c0f33474493dc3f0f86.mp4"
+   }
+  },
+  {
+   "id": "aetc-170797",
+   "ko": "Yutaka Nakamura",
+   "en": "The Vision of Escaflowne",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Vision of Escaflowne",
+   "role": "",
+   "ver": "",
+   "score": 1569,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 170797,
+    "u": "https://www.sakugabooru.com/data/e1f3e3e6ed7157fa8129c1a2a3937707.mp4"
+   }
+  },
+  {
+   "id": "aetc-203708",
+   "ko": "Hiroyuki Okiura",
+   "en": "Blade Runner Black Out 2022 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blade Runner Black Out 2022",
+   "role": "",
+   "ver": "",
+   "score": 1568,
+   "arts": "Hiroyuki Okiura",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 203708,
+    "u": "https://www.sakugabooru.com/data/1176380d80b4961c11dea662410d3287.mp4"
+   }
+  },
+  {
+   "id": "aetc-239082",
+   "ko": "Yutaka Nakamura",
+   "en": "Concrete Revolutio Choujin Gensou · #24",
+   "zh": "",
+   "rarity": "",
+   "attr": "Concrete Revolutio Choujin Gensou",
+   "role": "",
+   "ver": "",
+   "score": 1568,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "불",
+    "번개",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 239082,
+    "u": "https://www.sakugabooru.com/data/ee1cdace52315fe56b29dfa839e5ba5e.mp4"
+   }
+  },
+  {
+   "id": "aetc-275235",
+   "ko": "Masahiro Ando, Yutaka Nakamura",
+   "en": "Sword of the Stranger · Sword of the Strange",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword of the Stranger",
+   "role": "",
+   "ver": "",
+   "score": 1559,
+   "arts": "Masahiro Ando, Yutaka Nakamura",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "스파크",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 275235,
+    "u": "https://www.sakugabooru.com/data/a7af0a1ccd984e9215e9f6da89c598b2.mp4"
+   }
+  },
+  {
+   "id": "aetc-203174",
+   "ko": "Norio Matsumoto",
+   "en": "Tetsuwan Birdy Decode 2 · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode 2",
+   "role": "",
+   "ver": "",
+   "score": 1557,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 203174,
+    "u": "https://www.sakugabooru.com/data/3b7c9eb11b4a5a1a1dd997567816f1c2.mp4"
+   }
+  },
+  {
+   "id": "aetc-280556",
+   "ko": "Nian41",
+   "en": "Chao Neng Lifang: Chaofan Pian · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chao Neng Lifang: Chaofan Pian",
+   "role": "",
+   "ver": "",
+   "score": 1544,
+   "arts": "Nian41",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 280556,
+    "u": "https://www.sakugabooru.com/data/5db093050985f3330778698b999a1df8.mp4"
+   }
+  },
+  {
+   "id": "aetc-206540",
+   "ko": "Shuu Sugita",
+   "en": "Kono Subarashii Sekai ni Shukufuku Wo! 2 · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kono Subarashii Sekai ni Shukufuk…",
+   "role": "",
+   "ver": "",
+   "score": 1516,
+   "arts": "Shuu Sugita",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "파편"
+   ],
+   "sk": {
+    "p": 206540,
+    "u": "https://www.sakugabooru.com/data/20d0f05f86f7ba21b54aa7c581264b95.mp4"
+   }
+  },
+  {
+   "id": "aetc-314869",
+   "ko": "Arifumi Imai",
+   "en": "Rolling Girls · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rolling Girls",
+   "role": "",
+   "ver": "",
+   "score": 1511,
+   "arts": "Arifumi Imai",
+   "fx": [
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 314869,
+    "u": "https://www.sakugabooru.com/data/54adc6224e6fad6b8a7d247048e45c65.mp4"
+   }
+  },
+  {
+   "id": "aetc-202164",
+   "ko": "Yutaka Nakamura",
+   "en": "Darker Than Black: Kuro no Keiyakusha Gaiden · #04 (OVA)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Darker Than Black: Kuro no Keiyak…",
+   "role": "",
+   "ver": "",
+   "score": 1504,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 202164,
+    "u": "https://www.sakugabooru.com/data/d7c3e0654b16e562a70c3992a44a7aae.mp4"
+   }
+  },
+  {
+   "id": "aetc-184109",
+   "ko": "Ryu Nakayama, Shun Enokido 외 2명",
+   "en": "Princess Connect Re:dive Season 2 · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Princess Connect Re:dive Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1485,
+   "arts": "Unknown, Ryu Nakayama, Shun Enokido, Takahito Sakazume, Tatsuya Yoshihara",
+   "fx": [
+    "폭발",
+    "빔",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 184109,
+    "u": "https://www.sakugabooru.com/data/4dc6b194a65f6a2d3cee7d3a04c53e8a.mp4"
+   }
+  },
+  {
+   "id": "aetc-202214",
+   "ko": "Gem, Jalin Harden 외 4명",
+   "en": "League of Legends",
+   "zh": "",
+   "rarity": "",
+   "attr": "League of Legends",
+   "role": "",
+   "ver": "",
+   "score": 1479,
+   "arts": "Gem, Jalin Harden, Ryu Nakayama, Tilfinning, Vincent Chansard, Weilin Zhang",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 202214,
+    "u": "https://www.sakugabooru.com/data/99f04a705fc659411e45d66ad10af29c.mp4"
+   }
+  },
+  {
+   "id": "aetc-224364",
+   "ko": "Kazuto Arai, Ryo Araki 외 1명",
+   "en": "Tengoku Daimakyou · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tengoku Daimakyou",
+   "role": "",
+   "ver": "",
+   "score": 1479,
+   "arts": "Kazuto Arai, Ryo Araki, Tetsuya Takeuchi",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 224364,
+    "u": "https://www.sakugabooru.com/data/c5788ad7964cac9ad431e6fbf577a1fa.mp4"
+   }
+  },
+  {
+   "id": "aetc-229682",
+   "ko": "Yutaka Nakamura",
+   "en": "Darker Than Black: Ryuusei no Gemini · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Darker Than Black: Ryuusei no Gem…",
+   "role": "",
+   "ver": "",
+   "score": 1471,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 229682,
+    "u": "https://www.sakugabooru.com/data/92efbaea776a332f54b2776e985fe2db.mp4"
+   }
+  },
+  {
+   "id": "aetc-174107",
+   "ko": "Masahiro Tokumaru",
+   "en": "Vivy -Fluorite Eye's Song- · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vivy -Fluorite Eye's Song-",
+   "role": "",
+   "ver": "",
+   "score": 1461,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 174107,
+    "u": "https://www.sakugabooru.com/data/d1f4a8d59ad06fd60af8c33a9ce09c04.mp4"
+   }
+  },
+  {
+   "id": "aetc-199489",
+   "ko": "Shuhei Handa",
+   "en": "Young Animator Training Project · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Young Animator Training Project",
+   "role": "",
+   "ver": "",
+   "score": 1447,
+   "arts": "Shuhei Handa",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 199489,
+    "u": "https://www.sakugabooru.com/data/34e0f5ac05a4faeb2a9bfc19c61c910a.mp4"
+   }
+  },
+  {
+   "id": "aetc-82682",
+   "ko": "Takahiro Shikama",
+   "en": "Garo Hono no Kokuin · #18",
+   "zh": "",
+   "rarity": "",
+   "attr": "Garo Hono no Kokuin",
+   "role": "",
+   "ver": "",
+   "score": 1434,
+   "arts": "Takahiro Shikama",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 82682,
+    "u": "https://www.sakugabooru.com/data/788b69140ae8bfa5ebfb6d33fa692b0b.mp4"
+   }
+  },
+  {
+   "id": "aetc-143565",
+   "ko": "Harumi Yamazaki",
+   "en": "Wonder Egg Priority · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wonder Egg Priority",
+   "role": "",
+   "ver": "",
+   "score": 1434,
+   "arts": "Harumi Yamazaki",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 143565,
+    "u": "https://www.sakugabooru.com/data/4ddf87e55bc4000169e8df4eaa2445e5.mp4"
+   }
+  },
+  {
+   "id": "aetc-195620",
+   "ko": "Mitsuo Iso",
+   "en": "Blood: the Last Vampire",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blood: the Last Vampire",
+   "role": "",
+   "ver": "",
+   "score": 1432,
+   "arts": "Mitsuo Iso",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 195620,
+    "u": "https://www.sakugabooru.com/data/7d5a9c7ab1e599a451f1e2c9acce89d4.mp4"
+   }
+  },
+  {
+   "id": "aetc-234320",
+   "ko": "Shinpei Sawa",
+   "en": "Kobayashi-san Chi no Maid Dragon · #02 (ED: Shinpei Saw",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kobayashi-san Chi no Maid Dragon",
+   "role": "",
+   "ver": "",
+   "score": 1431,
+   "arts": "Unknown, Shinpei Sawa",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 234320,
+    "u": "https://www.sakugabooru.com/data/65a241d94f3e138bbec756dc8fc30264.mp4"
+   }
+  },
+  {
+   "id": "aetc-291237",
+   "ko": "Takashi Nakamura, Toshiyuki Inoue",
+   "en": "Akira",
+   "zh": "",
+   "rarity": "",
+   "attr": "Akira",
+   "role": "",
+   "ver": "",
+   "score": 1419,
+   "arts": "Takashi Nakamura, Toshiyuki Inoue",
+   "fx": [
+    "폭발",
+    "물·액체"
+   ],
+   "sk": {
+    "p": 291237,
+    "u": "https://www.sakugabooru.com/data/e0e1f6bb12e16643b592daba4854a8dc.mp4"
+   }
+  },
+  {
+   "id": "aetc-202238",
+   "ko": "Atsuki Shimizu, China (animator) 외 4명",
+   "en": "Flip Flappers · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 1415,
+   "arts": "Unknown, Atsuki Shimizu, China (animator), Fumiaki Kouta, Mitsuru Ishihara, Ripa, Tomohiro Shinoda",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "미사일"
+   ],
+   "sk": {
+    "p": 202238,
+    "u": "https://www.sakugabooru.com/data/354999a3755e524dc79d29f8472c8a39.mp4"
+   }
+  },
+  {
+   "id": "aetc-271634",
+   "ko": "Yutaka Nakamura",
+   "en": "Towa no Quon · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Towa no Quon",
+   "role": "",
+   "ver": "",
+   "score": 1400,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 271634,
+    "u": "https://www.sakugabooru.com/data/81bb50b0065f54bd864da968d3443367.mp4"
+   }
+  },
+  {
+   "id": "aetc-174108",
+   "ko": "Masahiro Tokumaru",
+   "en": "Vivy -Fluorite Eye's Song- · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vivy -Fluorite Eye's Song-",
+   "role": "",
+   "ver": "",
+   "score": 1395,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "번개",
+    "연기",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 174108,
+    "u": "https://www.sakugabooru.com/data/f05c7b47cef6f19f8ec06a7fe3ef87b4.mp4"
+   }
+  },
+  {
+   "id": "aetc-255995",
+   "ko": "Katsuhiko Kitada, Kiyotaka Oshiyama 외 2명",
+   "en": "Flip Flappers · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 1392,
+   "arts": "Katsuhiko Kitada, Kiyotaka Oshiyama, Naoya Wada, Takashi Kojima",
+   "fx": [
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255995,
+    "u": "https://www.sakugabooru.com/data/73ca8bd079891c599a614cecb10a58b3.mp4"
+   }
+  },
+  {
+   "id": "aetc-166979",
+   "ko": "Tatsuya Yoshihara",
+   "en": "takt op.Destiny · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 1391,
+   "arts": "Tatsuya Yoshihara",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 166979,
+    "u": "https://www.sakugabooru.com/data/a5e631f4dd4b96f69d91af16d23a40ef.mp4"
+   }
+  },
+  {
+   "id": "aetc-181485",
+   "ko": "Tatsuya Yoshihara",
+   "en": "Sono Bisque Doll wa Koi Wo Suru · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sono Bisque Doll wa Koi Wo Suru",
+   "role": "",
+   "ver": "",
+   "score": 1388,
+   "arts": "Tatsuya Yoshihara",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 181485,
+    "u": "https://www.sakugabooru.com/data/8b6fbc86b42d53e55144b3b9c2505b8f.mp4"
+   }
+  },
+  {
+   "id": "aetc-167393",
+   "ko": "Norio Matsumoto",
+   "en": "Blood: the Last Vampire · JP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blood: the Last Vampire",
+   "role": "",
+   "ver": "",
+   "score": 1387,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "물·액체",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 167393,
+    "u": "https://www.sakugabooru.com/data/d8e03376b19567b1db715a83ef0d56c1.mp4"
+   }
+  },
+  {
+   "id": "aetc-74684",
+   "ko": "Yutaka Nakamura",
+   "en": "Star Driver · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Driver",
+   "role": "",
+   "ver": "",
+   "score": 1382,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 74684,
+    "u": "https://www.sakugabooru.com/data/07fed8008a7254364df49f4fa0e11a8d.mp4"
+   }
+  },
+  {
+   "id": "aetc-174110",
+   "ko": "Masahiro Tokumaru",
+   "en": "Vivy -Fluorite Eye's Song- · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vivy -Fluorite Eye's Song-",
+   "role": "",
+   "ver": "",
+   "score": 1360,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "번개",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174110,
+    "u": "https://www.sakugabooru.com/data/e1c8534eaf3d547c598a21b571751316.mp4"
+   }
+  },
+  {
+   "id": "aetc-237933",
+   "ko": "Genki Matsumoto, Hironori Tanaka",
+   "en": "Bakemonogatari · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Bakemonogatari",
+   "role": "",
+   "ver": "",
+   "score": 1355,
+   "arts": "Genki Matsumoto, Hironori Tanaka",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 237933,
+    "u": "https://www.sakugabooru.com/data/f854c6029f214de07f13a397a7a0122b.mp4"
+   }
+  },
+  {
+   "id": "aetc-260866",
+   "ko": "Sou Miyazaki",
+   "en": "The Elusive Samurai · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Elusive Samurai",
+   "role": "",
+   "ver": "",
+   "score": 1336,
+   "arts": "Sou Miyazaki",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 260866,
+    "u": "https://www.sakugabooru.com/data/8a8fc9ac8beb1085459970d3ab7943d4.mp4"
+   }
+  },
+  {
+   "id": "aetc-165734",
+   "ko": "Kai Ikarashi",
+   "en": "Star Wars Visions Volume 1 · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Wars Visions Volume 1",
+   "role": "",
+   "ver": "",
+   "score": 1329,
+   "arts": "Kai Ikarashi",
+   "fx": [
+    "번개",
+    "빔",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 165734,
+    "u": "https://www.sakugabooru.com/data/77859104836c07fa04029733c538642e.mp4"
+   }
+  },
+  {
+   "id": "aetc-235257",
+   "ko": "Weilin Zhang",
+   "en": "Other",
+   "zh": "",
+   "rarity": "",
+   "attr": "Other",
+   "role": "",
+   "ver": "",
+   "score": 1315,
+   "arts": "Weilin Zhang",
+   "fx": [
+    "불",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 235257,
+    "u": "https://www.sakugabooru.com/data/7f40189636fdb538998cb093a794fcda.mp4"
+   }
+  },
+  {
+   "id": "aetc-221870",
+   "ko": "Sushio",
+   "en": "FLCL · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1307,
+   "arts": "Sushio",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 221870,
+    "u": "https://www.sakugabooru.com/data/58624e10304ef65c7fc78d4df7b038c8.mp4"
+   }
+  },
+  {
+   "id": "aetc-205409",
+   "ko": "Yutaka Nakamura",
+   "en": "Kekkai Sensen & Beyond · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen & Beyond",
+   "role": "",
+   "ver": "",
+   "score": 1307,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 205409,
+    "u": "https://www.sakugabooru.com/data/2c6f9aa6fc5676f8afa887d3d877d3ec.mp4"
+   }
+  },
+  {
+   "id": "aetc-265712",
+   "ko": "Atsuko Nozaki, Hakuyu Go 외 1명",
+   "en": "Eizouken ni wa Te Wo Dasu Na! · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Eizouken ni wa Te Wo Dasu Na!",
+   "role": "",
+   "ver": "",
+   "score": 1306,
+   "arts": "Atsuko Nozaki, Hakuyu Go, Kai Ikarashi",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 265712,
+    "u": "https://www.sakugabooru.com/data/b0f6933d919ea72217359e6f280fee91.mp4"
+   }
+  },
+  {
+   "id": "aetc-306445",
+   "ko": "Yutaka Nakamura",
+   "en": "Cowboy Bebop · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop",
+   "role": "",
+   "ver": "",
+   "score": 1302,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 306445,
+    "u": "https://www.sakugabooru.com/data/347a225bc27fd432009d42fe76bb1a7b.mp4"
+   }
+  },
+  {
+   "id": "aetc-228466",
+   "ko": "Masahiro Sato",
+   "en": "Canaan · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Canaan",
+   "role": "",
+   "ver": "",
+   "score": 1301,
+   "arts": "Masahiro Sato",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 228466,
+    "u": "https://www.sakugabooru.com/data/a0daf5b1d9925208a307033c74f74851.mp4"
+   }
+  },
+  {
+   "id": "aetc-83658",
+   "ko": "Hiroyuki Imaishi",
+   "en": "FLCL · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1295,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 83658,
+    "u": "https://www.sakugabooru.com/data/cebd3157b2f3e03cef71212910ce1eaa.mp4"
+   }
+  },
+  {
+   "id": "aetc-200870",
+   "ko": "Vincent Chansard",
+   "en": "Other",
+   "zh": "",
+   "rarity": "",
+   "attr": "Other",
+   "role": "",
+   "ver": "",
+   "score": 1275,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 200870,
+    "u": "https://www.sakugabooru.com/data/771830c0c541bf4cf0f13ec32e9b6d11.mp4"
+   }
+  },
+  {
+   "id": "aetc-184589",
+   "ko": "Yoh Yoshinari",
+   "en": "Mahoromatic · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mahoromatic",
+   "role": "",
+   "ver": "",
+   "score": 1271,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 184589,
+    "u": "https://www.sakugabooru.com/data/dd6f4e912189f7904796e41bda19b372.mp4"
+   }
+  },
+  {
+   "id": "aetc-233739",
+   "ko": "Hiroto Nagata",
+   "en": "Rwby Hyousetsu Teikoku · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rwby Hyousetsu Teikoku",
+   "role": "",
+   "ver": "",
+   "score": 1269,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 233739,
+    "u": "https://www.sakugabooru.com/data/616ad7ec80de1d3926eae7f3ab7d7c5b.mp4"
+   }
+  },
+  {
+   "id": "aetc-259383",
+   "ko": "Hayao Miyazaki, Kazuhide Tomonaga 외 1명",
+   "en": "Lupin III: the Castle of Cagliostro · JPBD (2014)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Lupin III: the Castle of Cagliost…",
+   "role": "",
+   "ver": "",
+   "score": 1266,
+   "arts": "Hayao Miyazaki, Kazuhide Tomonaga, Yasuo Otsuka",
+   "fx": [
+    "폭발",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 259383,
+    "u": "https://www.sakugabooru.com/data/ccd22e8daa963a64d06f797b927bd189.mp4"
+   }
+  },
+  {
+   "id": "aetc-270146",
+   "ko": "Chengxi Huang, Franziska Van Wulfen 외 9명",
+   "en": "Tate no Yuusha no Nariagari Season 3 · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tate no Yuusha no Nariagari Seaso…",
+   "role": "",
+   "ver": "",
+   "score": 1263,
+   "arts": "Unknown, Chengxi Huang, Franziska Van Wulfen, Jay1jay1jay1, Sheng Meng Chen, Takushi Koide, Tomato, Tomokatsu Nagasaku, Toru Manabe, Toshiyuki Sato, Weilin Zhang, Yuka Kuroda",
+   "fx": [
+    "번개",
+    "물·액체",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 270146,
+    "u": "https://www.sakugabooru.com/data/54a7abff93d2567eefe26441b1d39347.mp4"
+   }
+  },
+  {
+   "id": "aetc-236504",
+   "ko": "Takeshi Koike",
+   "en": "Lupin III: Chikemuri no Ishikawa Goemon · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Lupin III: Chikemuri no Ishikawa …",
+   "role": "",
+   "ver": "",
+   "score": 1260,
+   "arts": "Takeshi Koike",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 236504,
+    "u": "https://www.sakugabooru.com/data/a1af34cf17de4d15ea416d19009c096a.mp4"
+   }
+  },
+  {
+   "id": "aetc-196426",
+   "ko": "Takashi Mukouda",
+   "en": "Space Dandy · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Space Dandy",
+   "role": "",
+   "ver": "",
+   "score": 1257,
+   "arts": "Takashi Mukouda",
+   "fx": [
+    "빔",
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196426,
+    "u": "https://www.sakugabooru.com/data/636ff76dc7d06f647015868f5f17bc52.mp4"
+   }
+  },
+  {
+   "id": "aetc-120895",
+   "ko": "Yoh Yoshinari",
+   "en": "Dead Leaves",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dead Leaves",
+   "role": "",
+   "ver": "",
+   "score": 1251,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "번개",
+    "폭발",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 120895,
+    "u": "https://www.sakugabooru.com/data/69b9511e4309f0b4118928b64042f0c6.mp4"
+   }
+  },
+  {
+   "id": "aetc-239912",
+   "ko": "Samuel Deats, Spencer Wan",
+   "en": "Castlevania Season 1 · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 1",
+   "role": "",
+   "ver": "",
+   "score": 1242,
+   "arts": "Samuel Deats, Spencer Wan",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 239912,
+    "u": "https://www.sakugabooru.com/data/3f3e4933866b491852edc6aec7c90918.mp4"
+   }
+  },
+  {
+   "id": "aetc-260358",
+   "ko": "Kenji Sawada, Shichiza Nakamura 외 2명",
+   "en": "The Elusive Samurai · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Elusive Samurai",
+   "role": "",
+   "ver": "",
+   "score": 1236,
+   "arts": "Kenji Sawada, Shichiza Nakamura, Toshiyuki Sato, Youko Kikuchi",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 260358,
+    "u": "https://www.sakugabooru.com/data/45c35764a014953d83e6f01da239d188.mp4"
+   }
+  },
+  {
+   "id": "aetc-184687",
+   "ko": "Alaylays, Danny Araya 외 3명",
+   "en": "Hyper Light Breaker",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hyper Light Breaker",
+   "role": "",
+   "ver": "",
+   "score": 1224,
+   "arts": "Alaylays, Unknown, Danny Araya, Spencer Wan, Tam Lu, Weilin Zhang",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어",
+    "미사일",
+    "CG"
+   ],
+   "sk": {
+    "p": 184687,
+    "u": "https://www.sakugabooru.com/data/8632c1394de8aee74365c780f57bb847.mp4"
+   }
+  },
+  {
+   "id": "aetc-174090",
+   "ko": "Masahiro Tokumaru",
+   "en": "Vivy -Fluorite Eye's Song- · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vivy -Fluorite Eye's Song-",
+   "role": "",
+   "ver": "",
+   "score": 1217,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "번개",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174090,
+    "u": "https://www.sakugabooru.com/data/04591301a44d458ed309d460c5b6ed0c.mp4"
+   }
+  },
+  {
+   "id": "aetc-184584",
+   "ko": "Hiroyuki Imaishi",
+   "en": "Mahoromatic · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mahoromatic",
+   "role": "",
+   "ver": "",
+   "score": 1211,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "불",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 184584,
+    "u": "https://www.sakugabooru.com/data/fde7195581e9db4a1b0cbf7ddd58fcc8.mp4"
+   }
+  },
+  {
+   "id": "aetc-221000",
+   "ko": "Tetsuya Takeuchi",
+   "en": "Kara no Kyoukai · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kara no Kyoukai",
+   "role": "",
+   "ver": "",
+   "score": 1208,
+   "arts": "Tetsuya Takeuchi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 221000,
+    "u": "https://www.sakugabooru.com/data/d73d1a0fa61696c0cf6cdaecca7f21ba.mp4"
+   }
+  },
+  {
+   "id": "aetc-224221",
+   "ko": "Sou Miyazaki, Spencer Wan 외 1명",
+   "en": "Hitori no Shita the Outcast 3 · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hitori no Shita the Outcast 3",
+   "role": "",
+   "ver": "",
+   "score": 1200,
+   "arts": "Sou Miyazaki, Spencer Wan, Yen Bm",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 224221,
+    "u": "https://www.sakugabooru.com/data/7a6643885bf10e26a3d53b4e4edd2133.mp4"
+   }
+  },
+  {
+   "id": "aetc-222847",
+   "ko": "Takahiro Shikama",
+   "en": "Shingeki no Bahamut: Genesis · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shingeki no Bahamut: Genesis",
+   "role": "",
+   "ver": "",
+   "score": 1199,
+   "arts": "Takahiro Shikama",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 222847,
+    "u": "https://www.sakugabooru.com/data/2c1b73522b770fd88964957641830f4f.mp4"
+   }
+  },
+  {
+   "id": "aetc-211854",
+   "ko": "Keiichiro Watanabe",
+   "en": "Flip Flappers · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 1189,
+   "arts": "Unknown, Keiichiro Watanabe",
+   "fx": [
+    "얼음",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 211854,
+    "u": "https://www.sakugabooru.com/data/8d766f562fceb56935972805bd4695fe.mp4"
+   }
+  },
+  {
+   "id": "aetc-76453",
+   "ko": "Kenichi Fujisawa, Norimitsu Suzuki 외 3명",
+   "en": "Line Novel",
+   "zh": "",
+   "rarity": "",
+   "attr": "Line Novel",
+   "role": "",
+   "ver": "",
+   "score": 1185,
+   "arts": "Kenichi Fujisawa, Norimitsu Suzuki, Shingo Fujii, Tatsurou Kawano, Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 76453,
+    "u": "https://www.sakugabooru.com/data/79ed00849abc4f663a150939eaf74d78.mp4"
+   }
+  },
+  {
+   "id": "aetc-271642",
+   "ko": "Hidetsugu Ito, Yoshimichi Kameda 외 1명",
+   "en": "Towa no Quon · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Towa no Quon",
+   "role": "",
+   "ver": "",
+   "score": 1183,
+   "arts": "Hidetsugu Ito, Yoshimichi Kameda, Yutaka Nakamura",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 271642,
+    "u": "https://www.sakugabooru.com/data/b7cdb200faba9391a9ca321680155d22.mp4"
+   }
+  },
+  {
+   "id": "aetc-119100",
+   "ko": "Kanchi Suzuki, Kiyotaka Oshiyama",
+   "en": "Devilman Crybaby · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Devilman Crybaby",
+   "role": "",
+   "ver": "",
+   "score": 1182,
+   "arts": "Kanchi Suzuki, Kiyotaka Oshiyama",
+   "fx": [
+    "불",
+    "물·액체",
+    "변형"
+   ],
+   "sk": {
+    "p": 119100,
+    "u": "https://www.sakugabooru.com/data/0999348c0dc307935e3b90f0c176aba0.mp4"
+   }
+  },
+  {
+   "id": "aetc-131642",
+   "ko": "Gen'ichirou Abe, Hiroto Nagata",
+   "en": "Magia Record: Mahou Shoujo Madoka Magica Gaiden · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Magia Record: Mahou Shoujo Madoka…",
+   "role": "",
+   "ver": "",
+   "score": 1167,
+   "arts": "Gen'ichirou Abe, Hiroto Nagata",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 131642,
+    "u": "https://www.sakugabooru.com/data/8094d0f383171be6e192d62e3a1e4e4c.mp4"
+   }
+  },
+  {
+   "id": "aetc-197461",
+   "ko": "Yoh Yoshinari",
+   "en": "Panty and Stocking With Garterbelt · #01A",
+   "zh": "",
+   "rarity": "",
+   "attr": "Panty and Stocking With Garterbelt",
+   "role": "",
+   "ver": "",
+   "score": 1166,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "불",
+    "물·액체"
+   ],
+   "sk": {
+    "p": 197461,
+    "u": "https://www.sakugabooru.com/data/7e75c15bc3ea05ec042d7f4de7fb0b88.mp4"
+   }
+  },
+  {
+   "id": "aetc-190331",
+   "ko": "Satoshi Iwataki",
+   "en": "Spy X Family · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Spy X Family",
+   "role": "",
+   "ver": "",
+   "score": 1166,
+   "arts": "Satoshi Iwataki",
+   "fx": [
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 190331,
+    "u": "https://www.sakugabooru.com/data/10e90008a53d354c9d8cfeacd8b55296.mp4"
+   }
+  },
+  {
+   "id": "aetc-212875",
+   "ko": "Takashi Kojima",
+   "en": "Magi Kingdom of Magic · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Magi Kingdom of Magic",
+   "role": "",
+   "ver": "",
+   "score": 1160,
+   "arts": "Takashi Kojima",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 212875,
+    "u": "https://www.sakugabooru.com/data/4ab66d6e97f100b1ac2bb428143829d6.mp4"
+   }
+  },
+  {
+   "id": "aetc-263261",
+   "ko": "Masayuki Yoshihara",
+   "en": "Yu Yu Hakusho · #073",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yu Yu Hakusho",
+   "role": "",
+   "ver": "",
+   "score": 1158,
+   "arts": "Masayuki Yoshihara",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 263261,
+    "u": "https://www.sakugabooru.com/data/a0ac41a399dd1424d1cd1be939c91581.mp4"
+   }
+  },
+  {
+   "id": "aetc-295424",
+   "ko": "Nothing Yukun, Toru Iwazawa 외 2명",
+   "en": "Gachiakuta · #21",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gachiakuta",
+   "role": "",
+   "ver": "",
+   "score": 1158,
+   "arts": "Unknown, Nothing Yukun, Toru Iwazawa, Yen Bm, Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 295424,
+    "u": "https://www.sakugabooru.com/data/bfb6052dce49519f8b4d4ac74b76f601.mp4"
+   }
+  },
+  {
+   "id": "aetc-231903",
+   "ko": "Yuuto Kaneko",
+   "en": "Uchuu Patrol Luluco · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Uchuu Patrol Luluco",
+   "role": "",
+   "ver": "",
+   "score": 1155,
+   "arts": "Yuuto Kaneko",
+   "fx": [
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 231903,
+    "u": "https://www.sakugabooru.com/data/ebc4638d54b112a959f490e756834c3a.mp4"
+   }
+  },
+  {
+   "id": "aetc-271984",
+   "ko": "Yoshinori Kanada",
+   "en": "Genma Taisen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Genma Taisen",
+   "role": "",
+   "ver": "",
+   "score": 1152,
+   "arts": "Yoshinori Kanada",
+   "fx": [
+    "불",
+    "빔",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 271984,
+    "u": "https://www.sakugabooru.com/data/3a47fe4333f12d2c3a684ceb3ac25810.mp4"
+   }
+  },
+  {
+   "id": "aetc-165448",
+   "ko": "Shingo Yamashita",
+   "en": "Tetsuwan Birdy Decode 2 · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode 2",
+   "role": "",
+   "ver": "",
+   "score": 1146,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 165448,
+    "u": "https://www.sakugabooru.com/data/8cf3a36769a7f5add1c6a8762f555290.mp4"
+   }
+  },
+  {
+   "id": "aetc-271632",
+   "ko": "Masahiro Sato, Yutaka Nakamura",
+   "en": "Towa no Quon · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Towa no Quon",
+   "role": "",
+   "ver": "",
+   "score": 1144,
+   "arts": "Masahiro Sato, Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 271632,
+    "u": "https://www.sakugabooru.com/data/22ced146de98dea70c7466677236389f.mp4"
+   }
+  },
+  {
+   "id": "aetc-184461",
+   "ko": "Tam Lu",
+   "en": "Castlevania Season 3 · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 3",
+   "role": "",
+   "ver": "",
+   "score": 1136,
+   "arts": "Tam Lu",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 184461,
+    "u": "https://www.sakugabooru.com/data/097f12245d015ffff64fc22f451a14a2.mp4"
+   }
+  },
+  {
+   "id": "aetc-263949",
+   "ko": "Hakuyu Go",
+   "en": "Flip Flappers · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 1128,
+   "arts": "Hakuyu Go",
+   "fx": [
+    "번개",
+    "폭발",
+    "스미어"
+   ],
+   "sk": {
+    "p": 263949,
+    "u": "https://www.sakugabooru.com/data/e57d7bc95349cabbf4d0976c8e90238a.mp4"
+   }
+  },
+  {
+   "id": "aetc-184108",
+   "ko": "Arifumi Imai, Hironori Tanaka 외 3명",
+   "en": "Princess Connect Re:dive Season 2 · #04 (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Princess Connect Re:dive Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1122,
+   "arts": "Arifumi Imai, Unknown, Hironori Tanaka, Itsuki Tsuchigami, Toru Iwazawa, Toshiya Kouno",
+   "fx": [
+    "빔",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 184108,
+    "u": "https://www.sakugabooru.com/data/05f760508336aefd60013e34a0474771.mp4"
+   }
+  },
+  {
+   "id": "aetc-255992",
+   "ko": "Toshi Sada",
+   "en": "Flip Flappers · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 1122,
+   "arts": "Toshi Sada",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 255992,
+    "u": "https://www.sakugabooru.com/data/9e00dc11dd1a19d8953d7a3af4616c86.mp4"
+   }
+  },
+  {
+   "id": "aetc-167109",
+   "ko": "Norio Matsumoto",
+   "en": "Yozakura Quartet Tsuki ni Naku · #03 (DVD)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yozakura Quartet Tsuki ni Naku",
+   "role": "",
+   "ver": "",
+   "score": 1117,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 167109,
+    "u": "https://www.sakugabooru.com/data/4e74319be746d5cb87328f9eba858e76.mp4"
+   }
+  },
+  {
+   "id": "aetc-204318",
+   "ko": "Shingo Yamashita",
+   "en": "Tetsuwan Birdy Decode · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode",
+   "role": "",
+   "ver": "",
+   "score": 1113,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204318,
+    "u": "https://www.sakugabooru.com/data/f612618788bcdb2b53492d375c0498c8.mp4"
+   }
+  },
+  {
+   "id": "aetc-222008",
+   "ko": "Hiroyuki Imaishi",
+   "en": "Redline",
+   "zh": "",
+   "rarity": "",
+   "attr": "Redline",
+   "role": "",
+   "ver": "",
+   "score": 1113,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "번개",
+    "물·액체",
+    "스파크"
+   ],
+   "sk": {
+    "p": 222008,
+    "u": "https://www.sakugabooru.com/data/8e1f0fe0e9eb893392460ccf4714adca.mp4"
+   }
+  },
+  {
+   "id": "aetc-221877",
+   "ko": "Masayuki, Yoh Yoshinari",
+   "en": "FLCL · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1112,
+   "arts": "Masayuki, Yoh Yoshinari",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 221877,
+    "u": "https://www.sakugabooru.com/data/abca48e917990f8c3a6de7e3d1d8aaff.mp4"
+   }
+  },
+  {
+   "id": "aetc-256005",
+   "ko": "Hakuyu Go, Hisaya Kuwabara 외 1명",
+   "en": "Flip Flappers · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 1111,
+   "arts": "Hakuyu Go, Hisaya Kuwabara, Satoshi Harayama",
+   "fx": [
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 256005,
+    "u": "https://www.sakugabooru.com/data/e590301b6b91603c9b5cbc76cf3a9bbe.mp4"
+   }
+  },
+  {
+   "id": "aetc-146329",
+   "ko": "Harumi Yamazaki",
+   "en": "Wonder Egg Priority · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wonder Egg Priority",
+   "role": "",
+   "ver": "",
+   "score": 1106,
+   "arts": "Harumi Yamazaki",
+   "fx": [
+    "번개",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 146329,
+    "u": "https://www.sakugabooru.com/data/5256c5b01a1f648b02fe837083dd3b5a.mp4"
+   }
+  },
+  {
+   "id": "aetc-196873",
+   "ko": "Yutaka Nakamura",
+   "en": "Space Dandy · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Space Dandy",
+   "role": "",
+   "ver": "",
+   "score": 1106,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196873,
+    "u": "https://www.sakugabooru.com/data/1ccd225dbbf08b14606ae8e8f7128a2f.mp4"
+   }
+  },
+  {
+   "id": "aetc-293685",
+   "ko": "Keisuke Watabe",
+   "en": "FLCL · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1103,
+   "arts": "Keisuke Watabe",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 293685,
+    "u": "https://www.sakugabooru.com/data/66a989123390bda36ac4f04f1d40f3cb.mp4"
+   }
+  },
+  {
+   "id": "aetc-300297",
+   "ko": "Shinya Ohira",
+   "en": "Kill Bill · Kill Bill: The Whole",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kill Bill",
+   "role": "",
+   "ver": "",
+   "score": 1099,
+   "arts": "Shinya Ohira",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 300297,
+    "u": "https://www.sakugabooru.com/data/85b523891aff1402c703343684f4d361.mp4"
+   }
+  },
+  {
+   "id": "aetc-295427",
+   "ko": "Nothing Yukun, Sota Shigetsugu 외 3명",
+   "en": "Gachiakuta · #21",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gachiakuta",
+   "role": "",
+   "ver": "",
+   "score": 1099,
+   "arts": "Unknown, Nothing Yukun, Sota Shigetsugu, Soupshi, Vincent Chansard, Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "CG"
+   ],
+   "sk": {
+    "p": 295427,
+    "u": "https://www.sakugabooru.com/data/42d3d216321f0ada42fa2c25df4b51f7.mp4"
+   }
+  },
+  {
+   "id": "aetc-110878",
+   "ko": "Sushio, Toru Yoshida 외 1명",
+   "en": "Overman King Gainer · #14",
+   "zh": "",
+   "rarity": "",
+   "attr": "Overman King Gainer",
+   "role": "",
+   "ver": "",
+   "score": 1098,
+   "arts": "Unknown, Sushio, Toru Yoshida, Yutaka Nakamura",
+   "fx": [
+    "얼음",
+    "스파크",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 110878,
+    "u": "https://www.sakugabooru.com/data/f3477feeaf2f72d8efd7e140f3317b68.mp4"
+   }
+  },
+  {
+   "id": "aetc-167173",
+   "ko": "Toru Iwazawa, Toshiyuki Sato",
+   "en": "takt op.Destiny · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 1098,
+   "arts": "Toru Iwazawa, Toshiyuki Sato",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 167173,
+    "u": "https://www.sakugabooru.com/data/b2f82ce9ae3c25b084e8d4f5724c9e5b.mp4"
+   }
+  },
+  {
+   "id": "aetc-156026",
+   "ko": "Hideki Hamasu, Hiroyuki Morita 외 1명",
+   "en": "Rurouni Kenshin · NCOP1",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rurouni Kenshin",
+   "role": "",
+   "ver": "",
+   "score": 1093,
+   "arts": "Hideki Hamasu, Hiroyuki Morita, Mitsuo Iso",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 156026,
+    "u": "https://www.sakugabooru.com/data/dc0386415b5cdab843a04f5783be20fc.mp4"
+   }
+  },
+  {
+   "id": "aetc-228339",
+   "ko": "Hirotsugu Kawasaki",
+   "en": "Ghost in the Shell",
+   "zh": "",
+   "rarity": "",
+   "attr": "Ghost in the Shell",
+   "role": "",
+   "ver": "",
+   "score": 1090,
+   "arts": "Hirotsugu Kawasaki",
+   "fx": [
+    "물·액체"
+   ],
+   "sk": {
+    "p": 228339,
+    "u": "https://www.sakugabooru.com/data/f9172277c86082fb5e797d5e63e59714.mp4"
+   }
+  },
+  {
+   "id": "aetc-163009",
+   "ko": "Masahiro Tokumaru",
+   "en": "Vivy -Fluorite Eye's Song-",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vivy -Fluorite Eye's Song-",
+   "role": "",
+   "ver": "",
+   "score": 1087,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "번개",
+    "스파크",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 163009,
+    "u": "https://www.sakugabooru.com/data/278df6275f0349578a43a41e6fd312cd.mp4"
+   }
+  },
+  {
+   "id": "aetc-129304",
+   "ko": "Aly El Din, Liem Nguyen 외 5명",
+   "en": "Rise of the Teenage Mutant Ninja Turtles · #39 (S2 #13)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rise of the Teenage Mutant Ninja …",
+   "role": "",
+   "ver": "",
+   "score": 1081,
+   "arts": "Aly El Din, Liem Nguyen, Richard Chhoa, Sarah Harper, Tessa Bright, Tomasz Pilarski, Tom Barkel",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 129304,
+    "u": "https://www.sakugabooru.com/data/28c9df861759cea2c6e5793ef45c4d9f.mp4"
+   }
+  },
+  {
+   "id": "aetc-154403",
+   "ko": "Gareth Wong, Tam Lu",
+   "en": "Castlevania Season 4 · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 4",
+   "role": "",
+   "ver": "",
+   "score": 1076,
+   "arts": "Gareth Wong, Tam Lu",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 154403,
+    "u": "https://www.sakugabooru.com/data/76aa5c4f627c51b2bb97d8969fd200ef.mp4"
+   }
+  },
+  {
+   "id": "aetc-269800",
+   "ko": "In Seung Choi",
+   "en": "The Legend of Korra Book One · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Legend of Korra Book One",
+   "role": "",
+   "ver": "",
+   "score": 1070,
+   "arts": "Unknown, In Seung Choi",
+   "fx": [
+    "불",
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 269800,
+    "u": "https://www.sakugabooru.com/data/38279078696070202e5bade6cdf0cde5.mp4"
+   }
+  },
+  {
+   "id": "aetc-307232",
+   "ko": "Takashi Tomioka, Yutaka Nakamura",
+   "en": "Cowboy Bebop · #26",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop",
+   "role": "",
+   "ver": "",
+   "score": 1069,
+   "arts": "Takashi Tomioka, Yutaka Nakamura",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 307232,
+    "u": "https://www.sakugabooru.com/data/a1793b8a84e894fccc261b0c0cc457b8.mp4"
+   }
+  },
+  {
+   "id": "aetc-250760",
+   "ko": "Shingo Fujii",
+   "en": "Star Driver the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Driver the Movie",
+   "role": "",
+   "ver": "",
+   "score": 1068,
+   "arts": "Shingo Fujii",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "스파크",
+    "미사일"
+   ],
+   "sk": {
+    "p": 250760,
+    "u": "https://www.sakugabooru.com/data/8aa5952ba232c676500cd03a6f74c449.mp4"
+   }
+  },
+  {
+   "id": "aetc-237963",
+   "ko": "Keisuke Hiroe, Naoya Nakayama 외 2명",
+   "en": "Hololive Alternative · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hololive Alternative",
+   "role": "",
+   "ver": "",
+   "score": 1068,
+   "arts": "Keisuke Hiroe, Naoya Nakayama, Takahito Sakazume, Toru Iwazawa",
+   "fx": [
+    "번개",
+    "빔",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 237963,
+    "u": "https://www.sakugabooru.com/data/6be9ecb999664ab55e4b9a8dd1cc5a0b.mp4"
+   }
+  },
+  {
+   "id": "aetc-265396",
+   "ko": "Nakaya Onsen",
+   "en": "Cannon Busters · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cannon Busters",
+   "role": "",
+   "ver": "",
+   "score": 1058,
+   "arts": "Nakaya Onsen",
+   "fx": [
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 265396,
+    "u": "https://www.sakugabooru.com/data/b82d0d4cc900e300ced0bcefdd0b43aa.mp4"
+   }
+  },
+  {
+   "id": "aetc-121610",
+   "ko": "Tetsuya Nishio",
+   "en": "FLCL · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 1057,
+   "arts": "Tetsuya Nishio",
+   "fx": [
+    "번개",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 121610,
+    "u": "https://www.sakugabooru.com/data/e309e5006855b5c24528cce053e6643f.mp4"
+   }
+  },
+  {
+   "id": "aetc-235215",
+   "ko": "Keiichiro Watanabe",
+   "en": "Flip Flappers · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 1055,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "폭발",
+    "연기",
+    "미사일"
+   ],
+   "sk": {
+    "p": 235215,
+    "u": "https://www.sakugabooru.com/data/e4bc84552774a874c1473a18df3c1bda.mp4"
+   }
+  },
+  {
+   "id": "aetc-190424",
+   "ko": "Toshiyuki Inoue",
+   "en": "Blue Submarine no 6 · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blue Submarine no 6",
+   "role": "",
+   "ver": "",
+   "score": 1054,
+   "arts": "Toshiyuki Inoue",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 190424,
+    "u": "https://www.sakugabooru.com/data/8cbd0f53b076f23b6750731c8d0624e6.mp4"
+   }
+  },
+  {
+   "id": "aetc-135847",
+   "ko": "Kentaro Waki, Yoshihiro Kanno",
+   "en": "Sword Art Online Alicization War of Underworld · #18",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword Art Online Alicization War …",
+   "role": "",
+   "ver": "",
+   "score": 1048,
+   "arts": "Kentaro Waki, Yoshihiro Kanno",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 135847,
+    "u": "https://www.sakugabooru.com/data/11ed375d6b7f2a7fb37e231029efda87.mp4"
+   }
+  },
+  {
+   "id": "aetc-106855",
+   "ko": "Yasushi Muraki",
+   "en": "Cowboy Bebop the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 1043,
+   "arts": "Yasushi Muraki",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편",
+    "미사일"
+   ],
+   "sk": {
+    "p": 106855,
+    "u": "https://www.sakugabooru.com/data/0622ba3286be5f2e1dbb4f1264ffec82.mp4"
+   }
+  },
+  {
+   "id": "aetc-162700",
+   "ko": "Hiroto Nagata",
+   "en": "Magia Record: Mahou Shoujo Madoka Magica Gaiden Second Season · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Magia Record: Mahou Shoujo Madoka…",
+   "role": "",
+   "ver": "",
+   "score": 1042,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "번개",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 162700,
+    "u": "https://www.sakugabooru.com/data/f4e0b4074571db781e8452440622d24d.mp4"
+   }
+  },
+  {
+   "id": "aetc-123722",
+   "ko": "Yutaka Nakamura",
+   "en": "Concrete Revolutio Choujin Gensou · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Concrete Revolutio Choujin Gensou",
+   "role": "",
+   "ver": "",
+   "score": 1037,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "빔",
+    "물·액체",
+    "연기",
+    "스파크",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 123722,
+    "u": "https://www.sakugabooru.com/data/2fb6b9a5b2f7d809af69497ec15ede0c.mp4"
+   }
+  },
+  {
+   "id": "aetc-280995",
+   "ko": "Hirofumi Masuda, Yoshimichi Kameda",
+   "en": "Shin Samurai-den Yaiba · #01 (Effects",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shin Samurai-den Yaiba",
+   "role": "",
+   "ver": "",
+   "score": 1036,
+   "arts": "Hirofumi Masuda, Yoshimichi Kameda",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 280995,
+    "u": "https://www.sakugabooru.com/data/8cf0173cf4f1e4bdd678a2044b43b930.mp4"
+   }
+  },
+  {
+   "id": "aetc-203172",
+   "ko": "Norio Matsumoto",
+   "en": "Tetsuwan Birdy Decode 2 · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode 2",
+   "role": "",
+   "ver": "",
+   "score": 1033,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 203172,
+    "u": "https://www.sakugabooru.com/data/f12156051e0d1e3b41c9b289d4ccc9b8.mp4"
+   }
+  },
+  {
+   "id": "aetc-258495",
+   "ko": "Yoh Yoshinari",
+   "en": "Igpx · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Igpx",
+   "role": "",
+   "ver": "",
+   "score": 1032,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 258495,
+    "u": "https://www.sakugabooru.com/data/3372018fb713ab90f3dde8e6b209c74e.mp4"
+   }
+  },
+  {
+   "id": "aetc-306312",
+   "ko": "Hidetsugu Ito",
+   "en": "Sword of the Stranger · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword of the Stranger",
+   "role": "",
+   "ver": "",
+   "score": 1030,
+   "arts": "Hidetsugu Ito",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 306312,
+    "u": "https://www.sakugabooru.com/data/0cc92c0867b60e60c0726bdee9df1ada.mp4"
+   }
+  },
+  {
+   "id": "aetc-253205",
+   "ko": "Hiroyuki Takashima",
+   "en": "Re: Zero Kara Hajimeru Isekai Seikatsu · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Re: Zero Kara Hajimeru Isekai Sei…",
+   "role": "",
+   "ver": "",
+   "score": 1026,
+   "arts": "Hiroyuki Takashima",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 253205,
+    "u": "https://www.sakugabooru.com/data/0f7a16c6329896a2fe578419369eea0a.mp4"
+   }
+  },
+  {
+   "id": "aetc-24634",
+   "ko": "Yutaka Nakamura",
+   "en": "Sword of the Stranger · Limited Edition DVD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword of the Stranger",
+   "role": "",
+   "ver": "",
+   "score": 1022,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 24634,
+    "u": "https://www.sakugabooru.com/data/94ed6c9a8541991f0a011566a7ced8ba.mp4"
+   }
+  },
+  {
+   "id": "aetc-167100",
+   "ko": "Shingo Yamashita",
+   "en": "Yozakura Quartet Hoshi no Umi · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yozakura Quartet Hoshi no Umi",
+   "role": "",
+   "ver": "",
+   "score": 1019,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "번개",
+    "파편",
+    "변형"
+   ],
+   "sk": {
+    "p": 167100,
+    "u": "https://www.sakugabooru.com/data/e62a8f424b74857cfece6f35bab0e9a6.mp4"
+   }
+  },
+  {
+   "id": "aetc-212295",
+   "ko": "Nakaya Onsen",
+   "en": "Record of Grancrest War · #14",
+   "zh": "",
+   "rarity": "",
+   "attr": "Record of Grancrest War",
+   "role": "",
+   "ver": "",
+   "score": 1018,
+   "arts": "Nakaya Onsen",
+   "fx": [
+    "빔",
+    "연기",
+    "바람",
+    "파편"
+   ],
+   "sk": {
+    "p": 212295,
+    "u": "https://www.sakugabooru.com/data/e1f73485b3da626b3424662777f5c262.mp4"
+   }
+  },
+  {
+   "id": "aetc-241913",
+   "ko": "0nepeach, Deanna Trudeau 외 4명",
+   "en": "Castlevania Season 2 · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 2",
+   "role": "",
+   "ver": "",
+   "score": 1014,
+   "arts": "0nepeach, Deanna Trudeau, Guzzu, Husain Untoro, Samuel Deats, Spencer Wan",
+   "fx": [
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 241913,
+    "u": "https://www.sakugabooru.com/data/ff1cd69f6ae98d2faee39b83fbbeb1dc.mp4"
+   }
+  },
+  {
+   "id": "aetc-79361",
+   "ko": "Keiichiro Watanabe",
+   "en": "Dororo (2019) · #21",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dororo (2019)",
+   "role": "",
+   "ver": "",
+   "score": 1014,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 79361,
+    "u": "https://www.sakugabooru.com/data/588893ea0831955feb3f58db4f63a7f9.mp4"
+   }
+  },
+  {
+   "id": "aetc-203544",
+   "ko": "Norio Matsumoto",
+   "en": "Real Drive · #16 (DVD)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Real Drive",
+   "role": "",
+   "ver": "",
+   "score": 1013,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 203544,
+    "u": "https://www.sakugabooru.com/data/b1ebc88b9463bedc6004e5a87fc62568.mp4"
+   }
+  },
+  {
+   "id": "aetc-193563",
+   "ko": "Shinya Ohira",
+   "en": "Redline",
+   "zh": "",
+   "rarity": "",
+   "attr": "Redline",
+   "role": "",
+   "ver": "",
+   "score": 1012,
+   "arts": "Shinya Ohira",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "파편"
+   ],
+   "sk": {
+    "p": 193563,
+    "u": "https://www.sakugabooru.com/data/e98e117de54470a50deddcfc47428ce7.mp4"
+   }
+  },
+  {
+   "id": "aetc-134931",
+   "ko": "Takeshi Koike",
+   "en": "Hajime no Ippo: the Fighting! · #20 (DVD)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hajime no Ippo: the Fighting!",
+   "role": "",
+   "ver": "",
+   "score": 1010,
+   "arts": "Takeshi Koike",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 134931,
+    "u": "https://www.sakugabooru.com/data/18e877285fb200b4267b39ce89148c87.mp4"
+   }
+  },
+  {
+   "id": "aetc-244960",
+   "ko": "Yoh Yoshinari, Yuuto Kaneko",
+   "en": "Little Witch Academia Tv · #25",
+   "zh": "",
+   "rarity": "",
+   "attr": "Little Witch Academia Tv",
+   "role": "",
+   "ver": "",
+   "score": 1010,
+   "arts": "Yoh Yoshinari, Yuuto Kaneko",
+   "fx": [
+    "불",
+    "연기",
+    "스미어",
+    "미사일",
+    "변형"
+   ],
+   "sk": {
+    "p": 244960,
+    "u": "https://www.sakugabooru.com/data/9f2697d6261881e419cd63f48eeecb3b.mp4"
+   }
+  },
+  {
+   "id": "aetc-143563",
+   "ko": "Moaang",
+   "en": "Wonder Egg Priority · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wonder Egg Priority",
+   "role": "",
+   "ver": "",
+   "score": 1008,
+   "arts": "Moaang",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 143563,
+    "u": "https://www.sakugabooru.com/data/53f3d70ce2b2b901e1f0a16a5fc033c9.mp4"
+   }
+  },
+  {
+   "id": "aetc-308490",
+   "ko": "Norio Matsumoto",
+   "en": "Flame of Recca · #22",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flame of Recca",
+   "role": "",
+   "ver": "",
+   "score": 1006,
+   "arts": "Norio Matsumoto",
+   "fx": [
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 308490,
+    "u": "https://www.sakugabooru.com/data/89169ac5668c45ed41829749134f53ed.mp4"
+   }
+  },
+  {
+   "id": "aetc-180980",
+   "ko": "Yuya Geshi",
+   "en": "Kizumonogatari Part 3: Reiketsu · kizumonogatari iiI R",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kizumonogatari Part 3: Reiketsu",
+   "role": "",
+   "ver": "",
+   "score": 1006,
+   "arts": "Yuya Geshi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 180980,
+    "u": "https://www.sakugabooru.com/data/c238987a15c9d7a5375a81eb4d302336.mp4"
+   }
+  },
+  {
+   "id": "aetc-309107",
+   "ko": "Yutaka Nakamura",
+   "en": "Marriagetoxin · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Marriagetoxin",
+   "role": "",
+   "ver": "",
+   "score": 1003,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 309107,
+    "u": "https://www.sakugabooru.com/data/dbd0780e39c910a207683c34baa9f0e8.mp4"
+   }
+  },
+  {
+   "id": "aetc-261642",
+   "ko": "Hsu Injia",
+   "en": "Suicide Squad Isekai · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Suicide Squad Isekai",
+   "role": "",
+   "ver": "",
+   "score": 997,
+   "arts": "Hsu Injia",
+   "fx": [
+    "바람",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 261642,
+    "u": "https://www.sakugabooru.com/data/9c491b28f7bd92e32ebacaa565893cc8.mp4"
+   }
+  },
+  {
+   "id": "aetc-118332",
+   "ko": "Norimitsu Suzuki",
+   "en": "Cowboy Bebop the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 994,
+   "arts": "Norimitsu Suzuki",
+   "fx": [
+    "물·액체",
+    "파편"
+   ],
+   "sk": {
+    "p": 118332,
+    "u": "https://www.sakugabooru.com/data/35c78ab3073781a110b63d66a4d8e043.mp4"
+   }
+  },
+  {
+   "id": "aetc-206063",
+   "ko": "Hirofumi Okita",
+   "en": "Gleipnir · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gleipnir",
+   "role": "",
+   "ver": "",
+   "score": 994,
+   "arts": "Hirofumi Okita",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 206063,
+    "u": "https://www.sakugabooru.com/data/5c7a998ffb5da70683c6981ddef3f799.mp4"
+   }
+  },
+  {
+   "id": "aetc-306885",
+   "ko": "Yutaka Nakamura",
+   "en": "Cowboy Bebop · #22",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop",
+   "role": "",
+   "ver": "",
+   "score": 994,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 306885,
+    "u": "https://www.sakugabooru.com/data/9b1ac69d4d1dfe7149ca783fad4a726d.mp4"
+   }
+  },
+  {
+   "id": "aetc-218910",
+   "ko": "Yoh Yoshinari",
+   "en": "Uchuu Kaizoku Mito no Daibouken · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "Uchuu Kaizoku Mito no Daibouken",
+   "role": "",
+   "ver": "",
+   "score": 991,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 218910,
+    "u": "https://www.sakugabooru.com/data/0341fd7fc0b55478b06693d001fbe797.mp4"
+   }
+  },
+  {
+   "id": "aetc-182795",
+   "ko": "Hakuyu Go",
+   "en": "Kekkai Sensen · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen",
+   "role": "",
+   "ver": "",
+   "score": 991,
+   "arts": "Hakuyu Go",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 182795,
+    "u": "https://www.sakugabooru.com/data/b785a646aa9babeeff54524b866ceabf.mp4"
+   }
+  },
+  {
+   "id": "aetc-179886",
+   "ko": "Hiroyuki Ookaji, Naoki Kobayashi 외 1명",
+   "en": "Kizumonogatari Part 2: Nekketsu · kizumonogatari ii ne",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kizumonogatari Part 2: Nekketsu",
+   "role": "",
+   "ver": "",
+   "score": 990,
+   "arts": "Hiroyuki Ookaji, Naoki Kobayashi, Tatsuya Tomaru",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 179886,
+    "u": "https://www.sakugabooru.com/data/3fbe86f5308a633548a495e3d8d0a2c9.mp4"
+   }
+  },
+  {
+   "id": "aetc-250073",
+   "ko": "Ichigo Kanno",
+   "en": "Dungeon Meshi · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dungeon Meshi",
+   "role": "",
+   "ver": "",
+   "score": 989,
+   "arts": "Ichigo Kanno",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250073,
+    "u": "https://www.sakugabooru.com/data/738d3929d3139592ac812ba1e8b59a4f.mp4"
+   }
+  },
+  {
+   "id": "aetc-252316",
+   "ko": "Takeshi Maenami",
+   "en": "Monster Strike (Mv)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Monster Strike (Mv)",
+   "role": "",
+   "ver": "",
+   "score": 989,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "번개",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 252316,
+    "u": "https://www.sakugabooru.com/data/f675678c75f9d0ff26def699868fdc6e.mp4"
+   }
+  },
+  {
+   "id": "aetc-81148",
+   "ko": "Bahi Jd",
+   "en": "FLCL Progressive · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL Progressive",
+   "role": "",
+   "ver": "",
+   "score": 987,
+   "arts": "Bahi Jd",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 81148,
+    "u": "https://www.sakugabooru.com/data/7c382cf179bcc2792b13efe1c6d79eaf.mp4"
+   }
+  },
+  {
+   "id": "aetc-244961",
+   "ko": "Kai Ikarashi",
+   "en": "Little Witch Academia Tv · #25",
+   "zh": "",
+   "rarity": "",
+   "attr": "Little Witch Academia Tv",
+   "role": "",
+   "ver": "",
+   "score": 987,
+   "arts": "Kai Ikarashi",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 244961,
+    "u": "https://www.sakugabooru.com/data/7ae5eebf1a0ab164d8709592a8a331b4.mp4"
+   }
+  },
+  {
+   "id": "aetc-198645",
+   "ko": "Yasushi Nishiya",
+   "en": "Summer Time Rendering · #15",
+   "zh": "",
+   "rarity": "",
+   "attr": "Summer Time Rendering",
+   "role": "",
+   "ver": "",
+   "score": 984,
+   "arts": "Yasushi Nishiya",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 198645,
+    "u": "https://www.sakugabooru.com/data/8ad3bc4559f669b44051bb43b5d3fa89.mp4"
+   }
+  },
+  {
+   "id": "aetc-302852",
+   "ko": "Akihiro Ota",
+   "en": "World Trigger Third Season · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "World Trigger Third Season",
+   "role": "",
+   "ver": "",
+   "score": 982,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "폭발",
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302852,
+    "u": "https://www.sakugabooru.com/data/52f52fd0efcf75a505d0deab86dd3d43.mp4"
+   }
+  },
+  {
+   "id": "aetc-180593",
+   "ko": "Takeshi Honda, Toshiyuki Inoue",
+   "en": "The 2 Queens · PV",
+   "zh": "",
+   "rarity": "",
+   "attr": "The 2 Queens",
+   "role": "",
+   "ver": "",
+   "score": 979,
+   "arts": "Takeshi Honda, Toshiyuki Inoue",
+   "fx": [
+    "물·액체",
+    "스파크"
+   ],
+   "sk": {
+    "p": 180593,
+    "u": "https://www.sakugabooru.com/data/2a9aa2d72458af41841b802b9c93e61c.mp4"
+   }
+  },
+  {
+   "id": "aetc-232558",
+   "ko": "Ryu Nakayama, Satoshi Sakai 외 5명",
+   "en": "Gamers! · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gamers!",
+   "role": "",
+   "ver": "",
+   "score": 973,
+   "arts": "Ryu Nakayama, Satoshi Sakai, Shun Enokido, Takahito Sakazume, Tatsuya Yoshihara, Yushi Tanaka, Yuya Kumagai",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 232558,
+    "u": "https://www.sakugabooru.com/data/c71f9a4c9dbb3a0118e5a33c78d9ff18.mp4"
+   }
+  },
+  {
+   "id": "aetc-221904",
+   "ko": "Hiroyuki Imaishi",
+   "en": "FLCL · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 971,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 221904,
+    "u": "https://www.sakugabooru.com/data/5b6aaa8594d09570fa02f0f4b55a9918.mp4"
+   }
+  },
+  {
+   "id": "aetc-134818",
+   "ko": "Arifumi Imai, Kii Tanaka 외 1명",
+   "en": "Koutetsujou no Kabaneri Ran: Hajimaru Michiato · OP (Game)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Koutetsujou no Kabaneri Ran: Haji…",
+   "role": "",
+   "ver": "",
+   "score": 968,
+   "arts": "Arifumi Imai, Kii Tanaka, Shinji Ochi",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 134818,
+    "u": "https://www.sakugabooru.com/data/8595863d0eef0bd29d11a74f9492c53d.mp4"
+   }
+  },
+  {
+   "id": "aetc-129015",
+   "ko": "Kanta Suzuki, Shinya Takahashi 외 4명",
+   "en": "Princess Connect Re:dive Season 1 · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Princess Connect Re:dive Season 1",
+   "role": "",
+   "ver": "",
+   "score": 968,
+   "arts": "Kanta Suzuki, Shinya Takahashi, Shuu Sugita, Takahito Sakazume, Takeshi Maenami, Yuki Sato",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 129015,
+    "u": "https://www.sakugabooru.com/data/e755160a536592b1fb59d258f0adba32.mp4"
+   }
+  },
+  {
+   "id": "aetc-221696",
+   "ko": "Kyoji Asano, Toru Okubo",
+   "en": "Hunter X Hunter 1999 · #41",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hunter X Hunter 1999",
+   "role": "",
+   "ver": "",
+   "score": 965,
+   "arts": "Kyoji Asano, Toru Okubo",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 221696,
+    "u": "https://www.sakugabooru.com/data/fc49f4faab59a01b2c8a0826eb2c3b1c.mp4"
+   }
+  },
+  {
+   "id": "aetc-175505",
+   "ko": "Norio Matsumoto, Takashi Hashimoto",
+   "en": "Tales of the Abyss · Game OP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tales of the Abyss",
+   "role": "",
+   "ver": "",
+   "score": 964,
+   "arts": "Norio Matsumoto, Takashi Hashimoto",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 175505,
+    "u": "https://www.sakugabooru.com/data/5e6c24bf84c3977f225fedc2d5eae094.mp4"
+   }
+  },
+  {
+   "id": "aetc-212128",
+   "ko": "Abobo, Cassie Urban 외 6명",
+   "en": "Hades 2 (Video Game)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hades 2 (Video Game)",
+   "role": "",
+   "ver": "",
+   "score": 962,
+   "arts": "Abobo, Cassie Urban, Curie Lu, Deanna Trudeau, Gareth Wong, Spencer Wan, Tam Lu, Tessa Bright",
+   "fx": [
+    "불",
+    "폭발",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 212128,
+    "u": "https://www.sakugabooru.com/data/e7e09d041202fe91f3c99d25ed65b635.mp4"
+   }
+  },
+  {
+   "id": "aetc-234889",
+   "ko": "Hiroyuki Imaishi",
+   "en": "Re: Cutey Honey · #03 (USBD)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Re: Cutey Honey",
+   "role": "",
+   "ver": "",
+   "score": 958,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "번개",
+    "빔",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 234889,
+    "u": "https://www.sakugabooru.com/data/c77c879d8d36e4bd470dcb8bd1d558e4.mp4"
+   }
+  },
+  {
+   "id": "aetc-265457",
+   "ko": "Yoshinori Kanada",
+   "en": "Yu Yu Hakusho the Movie Poltergeist Report",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yu Yu Hakusho the Movie Poltergei…",
+   "role": "",
+   "ver": "",
+   "score": 954,
+   "arts": "Yoshinori Kanada",
+   "fx": [
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 265457,
+    "u": "https://www.sakugabooru.com/data/0282695f9da1682512f37d2e8b56bfd0.mp4"
+   }
+  },
+  {
+   "id": "aetc-171850",
+   "ko": "Adao Zhou, Ajin 외 13명",
+   "en": "False Memory · Pilot",
+   "zh": "",
+   "rarity": "",
+   "attr": "False Memory",
+   "role": "",
+   "ver": "",
+   "score": 954,
+   "arts": "Adao Zhou, Ajin, Bu Hua, Coachp, Jingyu Xu, Ju Neng Bing Gui, Kagaminori, Ningfei Han, Saxworsa, Tujo, Whatbug, Xiaogou Mangguo, Yixing Zhang, Zehua Su, Zihan Liu",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "미사일",
+    "CG"
+   ],
+   "sk": {
+    "p": 171850,
+    "u": "https://www.sakugabooru.com/data/c113e2f8c57cc793282890d1f41079e7.mp4"
+   }
+  },
+  {
+   "id": "aetc-190326",
+   "ko": "Keisuke Okura",
+   "en": "Spy X Family · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Spy X Family",
+   "role": "",
+   "ver": "",
+   "score": 950,
+   "arts": "Keisuke Okura",
+   "fx": [
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 190326,
+    "u": "https://www.sakugabooru.com/data/1e53e3165935a73cfa09d917aeec741c.mp4"
+   }
+  },
+  {
+   "id": "aetc-260871",
+   "ko": "Kerorira",
+   "en": "The Elusive Samurai · #02 (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Elusive Samurai",
+   "role": "",
+   "ver": "",
+   "score": 950,
+   "arts": "Kerorira",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 260871,
+    "u": "https://www.sakugabooru.com/data/3a9103bd3dd48e577dd438abe49e0942.mp4"
+   }
+  },
+  {
+   "id": "aetc-272235",
+   "ko": "Hisashi Mori",
+   "en": "Digimon Adventure Born of Koromon · USBD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Digimon Adventure Born of Koromon",
+   "role": "",
+   "ver": "",
+   "score": 948,
+   "arts": "Unknown, Hisashi Mori",
+   "fx": [
+    "불",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 272235,
+    "u": "https://www.sakugabooru.com/data/e39ea2db7f3576b0dadba6d0a3ffdbd6.mp4"
+   }
+  },
+  {
+   "id": "aetc-184753",
+   "ko": "Weilin Zhang",
+   "en": "N-innocence-",
+   "zh": "",
+   "rarity": "",
+   "attr": "N-innocence-",
+   "role": "",
+   "ver": "",
+   "score": 947,
+   "arts": "Weilin Zhang",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 184753,
+    "u": "https://www.sakugabooru.com/data/45e3c4e46964cbeb75ed3c0592d07cc4.mp4"
+   }
+  },
+  {
+   "id": "aetc-168593",
+   "ko": "Abobo, Hama 외 4명",
+   "en": "takt op.Destiny · #03 (Action",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 941,
+   "arts": "Abobo, Unknown, Hama, Michael Sung, Mikinori, Teiadam, Yen Bm",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 168593,
+    "u": "https://www.sakugabooru.com/data/13da5d952d4984f15390da3960ddb1cd.mp4"
+   }
+  },
+  {
+   "id": "aetc-295289",
+   "ko": "Mitsuo Iso, Takeshi Honda",
+   "en": "Rahxephon · #15",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rahxephon",
+   "role": "",
+   "ver": "",
+   "score": 941,
+   "arts": "Mitsuo Iso, Takeshi Honda",
+   "fx": [
+    "파편"
+   ],
+   "sk": {
+    "p": 295289,
+    "u": "https://www.sakugabooru.com/data/9c535e84f2c77d69c6f826898c412c94.mp4"
+   }
+  },
+  {
+   "id": "aetc-239055",
+   "ko": "Yutaka Nakamura",
+   "en": "Concrete Revolutio Choujin Gensou · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Concrete Revolutio Choujin Gensou",
+   "role": "",
+   "ver": "",
+   "score": 940,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "미사일"
+   ],
+   "sk": {
+    "p": 239055,
+    "u": "https://www.sakugabooru.com/data/a96050844a4a9dd6835d2aee91c43c71.mp4"
+   }
+  },
+  {
+   "id": "aetc-216085",
+   "ko": "Nian41",
+   "en": "Primitive Flame",
+   "zh": "",
+   "rarity": "",
+   "attr": "Primitive Flame",
+   "role": "",
+   "ver": "",
+   "score": 938,
+   "arts": "Nian41",
+   "fx": [
+    "폭발",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 216085,
+    "u": "https://www.sakugabooru.com/data/dc62bdf1129e8680dbcd2cac2c1389bb.mp4"
+   }
+  },
+  {
+   "id": "aetc-244892",
+   "ko": "Takafumi Hori",
+   "en": "Little Witch Academia Tv · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Little Witch Academia Tv",
+   "role": "",
+   "ver": "",
+   "score": 937,
+   "arts": "Takafumi Hori",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 244892,
+    "u": "https://www.sakugabooru.com/data/7a515e9732a2b0aa87953924687c3b19.mp4"
+   }
+  },
+  {
+   "id": "aetc-209618",
+   "ko": "Hisashi Mori",
+   "en": "Afro Samurai Resurrection · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Afro Samurai Resurrection",
+   "role": "",
+   "ver": "",
+   "score": 936,
+   "arts": "Hisashi Mori",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 209618,
+    "u": "https://www.sakugabooru.com/data/c75f72505000a28303104199507b09aa.mp4"
+   }
+  },
+  {
+   "id": "aetc-37676",
+   "ko": "Weilin Zhang",
+   "en": "Shine Time",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shine Time",
+   "role": "",
+   "ver": "",
+   "score": 935,
+   "arts": "Weilin Zhang",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 37676,
+    "u": "https://www.sakugabooru.com/data/400afdda805ae49ba2b248a0e4ac4323.mp4"
+   }
+  },
+  {
+   "id": "aetc-188043",
+   "ko": "Kazuto Nakazawa",
+   "en": "Samurai Champloo · #15",
+   "zh": "",
+   "rarity": "",
+   "attr": "Samurai Champloo",
+   "role": "",
+   "ver": "",
+   "score": 935,
+   "arts": "Kazuto Nakazawa",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 188043,
+    "u": "https://www.sakugabooru.com/data/172bebaa6e7d124be97a4fe1b6d85614.mp4"
+   }
+  },
+  {
+   "id": "aetc-174768",
+   "ko": "Takeshi Maenami",
+   "en": "takt op.Destiny · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 935,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174768,
+    "u": "https://www.sakugabooru.com/data/d524da8e15b1b9b3c8418a031c9b5764.mp4"
+   }
+  },
+  {
+   "id": "aetc-299654",
+   "ko": "Porkky, Shingo Yamashita 외 2명",
+   "en": "Chou Kaguya-hime! · PN",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chou Kaguya-hime!",
+   "role": "",
+   "ver": "",
+   "score": 923,
+   "arts": "Unknown, Porkky, Shingo Yamashita, Sota Shigetsugu, Yutaka Nakamura",
+   "fx": [
+    "얼음",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 299654,
+    "u": "https://www.sakugabooru.com/data/ecca224afc9ae544fa53fa1e0a969e7b.mp4"
+   }
+  },
+  {
+   "id": "aetc-110193",
+   "ko": "Yutaka Nakamura",
+   "en": "Professor Layton and the Eternal Diva · BD (PN)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Professor Layton and the Eternal …",
+   "role": "",
+   "ver": "",
+   "score": 922,
+   "arts": "Unknown, Yutaka Nakamura",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 110193,
+    "u": "https://www.sakugabooru.com/data/bfa5191af17741f099f3200f820e6894.mp4"
+   }
+  },
+  {
+   "id": "aetc-202361",
+   "ko": "In Seung Choi",
+   "en": "Cyphers",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cyphers",
+   "role": "",
+   "ver": "",
+   "score": 920,
+   "arts": "Unknown, In Seung Choi",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 202361,
+    "u": "https://www.sakugabooru.com/data/990073c06540c78ddbc9d44bca600dbb.mp4"
+   }
+  },
+  {
+   "id": "aetc-302857",
+   "ko": "Akihiro Ota",
+   "en": "World Trigger Third Season · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "World Trigger Third Season",
+   "role": "",
+   "ver": "",
+   "score": 916,
+   "arts": "Akihiro Ota",
+   "fx": [
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 302857,
+    "u": "https://www.sakugabooru.com/data/e3c9f5e65fc3306ca416cf8dc032bf50.mp4"
+   }
+  },
+  {
+   "id": "aetc-118336",
+   "ko": "Masahiro Ando",
+   "en": "Cowboy Bebop the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 915,
+   "arts": "Masahiro Ando",
+   "fx": [
+    "물·액체"
+   ],
+   "sk": {
+    "p": 118336,
+    "u": "https://www.sakugabooru.com/data/9edd3e49206aa387658c2896bea26dc9.mp4"
+   }
+  },
+  {
+   "id": "aetc-178521",
+   "ko": "Hiroto Nagata",
+   "en": "Magia Record: Mahou Shoujo Madoka Magica Gaiden Second Season · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Magia Record: Mahou Shoujo Madoka…",
+   "role": "",
+   "ver": "",
+   "score": 913,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "번개",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 178521,
+    "u": "https://www.sakugabooru.com/data/88f903ebdf9b0a395f989969a6b1dfc8.mp4"
+   }
+  },
+  {
+   "id": "aetc-197693",
+   "ko": "Sushio",
+   "en": "Panty and Stocking With Garterbelt · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Panty and Stocking With Garterbelt",
+   "role": "",
+   "ver": "",
+   "score": 903,
+   "arts": "Sushio",
+   "fx": [
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 197693,
+    "u": "https://www.sakugabooru.com/data/f37600726129c78009e6a00af7dea696.mp4"
+   }
+  },
+  {
+   "id": "aetc-154476",
+   "ko": "Samuel Deats, Tam Lu",
+   "en": "Castlevania Season 4 · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 4",
+   "role": "",
+   "ver": "",
+   "score": 903,
+   "arts": "Unknown, Samuel Deats, Tam Lu",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 154476,
+    "u": "https://www.sakugabooru.com/data/430d96572431ed34de0304c43ac5b1e7.mp4"
+   }
+  },
+  {
+   "id": "aetc-250757",
+   "ko": "Norimitsu Suzuki",
+   "en": "Star Driver the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Driver the Movie",
+   "role": "",
+   "ver": "",
+   "score": 903,
+   "arts": "Norimitsu Suzuki",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 250757,
+    "u": "https://www.sakugabooru.com/data/9e715e54acc1d70c347d95b3bd9b5d65.mp4"
+   }
+  },
+  {
+   "id": "aetc-238272",
+   "ko": "Masashi Ishihama",
+   "en": "Code Geass Hangyaku no Lelouch R2 · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Code Geass Hangyaku no Lelouch R2",
+   "role": "",
+   "ver": "",
+   "score": 902,
+   "arts": "Masashi Ishihama",
+   "fx": [
+    "물·액체"
+   ],
+   "sk": {
+    "p": 238272,
+    "u": "https://www.sakugabooru.com/data/4870ad05b29f8afa907db35d1ac722f8.mp4"
+   }
+  },
+  {
+   "id": "aetc-128689",
+   "ko": "Toshiyuki Sato",
+   "en": "The God of High School · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "The God of High School",
+   "role": "",
+   "ver": "",
+   "score": 900,
+   "arts": "Toshiyuki Sato",
+   "fx": [
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 128689,
+    "u": "https://www.sakugabooru.com/data/e3965eabb40483130616ae89903d58b3.mp4"
+   }
+  },
+  {
+   "id": "aetc-249106",
+   "ko": "Koji Yabuno",
+   "en": "Gintama (2006) · #059",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gintama (2006)",
+   "role": "",
+   "ver": "",
+   "score": 899,
+   "arts": "Koji Yabuno",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 249106,
+    "u": "https://www.sakugabooru.com/data/9d8ed25bb6ec35a63fb8f6443c104c69.mp4"
+   }
+  },
+  {
+   "id": "aetc-247302",
+   "ko": "Yuga Toyama",
+   "en": "Mashle · #15",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mashle",
+   "role": "",
+   "ver": "",
+   "score": 899,
+   "arts": "Yuga Toyama",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247302,
+    "u": "https://www.sakugabooru.com/data/da38475f3b4460fd3569429fe5a62b2f.mp4"
+   }
+  },
+  {
+   "id": "aetc-200177",
+   "ko": "Kosuke Kato, Nozomu Abe 외 3명",
+   "en": "Nanatsu no Taizai: Imashime no Fukkatsu · NCOP2",
+   "zh": "",
+   "rarity": "",
+   "attr": "Nanatsu no Taizai: Imashime no Fu…",
+   "role": "",
+   "ver": "",
+   "score": 893,
+   "arts": "Kosuke Kato, Nozomu Abe, Shun Enokido, Takahito Sakazume, Yuukei Yamada",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 200177,
+    "u": "https://www.sakugabooru.com/data/777deb6d8247aa65dc91f44d2ab490ae.mp4"
+   }
+  },
+  {
+   "id": "aetc-212303",
+   "ko": "Teiichi Takiguchi",
+   "en": "Lupin III: Chikemuri no Ishikawa Goemon · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Lupin III: Chikemuri no Ishikawa …",
+   "role": "",
+   "ver": "",
+   "score": 892,
+   "arts": "Teiichi Takiguchi",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 212303,
+    "u": "https://www.sakugabooru.com/data/1488e438ee0ba9b81bae225081112fcb.mp4"
+   }
+  },
+  {
+   "id": "aetc-219609",
+   "ko": "Ryouma Ebata",
+   "en": "Dimension W · NCED",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dimension W",
+   "role": "",
+   "ver": "",
+   "score": 889,
+   "arts": "Ryouma Ebata",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 219609,
+    "u": "https://www.sakugabooru.com/data/ac2af2aef516b197aa0d03c703684766.mp4"
+   }
+  },
+  {
+   "id": "aetc-200161",
+   "ko": "Takahiro Shikama",
+   "en": "Nanatsu no Taizai · #20",
+   "zh": "",
+   "rarity": "",
+   "attr": "Nanatsu no Taizai",
+   "role": "",
+   "ver": "",
+   "score": 889,
+   "arts": "Takahiro Shikama",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 200161,
+    "u": "https://www.sakugabooru.com/data/169d4fce9f688adfa8671df62b574c98.mp4"
+   }
+  },
+  {
+   "id": "aetc-294280",
+   "ko": "Moaang, Vercreek 외 1명",
+   "en": "Niwa ni wa Niwa Niwatori ga Ita · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Niwa ni wa Niwa Niwatori ga Ita",
+   "role": "",
+   "ver": "",
+   "score": 888,
+   "arts": "Unknown, Moaang, Vercreek, Yuko Hishinuma",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 294280,
+    "u": "https://www.sakugabooru.com/data/981e7320ff00e58e6fca944400a2e937.mp4"
+   }
+  },
+  {
+   "id": "aetc-209340",
+   "ko": "Takeshi Honda",
+   "en": "Bakemono no Ko",
+   "zh": "",
+   "rarity": "",
+   "attr": "Bakemono no Ko",
+   "role": "",
+   "ver": "",
+   "score": 887,
+   "arts": "Takeshi Honda",
+   "fx": [
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 209340,
+    "u": "https://www.sakugabooru.com/data/a56cabce46507dd4f88f0439b90b8177.mp4"
+   }
+  },
+  {
+   "id": "aetc-304448",
+   "ko": "Hiromatsu Shuu, Zhongli Xie",
+   "en": "Blades of the Guardians · PV",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blades of the Guardians",
+   "role": "",
+   "ver": "",
+   "score": 886,
+   "arts": "Hiromatsu Shuu, Zhongli Xie",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 304448,
+    "u": "https://www.sakugabooru.com/data/f597d4ef7e5d427d070d0f28a4c06ae2.mp4"
+   }
+  },
+  {
+   "id": "aetc-201476",
+   "ko": "Takeshi Maenami",
+   "en": "takt op.Destiny · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 884,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "빔",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 201476,
+    "u": "https://www.sakugabooru.com/data/e80666388acc8fe0ffc33aff66fc9d9b.mp4"
+   }
+  },
+  {
+   "id": "aetc-297041",
+   "ko": "Arifumi Imai",
+   "en": "Summer Time Rendering · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Summer Time Rendering",
+   "role": "",
+   "ver": "",
+   "score": 883,
+   "arts": "Arifumi Imai",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 297041,
+    "u": "https://www.sakugabooru.com/data/2dc072b2bc89c41fde7dc6173f309975.mp4"
+   }
+  },
+  {
+   "id": "aetc-235228",
+   "ko": "Ken Yamamoto",
+   "en": "Flip Flappers · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 882,
+   "arts": "Ken Yamamoto",
+   "fx": [
+    "물·액체",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 235228,
+    "u": "https://www.sakugabooru.com/data/212637a29eb45ebcc4939196c531c840.mp4"
+   }
+  },
+  {
+   "id": "aetc-282570",
+   "ko": "Takeshi Maenami",
+   "en": "Shin Samurai-den Yaiba · #06 (Solo KA)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shin Samurai-den Yaiba",
+   "role": "",
+   "ver": "",
+   "score": 882,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 282570,
+    "u": "https://www.sakugabooru.com/data/12f068d7cf4ab2b549e4d98d99a14d20.mp4"
+   }
+  },
+  {
+   "id": "aetc-201759",
+   "ko": "Tatsurou Kawano",
+   "en": "Inishie no Megami to Houseki no Ite",
+   "zh": "",
+   "rarity": "",
+   "attr": "Inishie no Megami to Houseki no I…",
+   "role": "",
+   "ver": "",
+   "score": 878,
+   "arts": "Tatsurou Kawano",
+   "fx": [
+    "불",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 201759,
+    "u": "https://www.sakugabooru.com/data/66ac72e9d6d65fdd8f67c796767bdcce.mp4"
+   }
+  },
+  {
+   "id": "aetc-288039",
+   "ko": "Hun Lin",
+   "en": "Fog Hill Five Elements · Pilot (Solo)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fog Hill Five Elements",
+   "role": "",
+   "ver": "",
+   "score": 873,
+   "arts": "Hun Lin",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 288039,
+    "u": "https://www.sakugabooru.com/data/9bb98f27559ceaf282fc82621aa3b70b.mp4"
+   }
+  },
+  {
+   "id": "aetc-187706",
+   "ko": "Youhei Sasaki",
+   "en": "Gintama° · NCOP17",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gintama°",
+   "role": "",
+   "ver": "",
+   "score": 873,
+   "arts": "Youhei Sasaki",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 187706,
+    "u": "https://www.sakugabooru.com/data/1c365178d3f97c6691c886766eb0891a.mp4"
+   }
+  },
+  {
+   "id": "aetc-180985",
+   "ko": "Nozomu Abe",
+   "en": "Kizumonogatari Part 3: Reiketsu · kizumonogatari iiI R",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kizumonogatari Part 3: Reiketsu",
+   "role": "",
+   "ver": "",
+   "score": 871,
+   "arts": "Nozomu Abe",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 180985,
+    "u": "https://www.sakugabooru.com/data/bab21203f77313a664fe8f3b27e84832.mp4"
+   }
+  },
+  {
+   "id": "aetc-224244",
+   "ko": "Chengxi Huang, Guzzu 외 2명",
+   "en": "Hitori no Shita the Outcast 3 · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hitori no Shita the Outcast 3",
+   "role": "",
+   "ver": "",
+   "score": 869,
+   "arts": "Unknown, Chengxi Huang, Guzzu, Husain Untoro, In Cloer",
+   "fx": [
+    "불",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 224244,
+    "u": "https://www.sakugabooru.com/data/92617ddc5cd15a48c0d1730570b988bd.mp4"
+   }
+  },
+  {
+   "id": "aetc-190018",
+   "ko": "Yoshinori Kanada",
+   "en": "Darkstalkers · #01 (BD Remaster)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Darkstalkers",
+   "role": "",
+   "ver": "",
+   "score": 867,
+   "arts": "Yoshinori Kanada",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 190018,
+    "u": "https://www.sakugabooru.com/data/41d6fc8be813bf70190c5f8ca9abf88a.mp4"
+   }
+  },
+  {
+   "id": "aetc-118769",
+   "ko": "Masahiro Ando, Toshihisa Kaiya",
+   "en": "Jin Roh",
+   "zh": "",
+   "rarity": "",
+   "attr": "Jin Roh",
+   "role": "",
+   "ver": "",
+   "score": 858,
+   "arts": "Masahiro Ando, Toshihisa Kaiya",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 118769,
+    "u": "https://www.sakugabooru.com/data/df2d00ddd5c598c2d71925f8e9805f35.mp4"
+   }
+  },
+  {
+   "id": "aetc-311237",
+   "ko": "Bahi Jd, Daniel Kim 외 1명",
+   "en": "The Ghost in the Shell · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Ghost in the Shell",
+   "role": "",
+   "ver": "",
+   "score": 857,
+   "arts": "Unknown, Bahi Jd, Daniel Kim, Road Sign",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 311237,
+    "u": "https://www.sakugabooru.com/data/377ba93ba2d9aec3890e4a21d33ebd2b.mp4"
+   }
+  },
+  {
+   "id": "aetc-62343",
+   "ko": "Unknown",
+   "en": "Batman · #21 - Feat of Clay P",
+   "zh": "",
+   "rarity": "",
+   "attr": "Batman",
+   "role": "",
+   "ver": "",
+   "score": 855,
+   "arts": "Unknown",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 62343,
+    "u": "https://www.sakugabooru.com/data/c52281283fae6d50dd7845a7d7ba45ac.mp4"
+   }
+  },
+  {
+   "id": "aetc-144178",
+   "ko": "Asaka Yokoyama, Harumi Yamazaki 외 2명",
+   "en": "Wonder Egg Priority · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wonder Egg Priority",
+   "role": "",
+   "ver": "",
+   "score": 855,
+   "arts": "Asaka Yokoyama, Harumi Yamazaki, Takuya Niinuma, Tomoki Yoshikawa",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 144178,
+    "u": "https://www.sakugabooru.com/data/ff5ca6676b3e00e79e8b156752b30cc2.mp4"
+   }
+  },
+  {
+   "id": "aetc-77774",
+   "ko": "Weilin Zhang",
+   "en": "Kungfu Is Dead",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kungfu Is Dead",
+   "role": "",
+   "ver": "",
+   "score": 854,
+   "arts": "Weilin Zhang",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 77774,
+    "u": "https://www.sakugabooru.com/data/bf4a6ae746c029554ddf83e5f9484f0a.mp4"
+   }
+  },
+  {
+   "id": "aetc-250644",
+   "ko": "Akira Amemiya, Yoh Yoshinari",
+   "en": "Inou-battle wa Nichijou-kei no Naka De · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Inou-battle wa Nichijou-kei no Na…",
+   "role": "",
+   "ver": "",
+   "score": 854,
+   "arts": "Akira Amemiya, Yoh Yoshinari",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 250644,
+    "u": "https://www.sakugabooru.com/data/10ac288a8cb1b985f370b3404da57bd4.mp4"
+   }
+  },
+  {
+   "id": "aetc-178684",
+   "ko": "Cassie Urban, Charles Badiller 외 9명",
+   "en": "The Legend of Vox Machina Season 1 · NCOP1",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Legend of Vox Machina Season 1",
+   "role": "",
+   "ver": "",
+   "score": 849,
+   "arts": "Cassie Urban, Charles Badiller, Daniel Baron, Eric Bradford, Gem, Joaquim Dos Santos, Julian Bentley, Kofi Fiagome, Spencer Wan, Tam Lu, Weilin Zhang",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 178684,
+    "u": "https://www.sakugabooru.com/data/06e95a09a8f353bc4cd6d8329b4e80f4.mp4"
+   }
+  },
+  {
+   "id": "aetc-192746",
+   "ko": "Shuu Sugita",
+   "en": "Kono Subarashii Sekai ni Shukufuku Wo! Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kono Subarashii Sekai ni Shukufuk…",
+   "role": "",
+   "ver": "",
+   "score": 848,
+   "arts": "Shuu Sugita",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "빔",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 192746,
+    "u": "https://www.sakugabooru.com/data/4dca9c08c3fd5d331859c4bea32c799a.mp4"
+   }
+  },
+  {
+   "id": "aetc-152182",
+   "ko": "Hiroyuki Okiura",
+   "en": "The Hakkenden · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Hakkenden",
+   "role": "",
+   "ver": "",
+   "score": 847,
+   "arts": "Hiroyuki Okiura",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 152182,
+    "u": "https://www.sakugabooru.com/data/1ee6512551e4dfedb40dd1eaf63de914.mp4"
+   }
+  },
+  {
+   "id": "aetc-286216",
+   "ko": "Yuki Hayashi",
+   "en": "Shin Samurai-den Yaiba · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shin Samurai-den Yaiba",
+   "role": "",
+   "ver": "",
+   "score": 846,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 286216,
+    "u": "https://www.sakugabooru.com/data/a8cf204d832c6d33be62fc518966038d.mp4"
+   }
+  },
+  {
+   "id": "aetc-306085",
+   "ko": "Takahiro Komori, Yutaka Nakamura",
+   "en": "Cowboy Bebop · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop",
+   "role": "",
+   "ver": "",
+   "score": 834,
+   "arts": "Takahiro Komori, Yutaka Nakamura",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 306085,
+    "u": "https://www.sakugabooru.com/data/3c0a3b3f2a06f0fa3fe7e68d8c6716b8.mp4"
+   }
+  },
+  {
+   "id": "aetc-266750",
+   "ko": "Masahiro Sato",
+   "en": "Noragami · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Noragami",
+   "role": "",
+   "ver": "",
+   "score": 831,
+   "arts": "Masahiro Sato",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 266750,
+    "u": "https://www.sakugabooru.com/data/a70d508f0075800e9b4e8ddfd3105278.mp4"
+   }
+  },
+  {
+   "id": "aetc-279923",
+   "ko": "Ache, Ian Jones Quartey 외 3명",
+   "en": "Sonic the Hedgehog · OP (Game)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sonic the Hedgehog",
+   "role": "",
+   "ver": "",
+   "score": 830,
+   "arts": "Ache, Ian Jones Quartey, Jeff Liu, Rtil, Tyson Hesse",
+   "fx": [
+    "폭발",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 279923,
+    "u": "https://www.sakugabooru.com/data/0970477771e06b86bfaaee20f7ab322b.mp4"
+   }
+  },
+  {
+   "id": "aetc-66160",
+   "ko": "In Seung Choi, Ji-eun Kim",
+   "en": "Dungeon and Fighter",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dungeon and Fighter",
+   "role": "",
+   "ver": "",
+   "score": 827,
+   "arts": "Unknown, In Seung Choi, Ji-eun Kim",
+   "fx": [
+    "연기",
+    "바람"
+   ],
+   "sk": {
+    "p": 66160,
+    "u": "https://www.sakugabooru.com/data/7ed51ff4f89d8eb04bc184a0bf45380f.mp4"
+   }
+  },
+  {
+   "id": "aetc-203166",
+   "ko": "Shingo Yamashita",
+   "en": "Tetsuwan Birdy Decode 2 · #07 (DVD)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode 2",
+   "role": "",
+   "ver": "",
+   "score": 824,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 203166,
+    "u": "https://www.sakugabooru.com/data/ffcbcc2c673770d8c4a7e6f132bab838.mp4"
+   }
+  },
+  {
+   "id": "aetc-283721",
+   "ko": "Takeshi Honda",
+   "en": "Lazarus · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Lazarus",
+   "role": "",
+   "ver": "",
+   "score": 823,
+   "arts": "Takeshi Honda",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 283721,
+    "u": "https://www.sakugabooru.com/data/adfaf0739669c92d2ac366924e9375ee.mp4"
+   }
+  },
+  {
+   "id": "aetc-118334",
+   "ko": "Yoshiyuki Ito",
+   "en": "Cowboy Bebop the Movie · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 820,
+   "arts": "Yoshiyuki Ito",
+   "fx": [
+    "번개",
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 118334,
+    "u": "https://www.sakugabooru.com/data/b5af599ec2f1eab2e96d0445d3ff2870.mp4"
+   }
+  },
+  {
+   "id": "aetc-143422",
+   "ko": "Takuya Niinuma",
+   "en": "Wonder Egg Priority · #03 (2nd KA: Ryo Ima",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wonder Egg Priority",
+   "role": "",
+   "ver": "",
+   "score": 820,
+   "arts": "Takuya Niinuma",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 143422,
+    "u": "https://www.sakugabooru.com/data/8de7f7765ae4b0ad7eeb0590dc300f80.mp4"
+   }
+  },
+  {
+   "id": "aetc-234130",
+   "ko": "Nozomu Abe",
+   "en": "Mahou Shoujo Madoka Magica · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mahou Shoujo Madoka Magica",
+   "role": "",
+   "ver": "",
+   "score": 820,
+   "arts": "Nozomu Abe",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 234130,
+    "u": "https://www.sakugabooru.com/data/4f455990b6a7cc250d1d3d6ec14b8b06.mp4"
+   }
+  },
+  {
+   "id": "aetc-169865",
+   "ko": "Hironori Tanaka",
+   "en": "takt op.Destiny · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 818,
+   "arts": "Hironori Tanaka",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 169865,
+    "u": "https://www.sakugabooru.com/data/70620bd2d1342f87dd440975e725479b.mp4"
+   }
+  },
+  {
+   "id": "aetc-204201",
+   "ko": "Yuki Hayashi",
+   "en": "Kekkai Sensen · NCED",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen",
+   "role": "",
+   "ver": "",
+   "score": 817,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 204201,
+    "u": "https://www.sakugabooru.com/data/d158011aab8541af227e19e97ef2f4a8.mp4"
+   }
+  },
+  {
+   "id": "aetc-182896",
+   "ko": "Ryouma Ebata",
+   "en": "Absolute Duo · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Absolute Duo",
+   "role": "",
+   "ver": "",
+   "score": 817,
+   "arts": "Ryouma Ebata",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 182896,
+    "u": "https://www.sakugabooru.com/data/735acec3572097579ee02f81c36e5ef2.mp4"
+   }
+  },
+  {
+   "id": "aetc-218098",
+   "ko": "Takahiro Shikama",
+   "en": "Star Driver · #25",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Driver",
+   "role": "",
+   "ver": "",
+   "score": 813,
+   "arts": "Takahiro Shikama",
+   "fx": [
+    "파편"
+   ],
+   "sk": {
+    "p": 218098,
+    "u": "https://www.sakugabooru.com/data/010648b979ce067a6add52de518499b3.mp4"
+   }
+  },
+  {
+   "id": "aetc-154475",
+   "ko": "Kamille Areopagita, Tam Lu",
+   "en": "Castlevania Season 4 · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 4",
+   "role": "",
+   "ver": "",
+   "score": 812,
+   "arts": "Kamille Areopagita, Tam Lu",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 154475,
+    "u": "https://www.sakugabooru.com/data/dd20c7f8ac64f3327c6b92ff7fc8e6a0.mp4"
+   }
+  },
+  {
+   "id": "aetc-279327",
+   "ko": "Takeshi Maenami",
+   "en": "Shin Samurai-den Yaiba · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shin Samurai-den Yaiba",
+   "role": "",
+   "ver": "",
+   "score": 809,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 279327,
+    "u": "https://www.sakugabooru.com/data/d81060f5697f5ec2eee8ec0287847571.mp4"
+   }
+  },
+  {
+   "id": "aetc-165718",
+   "ko": "Ichigo Kanno",
+   "en": "Star Wars Visions Volume 1 · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Wars Visions Volume 1",
+   "role": "",
+   "ver": "",
+   "score": 809,
+   "arts": "Unknown, Ichigo Kanno",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 165718,
+    "u": "https://www.sakugabooru.com/data/3115ff50d234f5bce77e59b9342aa326.mp4"
+   }
+  },
+  {
+   "id": "aetc-174124",
+   "ko": "Daniel Kim, Zihan Liu",
+   "en": "Vivy -Fluorite Eye's Song- · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vivy -Fluorite Eye's Song-",
+   "role": "",
+   "ver": "",
+   "score": 807,
+   "arts": "Daniel Kim, Zihan Liu",
+   "fx": [
+    "번개",
+    "스미어"
+   ],
+   "sk": {
+    "p": 174124,
+    "u": "https://www.sakugabooru.com/data/5c31b8acbee4884ed71a9a63b120ab22.mp4"
+   }
+  },
+  {
+   "id": "aetc-192402",
+   "ko": "Hiroyuki Okiura",
+   "en": "Ghost in the Shell Arise · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Ghost in the Shell Arise",
+   "role": "",
+   "ver": "",
+   "score": 805,
+   "arts": "Hiroyuki Okiura",
+   "fx": [
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 192402,
+    "u": "https://www.sakugabooru.com/data/cf932b071137c85a636bdb3baabcb2d7.mp4"
+   }
+  },
+  {
+   "id": "aetc-214047",
+   "ko": "China (animator), Isuta Meister 외 6명",
+   "en": "Tate no Yuusha no Nariagari · NCOP2",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tate no Yuusha no Nariagari",
+   "role": "",
+   "ver": "",
+   "score": 805,
+   "arts": "China (animator), Isuta Meister, Keiichiro Watanabe, Ken Takahashi, Takafumi Torii, Takushi Koide, Wu Zhou Ren, Yuka Kuroda",
+   "fx": [
+    "불",
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 214047,
+    "u": "https://www.sakugabooru.com/data/1fe65feee034903b40322f052078cdf0.mp4"
+   }
+  },
+  {
+   "id": "aetc-136071",
+   "ko": "Eiji Nakada, Yuriko Chiba",
+   "en": "Bem: Become Human",
+   "zh": "",
+   "rarity": "",
+   "attr": "Bem: Become Human",
+   "role": "",
+   "ver": "",
+   "score": 804,
+   "arts": "Eiji Nakada, Yuriko Chiba",
+   "fx": [
+    "번개",
+    "물·액체",
+    "파편",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 136071,
+    "u": "https://www.sakugabooru.com/data/f1be7c8580bf38381ad9a7b1278b3d30.mp4"
+   }
+  },
+  {
+   "id": "aetc-304944",
+   "ko": "Yoh Yoshinari",
+   "en": "Medarot · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Medarot",
+   "role": "",
+   "ver": "",
+   "score": 803,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "불",
+    "연기",
+    "스파크"
+   ],
+   "sk": {
+    "p": 304944,
+    "u": "https://www.sakugabooru.com/data/6e0b15163c40deeab84b9d4013567606.mp4"
+   }
+  },
+  {
+   "id": "aetc-280043",
+   "ko": "Takeshi Maenami",
+   "en": "Shin Samurai-den Yaiba · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shin Samurai-den Yaiba",
+   "role": "",
+   "ver": "",
+   "score": 801,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 280043,
+    "u": "https://www.sakugabooru.com/data/c1ece3a3082a9dfe4649981dfb334bf1.mp4"
+   }
+  },
+  {
+   "id": "aetc-256092",
+   "ko": "Hironori Tanaka, Yutaka Nakamura",
+   "en": "Towa no Quon · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Towa no Quon",
+   "role": "",
+   "ver": "",
+   "score": 797,
+   "arts": "Hironori Tanaka, Yutaka Nakamura",
+   "fx": [
+    "빔",
+    "물·액체",
+    "파편",
+    "변형"
+   ],
+   "sk": {
+    "p": 256092,
+    "u": "https://www.sakugabooru.com/data/f6b5dce4dd3a717a22be6755a931d437.mp4"
+   }
+  },
+  {
+   "id": "aetc-47135",
+   "ko": "Arifumi Imai",
+   "en": "Other",
+   "zh": "",
+   "rarity": "",
+   "attr": "Other",
+   "role": "",
+   "ver": "",
+   "score": 797,
+   "arts": "Arifumi Imai",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 47135,
+    "u": "https://www.sakugabooru.com/data/a2187e4cdff5b7c3bab91a81d6a41396.mp4"
+   }
+  },
+  {
+   "id": "aetc-202401",
+   "ko": "Takuji Miyamoto",
+   "en": "Dororo (2019) · PV",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dororo (2019)",
+   "role": "",
+   "ver": "",
+   "score": 794,
+   "arts": "Takuji Miyamoto",
+   "fx": [
+    "불",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 202401,
+    "u": "https://www.sakugabooru.com/data/c945bbbb91ca7ded36005c18ba196983.mp4"
+   }
+  },
+  {
+   "id": "aetc-221910",
+   "ko": "Tetsuya Nishio",
+   "en": "FLCL · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 793,
+   "arts": "Tetsuya Nishio",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 221910,
+    "u": "https://www.sakugabooru.com/data/01e0ff2972566781dff58fc77fe19019.mp4"
+   }
+  },
+  {
+   "id": "aetc-166955",
+   "ko": "Kazuhiro Miwa",
+   "en": "takt op.Destiny · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 793,
+   "arts": "Kazuhiro Miwa",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 166955,
+    "u": "https://www.sakugabooru.com/data/c0ca89a89dbbc0053c43df526c95dfba.mp4"
+   }
+  },
+  {
+   "id": "aetc-298960",
+   "ko": "Kiyotaka Oshiyama, Yuya Geshi",
+   "en": "Look Back · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Look Back",
+   "role": "",
+   "ver": "",
+   "score": 793,
+   "arts": "Kiyotaka Oshiyama, Yuya Geshi",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 298960,
+    "u": "https://www.sakugabooru.com/data/cc2f691f0bc78417fdb2b88f59d51968.mp4"
+   }
+  },
+  {
+   "id": "aetc-316111",
+   "ko": "Vincent Chansard",
+   "en": "Re: Zero Kara Hajimeru Isekai Seikatsu Season 4 · #83 (S4 #17)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Re: Zero Kara Hajimeru Isekai Sei…",
+   "role": "",
+   "ver": "",
+   "score": 791,
+   "arts": "Vincent Chansard",
+   "fx": [
+    "불",
+    "얼음",
+    "물·액체",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 316111,
+    "u": "https://www.sakugabooru.com/data/4834b15b83f1c25a90f1a4341d270f8e.mp4"
+   }
+  },
+  {
+   "id": "aetc-110603",
+   "ko": "Hironori Tanaka",
+   "en": "Nisemonogatari · #07 BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Nisemonogatari",
+   "role": "",
+   "ver": "",
+   "score": 789,
+   "arts": "Hironori Tanaka",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 110603,
+    "u": "https://www.sakugabooru.com/data/0699b22e83138a3b3af39f7a99ee75e3.mp4"
+   }
+  },
+  {
+   "id": "aetc-196470",
+   "ko": "Bahi Jd, Hiroyuki Imaishi",
+   "en": "Promare",
+   "zh": "",
+   "rarity": "",
+   "attr": "Promare",
+   "role": "",
+   "ver": "",
+   "score": 788,
+   "arts": "Unknown, Bahi Jd, Hiroyuki Imaishi",
+   "fx": [
+    "빔",
+    "얼음",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196470,
+    "u": "https://www.sakugabooru.com/data/698d7a9920e49ecf2b1c44e61dda4d72.mp4"
+   }
+  },
+  {
+   "id": "aetc-280523",
+   "ko": "0103450, Muggle 외 4명",
+   "en": "Chao Neng Lifang: Chaofan Pian · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chao Neng Lifang: Chaofan Pian",
+   "role": "",
+   "ver": "",
+   "score": 786,
+   "arts": "0103450, Unknown, Muggle, Nian41, Shikaku (artist), Waat, Yemaozi",
+   "fx": [
+    "번개",
+    "폭발",
+    "물·액체",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 280523,
+    "u": "https://www.sakugabooru.com/data/09e8840f1bea0a4160396d0ae502287c.mp4"
+   }
+  },
+  {
+   "id": "aetc-220998",
+   "ko": "Tetsuya Takeuchi",
+   "en": "Kara no Kyoukai · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kara no Kyoukai",
+   "role": "",
+   "ver": "",
+   "score": 786,
+   "arts": "Tetsuya Takeuchi",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 220998,
+    "u": "https://www.sakugabooru.com/data/00fbcf050e64df512093760245747826.mp4"
+   }
+  },
+  {
+   "id": "aetc-149586",
+   "ko": "Hiroto Nagata, Kazuki Kawata",
+   "en": "Assault Lily: Bouquet · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Assault Lily: Bouquet",
+   "role": "",
+   "ver": "",
+   "score": 786,
+   "arts": "Hiroto Nagata, Kazuki Kawata",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 149586,
+    "u": "https://www.sakugabooru.com/data/deaa0da7efb4b65ae3e79d39174fd979.mp4"
+   }
+  },
+  {
+   "id": "aetc-182708",
+   "ko": "Takeshi Ito, Yutaka Nakamura",
+   "en": "Cowboy Bebop the Movie · Action",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 785,
+   "arts": "Unknown, Takeshi Ito, Yutaka Nakamura",
+   "fx": [
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 182708,
+    "u": "https://www.sakugabooru.com/data/2262bf5aea8b139a9920a39b77039e1d.mp4"
+   }
+  },
+  {
+   "id": "aetc-166980",
+   "ko": "Takeshi Maenami",
+   "en": "takt op.Destiny · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "takt op.Destiny",
+   "role": "",
+   "ver": "",
+   "score": 785,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "빔",
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 166980,
+    "u": "https://www.sakugabooru.com/data/acb7d27d4a210ec00e0f0b2a13eca8e0.mp4"
+   }
+  },
+  {
+   "id": "aetc-194417",
+   "ko": "Shun Yamaoka",
+   "en": "Re: Zero Kara Hajimeru Isekai Seikatsu · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Re: Zero Kara Hajimeru Isekai Sei…",
+   "role": "",
+   "ver": "",
+   "score": 785,
+   "arts": "Shun Yamaoka",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 194417,
+    "u": "https://www.sakugabooru.com/data/090fc1f03881e4c2030004b54947fad7.mp4"
+   }
+  },
+  {
+   "id": "aetc-247614",
+   "ko": "Unknown",
+   "en": "Street Fighter II the Motion Picture · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Street Fighter II the Motion Pict…",
+   "role": "",
+   "ver": "",
+   "score": 784,
+   "arts": "Unknown",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247614,
+    "u": "https://www.sakugabooru.com/data/0af0bc336571f015e1e6d2702b47b0c2.mp4"
+   }
+  },
+  {
+   "id": "aetc-35711",
+   "ko": "Naotoshi Shida",
+   "en": "Tiger Mask W · #37",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tiger Mask W",
+   "role": "",
+   "ver": "",
+   "score": 781,
+   "arts": "Naotoshi Shida",
+   "fx": [
+    "물·액체",
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 35711,
+    "u": "https://www.sakugabooru.com/data/478159d726e792f5bbc57bc3027eba65.mp4"
+   }
+  },
+  {
+   "id": "aetc-199488",
+   "ko": "Takafumi Hori",
+   "en": "Young Animator Training Project · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Young Animator Training Project",
+   "role": "",
+   "ver": "",
+   "score": 776,
+   "arts": "Takafumi Hori",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 199488,
+    "u": "https://www.sakugabooru.com/data/f5856264e330f7e83e0c21bbf3764673.mp4"
+   }
+  },
+  {
+   "id": "aetc-155948",
+   "ko": "Tam Lu",
+   "en": "Castlevania Season 4 · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 4",
+   "role": "",
+   "ver": "",
+   "score": 775,
+   "arts": "Tam Lu",
+   "fx": [
+    "번개",
+    "물·액체",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 155948,
+    "u": "https://www.sakugabooru.com/data/d83e1f5cec856a0cc96d33a493b93945.mp4"
+   }
+  },
+  {
+   "id": "aetc-179444",
+   "ko": "Bahi Jd, Hokuto Sakiyama 외 3명",
+   "en": "Misaki no Mayoiga",
+   "zh": "",
+   "rarity": "",
+   "attr": "Misaki no Mayoiga",
+   "role": "",
+   "ver": "",
+   "score": 775,
+   "arts": "Unknown, Bahi Jd, Hokuto Sakiyama, Shinji Hashimoto, Shinya Ohira, Yasunori Miyazawa",
+   "fx": [
+    "물·액체"
+   ],
+   "sk": {
+    "p": 179444,
+    "u": "https://www.sakugabooru.com/data/b47b56791ce2c4b54fb435d5457e0fa3.mp4"
+   }
+  },
+  {
+   "id": "aetc-167798",
+   "ko": "Kai Ikarashi",
+   "en": "Sex and Violence With Machspeed · #14",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sex and Violence With Machspeed",
+   "role": "",
+   "ver": "",
+   "score": 773,
+   "arts": "Kai Ikarashi",
+   "fx": [
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 167798,
+    "u": "https://www.sakugabooru.com/data/e5693b70c89711ceb8972cfe30c2d834.mp4"
+   }
+  },
+  {
+   "id": "aetc-117677",
+   "ko": "Takahiro Shikama",
+   "en": "World Trigger · #34",
+   "zh": "",
+   "rarity": "",
+   "attr": "World Trigger",
+   "role": "",
+   "ver": "",
+   "score": 770,
+   "arts": "Takahiro Shikama",
+   "fx": [
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 117677,
+    "u": "https://www.sakugabooru.com/data/942a8d1f719196e598a2360409a31bc0.mp4"
+   }
+  },
+  {
+   "id": "aetc-244964",
+   "ko": "Masaru Sakamoto, Yoh Yoshinari",
+   "en": "Little Witch Academia Tv · #25",
+   "zh": "",
+   "rarity": "",
+   "attr": "Little Witch Academia Tv",
+   "role": "",
+   "ver": "",
+   "score": 769,
+   "arts": "Masaru Sakamoto, Yoh Yoshinari",
+   "fx": [
+    "폭발",
+    "연기",
+    "임팩트 프레임",
+    "미사일"
+   ],
+   "sk": {
+    "p": 244964,
+    "u": "https://www.sakugabooru.com/data/2b58607f8b7ece727f472a5cc719919d.mp4"
+   }
+  },
+  {
+   "id": "aetc-109541",
+   "ko": "Masahiro Sato",
+   "en": "Sirius the Jaeger · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sirius the Jaeger",
+   "role": "",
+   "ver": "",
+   "score": 769,
+   "arts": "Masahiro Sato",
+   "fx": [
+    "불",
+    "물·액체",
+    "연기",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 109541,
+    "u": "https://www.sakugabooru.com/data/2d811c8116e1d8c28b8644d83d7cbea6.mp4"
+   }
+  },
+  {
+   "id": "aetc-120925",
+   "ko": "Sushio",
+   "en": "Dead Leaves",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dead Leaves",
+   "role": "",
+   "ver": "",
+   "score": 766,
+   "arts": "Sushio",
+   "fx": [
+    "폭발",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 120925,
+    "u": "https://www.sakugabooru.com/data/b680357b4b0a85dba6c6e15372382300.mp4"
+   }
+  },
+  {
+   "id": "aetc-161647",
+   "ko": "Kenichiro Aoki",
+   "en": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka III · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dungeon ni Deai o Motomeru no wa …",
+   "role": "",
+   "ver": "",
+   "score": 766,
+   "arts": "Kenichiro Aoki",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 161647,
+    "u": "https://www.sakugabooru.com/data/04cdd037361071a18c6bc09ab02aafd0.mp4"
+   }
+  },
+  {
+   "id": "aetc-154447",
+   "ko": "Curie Lu",
+   "en": "Castlevania Season 4 · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 4",
+   "role": "",
+   "ver": "",
+   "score": 763,
+   "arts": "Curie Lu",
+   "fx": [
+    "불",
+    "연기",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 154447,
+    "u": "https://www.sakugabooru.com/data/bcbfab55ef19887341bf572c0254dc5a.mp4"
+   }
+  },
+  {
+   "id": "aetc-157431",
+   "ko": "Kengo Matsumoto, Tetsuya Takeuchi",
+   "en": "Sword Art Online II · #21 (Action",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword Art Online II",
+   "role": "",
+   "ver": "",
+   "score": 762,
+   "arts": "Kengo Matsumoto, Tetsuya Takeuchi",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 157431,
+    "u": "https://www.sakugabooru.com/data/5d29ce706271a317759b5ae25be42d94.mp4"
+   }
+  },
+  {
+   "id": "aetc-178527",
+   "ko": "Hiroto Nagata",
+   "en": "Magia Record: Mahou Shoujo Madoka Magica Gaiden Second Season · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Magia Record: Mahou Shoujo Madoka…",
+   "role": "",
+   "ver": "",
+   "score": 761,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 178527,
+    "u": "https://www.sakugabooru.com/data/4ef27b336620557f4fae4f4f21d33b6d.mp4"
+   }
+  },
+  {
+   "id": "aetc-224245",
+   "ko": "Chao Zhang, Kilocrescent",
+   "en": "Hitori no Shita the Outcast 3 · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hitori no Shita the Outcast 3",
+   "role": "",
+   "ver": "",
+   "score": 761,
+   "arts": "Chao Zhang, Kilocrescent",
+   "fx": [
+    "물·액체",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 224245,
+    "u": "https://www.sakugabooru.com/data/a6c31b1a82df7fcbcdb9799b589ff67e.mp4"
+   }
+  },
+  {
+   "id": "aetc-308311",
+   "ko": "Shunsuke Aoki",
+   "en": "Vinland Saga · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vinland Saga",
+   "role": "",
+   "ver": "",
+   "score": 760,
+   "arts": "Shunsuke Aoki",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 308311,
+    "u": "https://www.sakugabooru.com/data/aeb16960560bd2554aeeac3165b5ffbc.mp4"
+   }
+  },
+  {
+   "id": "aetc-236957",
+   "ko": "Ichiro Itano",
+   "en": "Macross Plus Movie Edition · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Macross Plus Movie Edition",
+   "role": "",
+   "ver": "",
+   "score": 760,
+   "arts": "Unknown, Ichiro Itano",
+   "fx": [
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "스파크",
+    "미사일"
+   ],
+   "sk": {
+    "p": 236957,
+    "u": "https://www.sakugabooru.com/data/0f1bd5a8b826997ff444ede88c532e27.mp4"
+   }
+  },
+  {
+   "id": "aetc-291245",
+   "ko": "Hiroyuki Horiuchi, Tatsuyuki Tanaka",
+   "en": "Akira",
+   "zh": "",
+   "rarity": "",
+   "attr": "Akira",
+   "role": "",
+   "ver": "",
+   "score": 759,
+   "arts": "Hiroyuki Horiuchi, Tatsuyuki Tanaka",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 291245,
+    "u": "https://www.sakugabooru.com/data/118c131debcfdf30b0467ba50973864a.mp4"
+   }
+  },
+  {
+   "id": "aetc-12642",
+   "ko": "Masahiro Ando",
+   "en": "Crayon Shinchan: Blitzkrieg! Pig's Hoof's Secret Mission · Movie #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Crayon Shinchan: Blitzkrieg! Pig'…",
+   "role": "",
+   "ver": "",
+   "score": 758,
+   "arts": "Masahiro Ando",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 12642,
+    "u": "https://www.sakugabooru.com/data/1d7ba6c1850104c5c474a35f9d1bb257.mp4"
+   }
+  },
+  {
+   "id": "aetc-190842",
+   "ko": "Yutaka Nakamura",
+   "en": "The Vision of Escaflowne · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Vision of Escaflowne",
+   "role": "",
+   "ver": "",
+   "score": 757,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "스파크"
+   ],
+   "sk": {
+    "p": 190842,
+    "u": "https://www.sakugabooru.com/data/39a48878660da043b29c69c92dd793ac.mp4"
+   }
+  },
+  {
+   "id": "aetc-197698",
+   "ko": "Sushio",
+   "en": "Panty and Stocking With Garterbelt · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Panty and Stocking With Garterbelt",
+   "role": "",
+   "ver": "",
+   "score": 756,
+   "arts": "Sushio",
+   "fx": [
+    "불",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 197698,
+    "u": "https://www.sakugabooru.com/data/ed9bee680a9b55c4c57a841a9adf329a.mp4"
+   }
+  },
+  {
+   "id": "aetc-304900",
+   "ko": "William Lee",
+   "en": "Tongari Boushi no Atelier · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tongari Boushi no Atelier",
+   "role": "",
+   "ver": "",
+   "score": 753,
+   "arts": "William Lee",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 304900,
+    "u": "https://www.sakugabooru.com/data/a1b1e125ada78bc42886a40ee259850f.mp4"
+   }
+  },
+  {
+   "id": "aetc-126694",
+   "ko": "Keiichi Ishida",
+   "en": "The God of High School · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "The God of High School",
+   "role": "",
+   "ver": "",
+   "score": 753,
+   "arts": "Keiichi Ishida",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 126694,
+    "u": "https://www.sakugabooru.com/data/1238e6d9cc58a9173b0deebbddbd198b.mp4"
+   }
+  },
+  {
+   "id": "aetc-203706",
+   "ko": "Shinya Ohira",
+   "en": "Blade Runner Black Out 2022 · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blade Runner Black Out 2022",
+   "role": "",
+   "ver": "",
+   "score": 752,
+   "arts": "Shinya Ohira",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 203706,
+    "u": "https://www.sakugabooru.com/data/048b97b86ac8f7da118426bbf76e8bc1.mp4"
+   }
+  },
+  {
+   "id": "aetc-249040",
+   "ko": "Sunghoo Park",
+   "en": "Ninja Kamui · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Ninja Kamui",
+   "role": "",
+   "ver": "",
+   "score": 752,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 249040,
+    "u": "https://www.sakugabooru.com/data/b0bc541f93020827ed0559b415706a7e.mp4"
+   }
+  },
+  {
+   "id": "aetc-144182",
+   "ko": "Tatsuya Yoshihara, Toshiyuki Sato",
+   "en": "Wonder Egg Priority · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wonder Egg Priority",
+   "role": "",
+   "ver": "",
+   "score": 752,
+   "arts": "Tatsuya Yoshihara, Toshiyuki Sato",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 144182,
+    "u": "https://www.sakugabooru.com/data/bb1a8b35413748367797891de84c3994.mp4"
+   }
+  },
+  {
+   "id": "aetc-200019",
+   "ko": "Gen'ichirou Abe, Ryo Imamura",
+   "en": "Bakemonogatari · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Bakemonogatari",
+   "role": "",
+   "ver": "",
+   "score": 749,
+   "arts": "Gen'ichirou Abe, Ryo Imamura",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 200019,
+    "u": "https://www.sakugabooru.com/data/3c583972e5fd36db25235d4c43df7648.mp4"
+   }
+  },
+  {
+   "id": "aetc-124041",
+   "ko": "Shingo Yamashita",
+   "en": "Tetsuwan Birdy Decode 2 · #07 (DVD Extras)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode 2",
+   "role": "",
+   "ver": "",
+   "score": 748,
+   "arts": "Shingo Yamashita",
+   "fx": [
+    "파편"
+   ],
+   "sk": {
+    "p": 124041,
+    "u": "https://www.sakugabooru.com/data/7cc044b021433b3aa17c6e0d6fee00ad.mp4"
+   }
+  },
+  {
+   "id": "aetc-287263",
+   "ko": "Nian41",
+   "en": "Kun Tun Tianxia · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kun Tun Tianxia",
+   "role": "",
+   "ver": "",
+   "score": 747,
+   "arts": "Nian41",
+   "fx": [
+    "번개",
+    "폭발",
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 287263,
+    "u": "https://www.sakugabooru.com/data/246308faf0b38f400b77caada2fc7881.mp4"
+   }
+  },
+  {
+   "id": "aetc-120252",
+   "ko": "Shinya Takahashi",
+   "en": "Gangsta · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gangsta",
+   "role": "",
+   "ver": "",
+   "score": 747,
+   "arts": "Shinya Takahashi",
+   "fx": [
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 120252,
+    "u": "https://www.sakugabooru.com/data/b80c459d0f6912a8d9d45f824a919399.mp4"
+   }
+  },
+  {
+   "id": "aetc-269295",
+   "ko": "Christian Barkel, Liem Nguyen 외 5명",
+   "en": "Rise of the Teenage Mutant Ninja Turtles · #27",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rise of the Teenage Mutant Ninja …",
+   "role": "",
+   "ver": "",
+   "score": 745,
+   "arts": "Unknown, Christian Barkel, Liem Nguyen, Logan Niblock, Melanie Shin, Richard Chhoa, Susanna Wang, Tom Barkel",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 269295,
+    "u": "https://www.sakugabooru.com/data/11aa89a5540da3493624eebda1e5e5bf.mp4"
+   }
+  },
+  {
+   "id": "aetc-216356",
+   "ko": "Ryouma Ebata",
+   "en": "Tensei Shitara Slime Datta Ken · NCOP1 (Solo KA)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tensei Shitara Slime Datta Ken",
+   "role": "",
+   "ver": "",
+   "score": 745,
+   "arts": "Ryouma Ebata",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 216356,
+    "u": "https://www.sakugabooru.com/data/b4a04b94acd58d2f3014b3a9f3add4e8.mp4"
+   }
+  },
+  {
+   "id": "aetc-197016",
+   "ko": "Takeshi Honda",
+   "en": "Second Renaissance · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Second Renaissance",
+   "role": "",
+   "ver": "",
+   "score": 744,
+   "arts": "Takeshi Honda",
+   "fx": [
+    "스파크"
+   ],
+   "sk": {
+    "p": 197016,
+    "u": "https://www.sakugabooru.com/data/06a6d9ac453d3bc0ffa40d1b00f8fa3b.mp4"
+   }
+  },
+  {
+   "id": "aetc-202138",
+   "ko": "Ryo Araki",
+   "en": "Juuni Taisen · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Juuni Taisen",
+   "role": "",
+   "ver": "",
+   "score": 742,
+   "arts": "Ryo Araki",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 202138,
+    "u": "https://www.sakugabooru.com/data/c925ec48a5254238c5350ebc8d85558d.mp4"
+   }
+  },
+  {
+   "id": "aetc-146753",
+   "ko": "Hiroto Nagata",
+   "en": "Assault Lily: Bouquet · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Assault Lily: Bouquet",
+   "role": "",
+   "ver": "",
+   "score": 739,
+   "arts": "Hiroto Nagata",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 146753,
+    "u": "https://www.sakugabooru.com/data/ad5296f2fcf87a7dd2fdf9fcae28a7d3.mp4"
+   }
+  },
+  {
+   "id": "aetc-184078",
+   "ko": "Takeshi Maenami",
+   "en": "Princess Connect Re:dive Season 2 · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Princess Connect Re:dive Season 2",
+   "role": "",
+   "ver": "",
+   "score": 739,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "바람",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 184078,
+    "u": "https://www.sakugabooru.com/data/6364f70b5756c27aed7a7f1c59d0ca91.mp4"
+   }
+  },
+  {
+   "id": "aetc-200803",
+   "ko": "Kevin Molina-ortiz",
+   "en": "Rise of the Teenage Mutant Ninja Turtles Movie",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rise of the Teenage Mutant Ninja …",
+   "role": "",
+   "ver": "",
+   "score": 738,
+   "arts": "Kevin Molina-ortiz",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 200803,
+    "u": "https://www.sakugabooru.com/data/1f4a3cc392cd03d3734f9208215e3881.mp4"
+   }
+  },
+  {
+   "id": "aetc-259667",
+   "ko": "Curie Lu",
+   "en": "Suicide Squad Isekai · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Suicide Squad Isekai",
+   "role": "",
+   "ver": "",
+   "score": 738,
+   "arts": "Curie Lu",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 259667,
+    "u": "https://www.sakugabooru.com/data/8a341277b97020049db319db853c3e12.mp4"
+   }
+  },
+  {
+   "id": "aetc-213254",
+   "ko": "Chengxi Huang",
+   "en": "Sword Art Online Alicization · NCOP2v1",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword Art Online Alicization",
+   "role": "",
+   "ver": "",
+   "score": 737,
+   "arts": "Chengxi Huang",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 213254,
+    "u": "https://www.sakugabooru.com/data/3cafe2ebf6bbb76c81864a715b8ae74c.mp4"
+   }
+  },
+  {
+   "id": "aetc-245456",
+   "ko": "Kenichi Yamaguchi",
+   "en": "Mezzo Forte · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mezzo Forte",
+   "role": "",
+   "ver": "",
+   "score": 736,
+   "arts": "Kenichi Yamaguchi",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 245456,
+    "u": "https://www.sakugabooru.com/data/80dfa4bac14a52ed3fd921f27c6e71c9.mp4"
+   }
+  },
+  {
+   "id": "aetc-59069",
+   "ko": "In Seung Choi",
+   "en": "The Legend of Korra",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Legend of Korra",
+   "role": "",
+   "ver": "",
+   "score": 735,
+   "arts": "In Seung Choi",
+   "fx": [
+    "불",
+    "연기"
+   ],
+   "sk": {
+    "p": 59069,
+    "u": "https://www.sakugabooru.com/data/ad3982466f2299b4cd01a88c79ad08c9.mp4"
+   }
+  },
+  {
+   "id": "aetc-188975",
+   "ko": "Toshiyuki Inoue",
+   "en": "This Ugly Yet Beautiful World · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "This Ugly Yet Beautiful World",
+   "role": "",
+   "ver": "",
+   "score": 735,
+   "arts": "Toshiyuki Inoue",
+   "fx": [
+    "물·액체",
+    "파편"
+   ],
+   "sk": {
+    "p": 188975,
+    "u": "https://www.sakugabooru.com/data/97414f7e18a47bfab64f932186a03894.mp4"
+   }
+  },
+  {
+   "id": "aetc-180981",
+   "ko": "Gen'ichirou Abe",
+   "en": "Kizumonogatari Part 3: Reiketsu · kizumonogatari iiI R",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kizumonogatari Part 3: Reiketsu",
+   "role": "",
+   "ver": "",
+   "score": 734,
+   "arts": "Gen'ichirou Abe",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 180981,
+    "u": "https://www.sakugabooru.com/data/0803d026b238822a52aeb7e7dd334358.mp4"
+   }
+  },
+  {
+   "id": "aetc-247114",
+   "ko": "Sushio",
+   "en": "Dungeon Meshi · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dungeon Meshi",
+   "role": "",
+   "ver": "",
+   "score": 734,
+   "arts": "Sushio",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 247114,
+    "u": "https://www.sakugabooru.com/data/9366d4137ed745b441830e1dfee34a7f.mp4"
+   }
+  },
+  {
+   "id": "aetc-239878",
+   "ko": "Samuel Deats, Spencer Wan",
+   "en": "Castlevania Season 1 · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 1",
+   "role": "",
+   "ver": "",
+   "score": 734,
+   "arts": "Unknown, Samuel Deats, Spencer Wan",
+   "fx": [
+    "빔",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 239878,
+    "u": "https://www.sakugabooru.com/data/ae3b8e562fbcc31b83bfbe33e4673c3a.mp4"
+   }
+  },
+  {
+   "id": "aetc-110822",
+   "ko": "Yutaka Nakamura",
+   "en": "Darker Than Black: Kuro no Keiyakusha Gaiden · #01 (OVA)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Darker Than Black: Kuro no Keiyak…",
+   "role": "",
+   "ver": "",
+   "score": 733,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "번개",
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 110822,
+    "u": "https://www.sakugabooru.com/data/f5cdc4844f3999a36ac30b2655ef2148.mp4"
+   }
+  },
+  {
+   "id": "aetc-252320",
+   "ko": "Arifumi Imai",
+   "en": "Monster Strike (Mv)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Monster Strike (Mv)",
+   "role": "",
+   "ver": "",
+   "score": 732,
+   "arts": "Arifumi Imai",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 252320,
+    "u": "https://www.sakugabooru.com/data/3ac1cbf51d28f4e71ce0c7886d168d15.mp4"
+   }
+  },
+  {
+   "id": "aetc-202032",
+   "ko": "Ryo Imamura",
+   "en": "Bakemonogatari · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Bakemonogatari",
+   "role": "",
+   "ver": "",
+   "score": 731,
+   "arts": "Ryo Imamura",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 202032,
+    "u": "https://www.sakugabooru.com/data/eff3250434800ea0a746070f5f875388.mp4"
+   }
+  },
+  {
+   "id": "aetc-225719",
+   "ko": "Shuuto Enomoto",
+   "en": "Tengoku Daimakyou · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tengoku Daimakyou",
+   "role": "",
+   "ver": "",
+   "score": 730,
+   "arts": "Shuuto Enomoto",
+   "fx": [
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 225719,
+    "u": "https://www.sakugabooru.com/data/2837dd8c0980d707160da5a816ad232a.mp4"
+   }
+  },
+  {
+   "id": "aetc-308556",
+   "ko": "Hisashi Mori",
+   "en": "Doraemon: Nobitas Dinosaur (2006) · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Doraemon: Nobitas Dinosaur (2006)",
+   "role": "",
+   "ver": "",
+   "score": 730,
+   "arts": "Hisashi Mori",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 308556,
+    "u": "https://www.sakugabooru.com/data/ee7c9f32168419f0fb0cd3228e232b10.mp4"
+   }
+  },
+  {
+   "id": "aetc-190072",
+   "ko": "Hiroyuki Imaishi",
+   "en": "Darkstalkers · #04 (BD Remaster)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Darkstalkers",
+   "role": "",
+   "ver": "",
+   "score": 730,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 190072,
+    "u": "https://www.sakugabooru.com/data/56d5cba20b1debdf71b023f025eade3f.mp4"
+   }
+  },
+  {
+   "id": "aetc-266163",
+   "ko": "Atsuko Nozaki, Izumi Murakami 외 4명",
+   "en": "Eizouken ni wa Te Wo Dasu Na! · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Eizouken ni wa Te Wo Dasu Na!",
+   "role": "",
+   "ver": "",
+   "score": 730,
+   "arts": "Unknown, Atsuko Nozaki, Izumi Murakami, Kai Ikarashi, Kenji Zenba, Nick Mckergow, Ran Kamezawa",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 266163,
+    "u": "https://www.sakugabooru.com/data/d64e4fd02d112e6cecc83ffd6d92beb4.mp4"
+   }
+  },
+  {
+   "id": "aetc-174111",
+   "ko": "Masahiro Tokumaru",
+   "en": "Vivy -Fluorite Eye's Song- · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vivy -Fluorite Eye's Song-",
+   "role": "",
+   "ver": "",
+   "score": 729,
+   "arts": "Masahiro Tokumaru",
+   "fx": [
+    "폭발",
+    "연기",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 174111,
+    "u": "https://www.sakugabooru.com/data/c3bd218820e590fbc5a657c51135f0a5.mp4"
+   }
+  },
+  {
+   "id": "aetc-239302",
+   "ko": "Koudai Watanabe, Tatsuya Miki",
+   "en": "Kyousougiga (Ona) · #00",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kyousougiga (Ona)",
+   "role": "",
+   "ver": "",
+   "score": 728,
+   "arts": "Koudai Watanabe, Tatsuya Miki",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "변형"
+   ],
+   "sk": {
+    "p": 239302,
+    "u": "https://www.sakugabooru.com/data/477ebafcbb3cef3f0a0d923455308821.mp4"
+   }
+  },
+  {
+   "id": "aetc-265249",
+   "ko": "Tetsuya Takeuchi",
+   "en": "Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku Wo Ketsui Shimashita. · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yuusha ni Narenakatta Ore wa Shib…",
+   "role": "",
+   "ver": "",
+   "score": 728,
+   "arts": "Tetsuya Takeuchi",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 265249,
+    "u": "https://www.sakugabooru.com/data/d45a7d8b3551aa38ce5b596fc1cacf34.mp4"
+   }
+  },
+  {
+   "id": "aetc-221719",
+   "ko": "Akira Matsushima",
+   "en": "Hunter X Hunter 1999 · #48",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hunter X Hunter 1999",
+   "role": "",
+   "ver": "",
+   "score": 728,
+   "arts": "Akira Matsushima",
+   "fx": [
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 221719,
+    "u": "https://www.sakugabooru.com/data/c5db8e3cbf25f20215d0ad63af8d6e84.mp4"
+   }
+  },
+  {
+   "id": "aetc-116384",
+   "ko": "Tatsuzou Nishita",
+   "en": "Summer Wars",
+   "zh": "",
+   "rarity": "",
+   "attr": "Summer Wars",
+   "role": "",
+   "ver": "",
+   "score": 727,
+   "arts": "Tatsuzou Nishita",
+   "fx": [
+    "빔",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 116384,
+    "u": "https://www.sakugabooru.com/data/8acaf98cf09d9870879432264659be59.mp4"
+   }
+  },
+  {
+   "id": "aetc-298356",
+   "ko": "Ryoken Toida",
+   "en": "Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yuusha Kei ni Shosu: Choubatsu Yu…",
+   "role": "",
+   "ver": "",
+   "score": 727,
+   "arts": "Ryoken Toida",
+   "fx": [
+    "번개",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 298356,
+    "u": "https://www.sakugabooru.com/data/6ca1a4d6533a66dc196fe3782c2c0d8c.mp4"
+   }
+  },
+  {
+   "id": "aetc-222107",
+   "ko": "Hiroyuki Imaishi",
+   "en": "Musashi II Blade Master · OP (Game) (Solo KA)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Musashi II Blade Master",
+   "role": "",
+   "ver": "",
+   "score": 726,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 222107,
+    "u": "https://www.sakugabooru.com/data/54e37b08b7c9ea1af26081822309f9e3.mp4"
+   }
+  },
+  {
+   "id": "aetc-182713",
+   "ko": "Norimitsu Suzuki, Takeshi Ito",
+   "en": "Cowboy Bebop the Movie · Action",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop the Movie",
+   "role": "",
+   "ver": "",
+   "score": 724,
+   "arts": "Unknown, Norimitsu Suzuki, Takeshi Ito",
+   "fx": [
+    "물·액체",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 182713,
+    "u": "https://www.sakugabooru.com/data/836ffe4fcc6dba1d23c46da76e137904.mp4"
+   }
+  },
+  {
+   "id": "aetc-163854",
+   "ko": "Tatsuya Satou",
+   "en": "Kobayashi-san Chi no Maid Dragon S · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kobayashi-san Chi no Maid Dragon S",
+   "role": "",
+   "ver": "",
+   "score": 721,
+   "arts": "Tatsuya Satou",
+   "fx": [
+    "불",
+    "번개",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 163854,
+    "u": "https://www.sakugabooru.com/data/6ab128ad7606f937e7796999f132b4ce.mp4"
+   }
+  },
+  {
+   "id": "aetc-123541",
+   "ko": "Road Sign",
+   "en": "Other",
+   "zh": "",
+   "rarity": "",
+   "attr": "Other",
+   "role": "",
+   "ver": "",
+   "score": 721,
+   "arts": "Road Sign",
+   "fx": [
+    "파편"
+   ],
+   "sk": {
+    "p": 123541,
+    "u": "https://www.sakugabooru.com/data/1b8a46816326ab1a3302f54942dedf60.mp4"
+   }
+  },
+  {
+   "id": "aetc-131147",
+   "ko": "Hiroyuki Yamashita",
+   "en": "Digimon Adventure Last Evolution Kizuna · (NC",
+   "zh": "",
+   "rarity": "",
+   "attr": "Digimon Adventure Last Evolution …",
+   "role": "",
+   "ver": "",
+   "score": 721,
+   "arts": "Hiroyuki Yamashita",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "미사일"
+   ],
+   "sk": {
+    "p": 131147,
+    "u": "https://www.sakugabooru.com/data/e5c1a9fcc0d18ec54bd14ab9199c25ad.mp4"
+   }
+  },
+  {
+   "id": "aetc-243868",
+   "ko": "Shunsuke Aoki",
+   "en": "Spy X Family Code: White",
+   "zh": "",
+   "rarity": "",
+   "attr": "Spy X Family Code: White",
+   "role": "",
+   "ver": "",
+   "score": 720,
+   "arts": "Shunsuke Aoki",
+   "fx": [
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 243868,
+    "u": "https://www.sakugabooru.com/data/905b65dc6c5be10971f659ac8f15944b.mp4"
+   }
+  },
+  {
+   "id": "aetc-216727",
+   "ko": "Hiroyuki Imaishi, Masayuki",
+   "en": "Mahoromatic · OP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mahoromatic",
+   "role": "",
+   "ver": "",
+   "score": 720,
+   "arts": "Unknown, Hiroyuki Imaishi, Masayuki",
+   "fx": [
+    "폭발",
+    "임팩트 프레임",
+    "스미어",
+    "미사일"
+   ],
+   "sk": {
+    "p": 216727,
+    "u": "https://www.sakugabooru.com/data/67a534c6ef0fcdb2d2849b8238960a64.mp4"
+   }
+  },
+  {
+   "id": "aetc-202177",
+   "ko": "Hironori Tanaka",
+   "en": "Black Rock Shooter Ova · OVA",
+   "zh": "",
+   "rarity": "",
+   "attr": "Black Rock Shooter Ova",
+   "role": "",
+   "ver": "",
+   "score": 718,
+   "arts": "Hironori Tanaka",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 202177,
+    "u": "https://www.sakugabooru.com/data/b429ad636031861702dcfcc06ecbfd89.mp4"
+   }
+  },
+  {
+   "id": "aetc-263290",
+   "ko": "Atsushi Wakabayashi",
+   "en": "Yu Yu Hakusho · #074",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yu Yu Hakusho",
+   "role": "",
+   "ver": "",
+   "score": 717,
+   "arts": "Atsushi Wakabayashi",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 263290,
+    "u": "https://www.sakugabooru.com/data/e66b81cb8b743fc49f6dddf65f3afbb3.mp4"
+   }
+  },
+  {
+   "id": "aetc-245455",
+   "ko": "Kazuto Nakazawa",
+   "en": "Mezzo Forte · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mezzo Forte",
+   "role": "",
+   "ver": "",
+   "score": 716,
+   "arts": "Kazuto Nakazawa",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 245455,
+    "u": "https://www.sakugabooru.com/data/5cdcf790ae7b6d1a636042bff4b08662.mp4"
+   }
+  },
+  {
+   "id": "aetc-143564",
+   "ko": "Kerorira",
+   "en": "Wonder Egg Priority · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wonder Egg Priority",
+   "role": "",
+   "ver": "",
+   "score": 714,
+   "arts": "Kerorira",
+   "fx": [
+    "물·액체",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 143564,
+    "u": "https://www.sakugabooru.com/data/5cda7487247ac30af444220265d6ee48.mp4"
+   }
+  },
+  {
+   "id": "aetc-224079",
+   "ko": "Yuki Hayashi",
+   "en": "Kekkai Sensen & Beyond · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen & Beyond",
+   "role": "",
+   "ver": "",
+   "score": 714,
+   "arts": "Yuki Hayashi",
+   "fx": [
+    "얼음",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 224079,
+    "u": "https://www.sakugabooru.com/data/6cef09883ae2bbca57279b4891a01099.mp4"
+   }
+  },
+  {
+   "id": "aetc-38183",
+   "ko": "Hiroyuki Imaishi",
+   "en": "FLCL · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "FLCL",
+   "role": "",
+   "ver": "",
+   "score": 714,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 38183,
+    "u": "https://www.sakugabooru.com/data/9f42c2f040de17a51abeadf7894a7f4e.mp4"
+   }
+  },
+  {
+   "id": "aetc-167814",
+   "ko": "Norimitsu Suzuki",
+   "en": "Star Driver · NCED2a (Solo KA)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Driver",
+   "role": "",
+   "ver": "",
+   "score": 713,
+   "arts": "Norimitsu Suzuki",
+   "fx": [
+    "폭발",
+    "연기",
+    "스미어",
+    "미사일"
+   ],
+   "sk": {
+    "p": 167814,
+    "u": "https://www.sakugabooru.com/data/7119ae78d1d61658ba39dd7a524f5277.mp4"
+   }
+  },
+  {
+   "id": "aetc-187470",
+   "ko": "Hiroyuki Imaishi",
+   "en": "Street Fighter Alpha: Generations",
+   "zh": "",
+   "rarity": "",
+   "attr": "Street Fighter Alpha: Generations",
+   "role": "",
+   "ver": "",
+   "score": 713,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 187470,
+    "u": "https://www.sakugabooru.com/data/e2d4b370bdc8930967d81ebd4e3f20fc.mp4"
+   }
+  },
+  {
+   "id": "aetc-304458",
+   "ko": "Akiko, Chengxi Huang 외 3명",
+   "en": "Blades of the Guardians · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blades of the Guardians",
+   "role": "",
+   "ver": "",
+   "score": 713,
+   "arts": "Akiko, Chengxi Huang, Chenyu Ji, Dongsheng Luo, Juansheng Shi",
+   "fx": [
+    "불",
+    "물·액체"
+   ],
+   "sk": {
+    "p": 304458,
+    "u": "https://www.sakugabooru.com/data/8d4e684ff011c264f8ece81f3e7d48be.mp4"
+   }
+  },
+  {
+   "id": "aetc-306314",
+   "ko": "Masahiro Sato",
+   "en": "Sword of the Stranger · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword of the Stranger",
+   "role": "",
+   "ver": "",
+   "score": 713,
+   "arts": "Masahiro Sato",
+   "fx": [
+    "물·액체",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 306314,
+    "u": "https://www.sakugabooru.com/data/0760ec178b95b47b6f94d20923572d3f.mp4"
+   }
+  },
+  {
+   "id": "aetc-151928",
+   "ko": "Kazuhiro Furuhashi, Mayumi Oda",
+   "en": "Hunter X Hunter 1999 · #62 (DVD)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hunter X Hunter 1999",
+   "role": "",
+   "ver": "",
+   "score": 712,
+   "arts": "Unknown, Kazuhiro Furuhashi, Mayumi Oda",
+   "fx": [
+    "빔",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 151928,
+    "u": "https://www.sakugabooru.com/data/727ca3743345a1b2b93d7da3cc28d168.mp4"
+   }
+  },
+  {
+   "id": "aetc-282381",
+   "ko": "Jay1jay1jay1",
+   "en": "Hitori no Shita the Outcast 3 · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hitori no Shita the Outcast 3",
+   "role": "",
+   "ver": "",
+   "score": 709,
+   "arts": "Jay1jay1jay1",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 282381,
+    "u": "https://www.sakugabooru.com/data/c2a1d8a535d4991d279960bb16f1cba6.mp4"
+   }
+  },
+  {
+   "id": "aetc-167540",
+   "ko": "Ryuuki Hashimoto",
+   "en": "Hataage! Kemono Michi · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Hataage! Kemono Michi",
+   "role": "",
+   "ver": "",
+   "score": 709,
+   "arts": "Ryuuki Hashimoto",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 167540,
+    "u": "https://www.sakugabooru.com/data/a3a6709c65ed09f2f7d31671c22beaf6.mp4"
+   }
+  },
+  {
+   "id": "aetc-180979",
+   "ko": "Naoki Kobayashi",
+   "en": "Kizumonogatari Part 3: Reiketsu · kizumonogatari iiI R",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kizumonogatari Part 3: Reiketsu",
+   "role": "",
+   "ver": "",
+   "score": 708,
+   "arts": "Unknown, Naoki Kobayashi",
+   "fx": [
+    "물·액체",
+    "임팩트 프레임",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 180979,
+    "u": "https://www.sakugabooru.com/data/125308547f66f83d451eb32fbe20bb79.mp4"
+   }
+  },
+  {
+   "id": "aetc-248581",
+   "ko": "Norimitsu Suzuki",
+   "en": "Metallic Rouge · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Metallic Rouge",
+   "role": "",
+   "ver": "",
+   "score": 708,
+   "arts": "Norimitsu Suzuki",
+   "fx": [
+    "스파크"
+   ],
+   "sk": {
+    "p": 248581,
+    "u": "https://www.sakugabooru.com/data/ff488972c3615cf2c772f066d6fd4590.mp4"
+   }
+  },
+  {
+   "id": "aetc-128661",
+   "ko": "Hun Lin",
+   "en": "Fog Hill Five Elements · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Fog Hill Five Elements",
+   "role": "",
+   "ver": "",
+   "score": 708,
+   "arts": "Unknown, Hun Lin",
+   "fx": [
+    "불",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 128661,
+    "u": "https://www.sakugabooru.com/data/0e44dfeff86a3a5bc4af1ccb1333c3ca.mp4"
+   }
+  },
+  {
+   "id": "aetc-284331",
+   "ko": "Gosei Oda",
+   "en": "Lazarus · #09 (Action",
+   "zh": "",
+   "rarity": "",
+   "attr": "Lazarus",
+   "role": "",
+   "ver": "",
+   "score": 707,
+   "arts": "Gosei Oda",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 284331,
+    "u": "https://www.sakugabooru.com/data/bf9f337818c77e2ab765d11a90c350d1.mp4"
+   }
+  },
+  {
+   "id": "aetc-177401",
+   "ko": "Masahiro Sato",
+   "en": "Young Animator Training Project · Anime Mirai 2010",
+   "zh": "",
+   "rarity": "",
+   "attr": "Young Animator Training Project",
+   "role": "",
+   "ver": "",
+   "score": 707,
+   "arts": "Masahiro Sato",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 177401,
+    "u": "https://www.sakugabooru.com/data/b6bf43fc77900fa903bd3953a4857d94.mp4"
+   }
+  },
+  {
+   "id": "aetc-202362",
+   "ko": "Sang Jin Kim",
+   "en": "Cyphers",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cyphers",
+   "role": "",
+   "ver": "",
+   "score": 705,
+   "arts": "Sang Jin Kim",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 202362,
+    "u": "https://www.sakugabooru.com/data/dc7dee40d769cac97cd6c133e710c4cb.mp4"
+   }
+  },
+  {
+   "id": "aetc-240640",
+   "ko": "Shinya Ohira",
+   "en": "Pluto · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Pluto",
+   "role": "",
+   "ver": "",
+   "score": 702,
+   "arts": "Shinya Ohira",
+   "fx": [
+    "연기",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 240640,
+    "u": "https://www.sakugabooru.com/data/92e376a13b5920d387ea0aa2f2d8b31a.mp4"
+   }
+  },
+  {
+   "id": "aetc-186658",
+   "ko": "Yoh Yoshinari",
+   "en": "Mahoromatic Tadaima Okaeri · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Mahoromatic Tadaima Okaeri",
+   "role": "",
+   "ver": "",
+   "score": 701,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "물·액체"
+   ],
+   "sk": {
+    "p": 186658,
+    "u": "https://www.sakugabooru.com/data/d909c377b4b12610c69820ba6053e362.mp4"
+   }
+  },
+  {
+   "id": "aetc-170008",
+   "ko": "Kazuto Nakazawa",
+   "en": "Samurai Champloo · PV",
+   "zh": "",
+   "rarity": "",
+   "attr": "Samurai Champloo",
+   "role": "",
+   "ver": "",
+   "score": 701,
+   "arts": "Kazuto Nakazawa",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 170008,
+    "u": "https://www.sakugabooru.com/data/3b1bfffc40a5dfc9dc65af0e0aa09f2b.mp4"
+   }
+  },
+  {
+   "id": "aetc-203213",
+   "ko": "Hironori Tanaka",
+   "en": "Tetsuwan Birdy Decode 2 · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tetsuwan Birdy Decode 2",
+   "role": "",
+   "ver": "",
+   "score": 699,
+   "arts": "Hironori Tanaka",
+   "fx": [
+    "폭발",
+    "빔",
+    "연기",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 203213,
+    "u": "https://www.sakugabooru.com/data/312d79f3df97cc55f685d8bd6ec4a2da.mp4"
+   }
+  },
+  {
+   "id": "aetc-220096",
+   "ko": "Hirofumi Masuda, Susumu Yamaguchi",
+   "en": "Keroro Gunsou · #102",
+   "zh": "",
+   "rarity": "",
+   "attr": "Keroro Gunsou",
+   "role": "",
+   "ver": "",
+   "score": 699,
+   "arts": "Unknown, Hirofumi Masuda, Susumu Yamaguchi",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 220096,
+    "u": "https://www.sakugabooru.com/data/fc64a70ccd0c22616a36a2555678b66a.mp4"
+   }
+  },
+  {
+   "id": "aetc-312471",
+   "ko": "Daniel Kim",
+   "en": "False Memory · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "False Memory",
+   "role": "",
+   "ver": "",
+   "score": 699,
+   "arts": "Daniel Kim",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 312471,
+    "u": "https://www.sakugabooru.com/data/c89cb62c57c1e5b82d63dc635a82db7e.mp4"
+   }
+  },
+  {
+   "id": "aetc-294316",
+   "ko": "Tam Lu",
+   "en": "Niwa ni wa Niwa Niwatori ga Ita · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Niwa ni wa Niwa Niwatori ga Ita",
+   "role": "",
+   "ver": "",
+   "score": 699,
+   "arts": "Tam Lu",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 294316,
+    "u": "https://www.sakugabooru.com/data/239faf781e4106d36e8dbbad551ad16e.mp4"
+   }
+  },
+  {
+   "id": "aetc-293584",
+   "ko": "Angelkade",
+   "en": "Gachiakuta · #16",
+   "zh": "",
+   "rarity": "",
+   "attr": "Gachiakuta",
+   "role": "",
+   "ver": "",
+   "score": 698,
+   "arts": "Angelkade",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 293584,
+    "u": "https://www.sakugabooru.com/data/b503a5d50ccd92428870284ad10cd383.mp4"
+   }
+  },
+  {
+   "id": "aetc-61672",
+   "ko": "Joaquim Dos Santos",
+   "en": "The Legend of Korra Book Four · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "The Legend of Korra Book Four",
+   "role": "",
+   "ver": "",
+   "score": 696,
+   "arts": "Joaquim Dos Santos",
+   "fx": [
+    "연기",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 61672,
+    "u": "https://www.sakugabooru.com/data/fc537874660584675ede3d70dba5c886.mp4"
+   }
+  },
+  {
+   "id": "aetc-116428",
+   "ko": "Takashi Mukouda",
+   "en": "Summer Wars",
+   "zh": "",
+   "rarity": "",
+   "attr": "Summer Wars",
+   "role": "",
+   "ver": "",
+   "score": 695,
+   "arts": "Takashi Mukouda",
+   "fx": [
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 116428,
+    "u": "https://www.sakugabooru.com/data/2179b196a87b6c0c2d9f1fc91774c63d.mp4"
+   }
+  },
+  {
+   "id": "aetc-224485",
+   "ko": "Hiroyuki Imaishi",
+   "en": "Top Wo Nerae 2! Diebuster · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Top Wo Nerae 2! Diebuster",
+   "role": "",
+   "ver": "",
+   "score": 695,
+   "arts": "Hiroyuki Imaishi",
+   "fx": [
+    "번개",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 224485,
+    "u": "https://www.sakugabooru.com/data/283655c9ecd668c20861748fcf51daff.mp4"
+   }
+  },
+  {
+   "id": "aetc-103095",
+   "ko": "Mlang, Shingo Yamashita",
+   "en": "Blackfox",
+   "zh": "",
+   "rarity": "",
+   "attr": "Blackfox",
+   "role": "",
+   "ver": "",
+   "score": 695,
+   "arts": "Mlang, Shingo Yamashita",
+   "fx": [
+    "번개",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 103095,
+    "u": "https://www.sakugabooru.com/data/fa52de374ecdbf8af20a125f86da10c6.mp4"
+   }
+  },
+  {
+   "id": "aetc-246567",
+   "ko": "Hironori Tanaka, Yoshimichi Kameda",
+   "en": "Persona 4: the Animation · NCOP2",
+   "zh": "",
+   "rarity": "",
+   "attr": "Persona 4: the Animation",
+   "role": "",
+   "ver": "",
+   "score": 695,
+   "arts": "Hironori Tanaka, Yoshimichi Kameda",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 246567,
+    "u": "https://www.sakugabooru.com/data/f499b247283605a3369bad7ef9b20219.mp4"
+   }
+  },
+  {
+   "id": "aetc-13542",
+   "ko": "Chikashi Kubota, Kiyotaka Oshiyama 외 2명",
+   "en": "Space Dandy · #26",
+   "zh": "",
+   "rarity": "",
+   "attr": "Space Dandy",
+   "role": "",
+   "ver": "",
+   "score": 692,
+   "arts": "Chikashi Kubota, Kiyotaka Oshiyama, Norifumi Kugai, Yutaka Nakamura",
+   "fx": [],
+   "sk": {
+    "p": 13542,
+    "u": "https://www.sakugabooru.com/data/77d22e2c339e39728dbab0937272d98e.mp4"
+   }
+  },
+  {
+   "id": "aetc-184527",
+   "ko": "Hiroyuki Okiura",
+   "en": "Medarot · #49",
+   "zh": "",
+   "rarity": "",
+   "attr": "Medarot",
+   "role": "",
+   "ver": "",
+   "score": 692,
+   "arts": "Unknown, Hiroyuki Okiura",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 184527,
+    "u": "https://www.sakugabooru.com/data/c6c4bdcf7b7a9d82c8416af74af24e9f.mp4"
+   }
+  },
+  {
+   "id": "aetc-129697",
+   "ko": "Keiichiro Watanabe",
+   "en": "The God of High School · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "The God of High School",
+   "role": "",
+   "ver": "",
+   "score": 691,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 129697,
+    "u": "https://www.sakugabooru.com/data/b46acd217990353e0ebda9e35360ed7c.mp4"
+   }
+  },
+  {
+   "id": "aetc-196088",
+   "ko": "Takahiro Shikama",
+   "en": "Sword Art Online · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Sword Art Online",
+   "role": "",
+   "ver": "",
+   "score": 690,
+   "arts": "Takahiro Shikama",
+   "fx": [
+    "연기",
+    "바람",
+    "임팩트 프레임"
+   ],
+   "sk": {
+    "p": 196088,
+    "u": "https://www.sakugabooru.com/data/c2cb30ab30f4363235a6144af07f4a15.mp4"
+   }
+  },
+  {
+   "id": "aetc-240755",
+   "ko": "Kazuhiro Miwa",
+   "en": "Undead Unluck · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Undead Unluck",
+   "role": "",
+   "ver": "",
+   "score": 689,
+   "arts": "Kazuhiro Miwa",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 240755,
+    "u": "https://www.sakugabooru.com/data/f58f0e1f1dd7ccb3646c0cfa48286915.mp4"
+   }
+  },
+  {
+   "id": "aetc-115649",
+   "ko": "Ichigo Kanno, Kai Ikarashi",
+   "en": "Brand New Animal · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Brand New Animal",
+   "role": "",
+   "ver": "",
+   "score": 689,
+   "arts": "Ichigo Kanno, Kai Ikarashi",
+   "fx": [
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 115649,
+    "u": "https://www.sakugabooru.com/data/1d570fb9b6021721ecce778276908b89.mp4"
+   }
+  },
+  {
+   "id": "aetc-225437",
+   "ko": "Hironori Tanaka",
+   "en": "Tengoku Daimakyou · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tengoku Daimakyou",
+   "role": "",
+   "ver": "",
+   "score": 689,
+   "arts": "Hironori Tanaka",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 225437,
+    "u": "https://www.sakugabooru.com/data/b1f8fc7479f3f76572811aa18321b2cd.mp4"
+   }
+  },
+  {
+   "id": "aetc-104111",
+   "ko": "Nozomu Abe, Shuichi Kaneko",
+   "en": "Wizard Barristers · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Wizard Barristers",
+   "role": "",
+   "ver": "",
+   "score": 688,
+   "arts": "Nozomu Abe, Shuichi Kaneko",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 104111,
+    "u": "https://www.sakugabooru.com/data/5466fdd24e66ba55e8db1485e8133744.mp4"
+   }
+  },
+  {
+   "id": "aetc-241705",
+   "ko": "0nepeach, Spencer Wan",
+   "en": "Castlevania Season 2 · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 2",
+   "role": "",
+   "ver": "",
+   "score": 688,
+   "arts": "0nepeach, Unknown, Spencer Wan",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 241705,
+    "u": "https://www.sakugabooru.com/data/c424ea4115a0c842fb9b7dfda76c4a1c.mp4"
+   }
+  },
+  {
+   "id": "aetc-306599",
+   "ko": "Yutaka Nakamura",
+   "en": "Cowboy Bebop · #20",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cowboy Bebop",
+   "role": "",
+   "ver": "",
+   "score": 686,
+   "arts": "Yutaka Nakamura",
+   "fx": [
+    "폭발",
+    "얼음",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 306599,
+    "u": "https://www.sakugabooru.com/data/f6ca72c4f6a34c3e957b8e9719df770c.mp4"
+   }
+  },
+  {
+   "id": "aetc-253914",
+   "ko": "Weilin Zhang",
+   "en": "Rpr the Shinigami",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rpr the Shinigami",
+   "role": "",
+   "ver": "",
+   "score": 685,
+   "arts": "Weilin Zhang",
+   "fx": [
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 253914,
+    "u": "https://www.sakugabooru.com/data/81e838b1f1d47ca3a7f72d39f8d9aa11.mp4"
+   }
+  },
+  {
+   "id": "aetc-199475",
+   "ko": "Masaru Sakamoto",
+   "en": "Young Animator Training Project · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Young Animator Training Project",
+   "role": "",
+   "ver": "",
+   "score": 684,
+   "arts": "Masaru Sakamoto",
+   "fx": [
+    "빔",
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 199475,
+    "u": "https://www.sakugabooru.com/data/5bdbd8ac9a3677ff3862a8045882fcfa.mp4"
+   }
+  },
+  {
+   "id": "aetc-166300",
+   "ko": "In Seung Choi",
+   "en": "Grand Chase · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Grand Chase",
+   "role": "",
+   "ver": "",
+   "score": 681,
+   "arts": "In Seung Choi",
+   "fx": [
+    "불",
+    "폭발",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 166300,
+    "u": "https://www.sakugabooru.com/data/2a39e838928a3a159cb279d08e68afe0.mp4"
+   }
+  },
+  {
+   "id": "aetc-20957",
+   "ko": "Richard Williams",
+   "en": "Prologue",
+   "zh": "",
+   "rarity": "",
+   "attr": "Prologue",
+   "role": "",
+   "ver": "",
+   "score": 681,
+   "arts": "Richard Williams",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 20957,
+    "u": "https://www.sakugabooru.com/data/b57f87229fc336f1b74d3aea7c5fb32d.webm"
+   }
+  },
+  {
+   "id": "aetc-208336",
+   "ko": "Yasuyuki Ebara",
+   "en": "Koutetsujou no Kabaneri Unato Kessen · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Koutetsujou no Kabaneri Unato Kes…",
+   "role": "",
+   "ver": "",
+   "score": 681,
+   "arts": "Yasuyuki Ebara",
+   "fx": [
+    "스파크",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208336,
+    "u": "https://www.sakugabooru.com/data/39433195137610691fbd83ce0dafb52c.mp4"
+   }
+  },
+  {
+   "id": "aetc-241810",
+   "ko": "Chengxi Huang, Guzzu 외 1명",
+   "en": "Castlevania Season 2 · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 2",
+   "role": "",
+   "ver": "",
+   "score": 681,
+   "arts": "Chengxi Huang, Guzzu, Kathan Chai",
+   "fx": [
+    "폭발",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 241810,
+    "u": "https://www.sakugabooru.com/data/b9f7b25903a85ff929cb9c0179624628.mp4"
+   }
+  },
+  {
+   "id": "aetc-171782",
+   "ko": "Aurelien Ressencourt, Frédéric Macé 외 3명",
+   "en": "League of Legends · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "League of Legends",
+   "role": "",
+   "ver": "",
+   "score": 680,
+   "arts": "Aurelien Ressencourt, Frédéric Macé, Guillaume Degroote, Orange (animator), Stéphane Chung",
+   "fx": [
+    "번개",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "CG"
+   ],
+   "sk": {
+    "p": 171782,
+    "u": "https://www.sakugabooru.com/data/30184558ce3b4a54e9c1fdcaea091a19.mp4"
+   }
+  },
+  {
+   "id": "aetc-201295",
+   "ko": "Yoh Yoshinari",
+   "en": "Voltage Fighter Gowcaizer · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Voltage Fighter Gowcaizer",
+   "role": "",
+   "ver": "",
+   "score": 680,
+   "arts": "Yoh Yoshinari",
+   "fx": [
+    "연기"
+   ],
+   "sk": {
+    "p": 201295,
+    "u": "https://www.sakugabooru.com/data/0c0b6eb68826711e2eccdc012d7808d5.mp4"
+   }
+  },
+  {
+   "id": "aetc-57595",
+   "ko": "Bahi Jd, Chikashi Kubota",
+   "en": "Atom: the Beginning · NCOP",
+   "zh": "",
+   "rarity": "",
+   "attr": "Atom: the Beginning",
+   "role": "",
+   "ver": "",
+   "score": 679,
+   "arts": "Bahi Jd, Chikashi Kubota",
+   "fx": [
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 57595,
+    "u": "https://www.sakugabooru.com/data/f96e3114d23b7daed5880ce8000ccc59.mp4"
+   }
+  },
+  {
+   "id": "aetc-167028",
+   "ko": "Ryu Nakayama",
+   "en": "Yozakura Quartet Hana no Uta · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Yozakura Quartet Hana no Uta",
+   "role": "",
+   "ver": "",
+   "score": 678,
+   "arts": "Ryu Nakayama",
+   "fx": [
+    "번개",
+    "연기",
+    "바람",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 167028,
+    "u": "https://www.sakugabooru.com/data/e7ce844bb091ee8bffe57f7cc4df75ad.mp4"
+   }
+  },
+  {
+   "id": "aetc-279366",
+   "ko": "Takeshi Maenami",
+   "en": "Shin Samurai-den Yaiba · OPv1",
+   "zh": "",
+   "rarity": "",
+   "attr": "Shin Samurai-den Yaiba",
+   "role": "",
+   "ver": "",
+   "score": 677,
+   "arts": "Takeshi Maenami",
+   "fx": [
+    "번개",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 279366,
+    "u": "https://www.sakugabooru.com/data/4e67ef20c80180daa900e0408c36eac5.mp4"
+   }
+  },
+  {
+   "id": "aetc-250569",
+   "ko": "Hidetsugu Ito",
+   "en": "Under the Dog · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Under the Dog",
+   "role": "",
+   "ver": "",
+   "score": 676,
+   "arts": "Hidetsugu Ito",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 250569,
+    "u": "https://www.sakugabooru.com/data/193b35a32bf476bb9624c5ef4d2e90b7.mp4"
+   }
+  },
+  {
+   "id": "aetc-196599",
+   "ko": "Takahiro Shikama",
+   "en": "Space Dandy · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Space Dandy",
+   "role": "",
+   "ver": "",
+   "score": 674,
+   "arts": "Takahiro Shikama",
+   "fx": [
+    "번개",
+    "빔",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196599,
+    "u": "https://www.sakugabooru.com/data/978680653bdf7b348669b3bbfe2c2592.mp4"
+   }
+  },
+  {
+   "id": "aetc-120894",
+   "ko": "Ikuo Kuwana, Takeshi Koike",
+   "en": "Dead Leaves",
+   "zh": "",
+   "rarity": "",
+   "attr": "Dead Leaves",
+   "role": "",
+   "ver": "",
+   "score": 674,
+   "arts": "Unknown, Ikuo Kuwana, Takeshi Koike",
+   "fx": [
+    "불",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 120894,
+    "u": "https://www.sakugabooru.com/data/9aa5862e8a45cae39c52496cc354a829.mp4"
+   }
+  },
+  {
+   "id": "aetc-196872",
+   "ko": "Kenichi Fujisawa",
+   "en": "Space Dandy · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Space Dandy",
+   "role": "",
+   "ver": "",
+   "score": 674,
+   "arts": "Kenichi Fujisawa",
+   "fx": [
+    "불",
+    "번개",
+    "폭발",
+    "빔",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 196872,
+    "u": "https://www.sakugabooru.com/data/af346d6bbb155343fdc6c85a05eed98a.mp4"
+   }
+  },
+  {
+   "id": "aetc-184458",
+   "ko": "Tam Lu",
+   "en": "Castlevania Season 3 · #10",
+   "zh": "",
+   "rarity": "",
+   "attr": "Castlevania Season 3",
+   "role": "",
+   "ver": "",
+   "score": 673,
+   "arts": "Tam Lu",
+   "fx": [
+    "불",
+    "스파크",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 184458,
+    "u": "https://www.sakugabooru.com/data/5531a1b3470c391069abdd54d7d7b6e7.mp4"
+   }
+  },
+  {
+   "id": "aetc-293712",
+   "ko": "Daniel Kim, Yang Xiao",
+   "en": "Star Wars Visions Volume 3 · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Star Wars Visions Volume 3",
+   "role": "",
+   "ver": "",
+   "score": 672,
+   "arts": "Daniel Kim, Yang Xiao",
+   "fx": [
+    "불",
+    "폭발",
+    "스미어"
+   ],
+   "sk": {
+    "p": 293712,
+    "u": "https://www.sakugabooru.com/data/aa83f552c57d012aa007dd2eb2f8dc48.mp4"
+   }
+  },
+  {
+   "id": "aetc-150273",
+   "ko": "Bahi Jd",
+   "en": "Kekkai Sensen · #05",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kekkai Sensen",
+   "role": "",
+   "ver": "",
+   "score": 672,
+   "arts": "Bahi Jd",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편"
+   ],
+   "sk": {
+    "p": 150273,
+    "u": "https://www.sakugabooru.com/data/26e121fadfd73bc3a1e83e2225c25040.mp4"
+   }
+  },
+  {
+   "id": "aetc-288009",
+   "ko": "Sunghoo Park",
+   "en": "Ninja Kamui · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Ninja Kamui",
+   "role": "",
+   "ver": "",
+   "score": 672,
+   "arts": "Sunghoo Park",
+   "fx": [
+    "번개",
+    "물·액체",
+    "연기",
+    "스파크",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 288009,
+    "u": "https://www.sakugabooru.com/data/f2913db94bbb21bbfd7be84ad96286fc.mp4"
+   }
+  },
+  {
+   "id": "aetc-214255",
+   "ko": "Hirotsugu Kawasaki",
+   "en": "Ninja Scroll · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Ninja Scroll",
+   "role": "",
+   "ver": "",
+   "score": 671,
+   "arts": "Hirotsugu Kawasaki",
+   "fx": [
+    "불",
+    "물·액체",
+    "스파크",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 214255,
+    "u": "https://www.sakugabooru.com/data/cd90b378dfdf43dc621875f449fcfe81.mp4"
+   }
+  },
+  {
+   "id": "aetc-171616",
+   "ko": "Nobuaki Nagano, Norimitsu Suzuki",
+   "en": "Bungou Stray Dogs · #16 (S2 #04)",
+   "zh": "",
+   "rarity": "",
+   "attr": "Bungou Stray Dogs",
+   "role": "",
+   "ver": "",
+   "score": 671,
+   "arts": "Nobuaki Nagano, Norimitsu Suzuki",
+   "fx": [
+    "연기",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 171616,
+    "u": "https://www.sakugabooru.com/data/30e0acbcaa67cdf64d2425c210a84297.mp4"
+   }
+  },
+  {
+   "id": "aetc-175917",
+   "ko": "Hokuto Sakiyama",
+   "en": "Asura Wrath (Video Game) · DLC Episode 11.5",
+   "zh": "",
+   "rarity": "",
+   "attr": "Asura Wrath (Video Game)",
+   "role": "",
+   "ver": "",
+   "score": 671,
+   "arts": "Hokuto Sakiyama",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 175917,
+    "u": "https://www.sakugabooru.com/data/7853ec08845b482cdecb1d52d55f4170.mp4"
+   }
+  },
+  {
+   "id": "aetc-77858",
+   "ko": "Shinya Takahashi",
+   "en": "Kono Subarashii Sekai ni Shukufuku Wo! 2 · #06",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kono Subarashii Sekai ni Shukufuk…",
+   "role": "",
+   "ver": "",
+   "score": 670,
+   "arts": "Shinya Takahashi",
+   "fx": [
+    "연기",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 77858,
+    "u": "https://www.sakugabooru.com/data/bbc8ce9b856076e67b9f2d210c86e39a.mp4"
+   }
+  },
+  {
+   "id": "aetc-308301",
+   "ko": "Kana Ito",
+   "en": "Vinland Saga · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Vinland Saga",
+   "role": "",
+   "ver": "",
+   "score": 669,
+   "arts": "Kana Ito",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 308301,
+    "u": "https://www.sakugabooru.com/data/fbd62b2c69b2e86b93ceb810b825f407.mp4"
+   }
+  },
+  {
+   "id": "aetc-254886",
+   "ko": "Ken Yamamoto, Kouichi Arai 외 4명",
+   "en": "Cygames Follow Your Fantasy",
+   "zh": "",
+   "rarity": "",
+   "attr": "Cygames Follow Your Fantasy",
+   "role": "",
+   "ver": "",
+   "score": 669,
+   "arts": "Unknown, Ken Yamamoto, Kouichi Arai, Rui, Shinya Takahashi, Takeshi Maenami, Ump",
+   "fx": [
+    "불",
+    "폭발",
+    "바람",
+    "파편",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 254886,
+    "u": "https://www.sakugabooru.com/data/941e0f8f0676f36cd5430933becaea1d.mp4"
+   }
+  },
+  {
+   "id": "aetc-111385",
+   "ko": "Kai Ikarashi",
+   "en": "Promare",
+   "zh": "",
+   "rarity": "",
+   "attr": "Promare",
+   "role": "",
+   "ver": "",
+   "score": 669,
+   "arts": "Kai Ikarashi",
+   "fx": [
+    "불",
+    "얼음",
+    "연기",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형",
+    "CG"
+   ],
+   "sk": {
+    "p": 111385,
+    "u": "https://www.sakugabooru.com/data/0eb7ca0b5e686b8b321198357acb35ca.mp4"
+   }
+  },
+  {
+   "id": "aetc-104142",
+   "ko": "Shinji Hashimoto",
+   "en": "Tenchi Muyo in Love · BD",
+   "zh": "",
+   "rarity": "",
+   "attr": "Tenchi Muyo in Love",
+   "role": "",
+   "ver": "",
+   "score": 668,
+   "arts": "Shinji Hashimoto",
+   "fx": [
+    "번개",
+    "폭발",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 104142,
+    "u": "https://www.sakugabooru.com/data/917aa56b4fcfcdaa003fcc21e8aee311.mp4"
+   }
+  },
+  {
+   "id": "aetc-256149",
+   "ko": "Arifumi Imai",
+   "en": "Rolling Girls · #11",
+   "zh": "",
+   "rarity": "",
+   "attr": "Rolling Girls",
+   "role": "",
+   "ver": "",
+   "score": 668,
+   "arts": "Arifumi Imai",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 256149,
+    "u": "https://www.sakugabooru.com/data/51d35ae3a31de5be4ba31433e7132c14.mp4"
+   }
+  },
+  {
+   "id": "aetc-125835",
+   "ko": "Nakaya Onsen",
+   "en": "Record of Grancrest War · #23",
+   "zh": "",
+   "rarity": "",
+   "attr": "Record of Grancrest War",
+   "role": "",
+   "ver": "",
+   "score": 667,
+   "arts": "Nakaya Onsen",
+   "fx": [
+    "연기"
+   ],
+   "sk": {
+    "p": 125835,
+    "u": "https://www.sakugabooru.com/data/b7a8f03d6059584ecc67404d76c6e92d.mp4"
+   }
+  },
+  {
+   "id": "aetc-235229",
+   "ko": "Keiichiro Watanabe",
+   "en": "Flip Flappers · #13",
+   "zh": "",
+   "rarity": "",
+   "attr": "Flip Flappers",
+   "role": "",
+   "ver": "",
+   "score": 667,
+   "arts": "Keiichiro Watanabe",
+   "fx": [
+    "폭발",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 235229,
+    "u": "https://www.sakugabooru.com/data/ba5238fe5071ff15a11ad74ef34e6cd4.mp4"
+   }
+  },
+  {
+   "id": "aetc-163857",
+   "ko": "Tamami Tokuyama",
+   "en": "Kobayashi-san Chi no Maid Dragon S · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Kobayashi-san Chi no Maid Dragon S",
+   "role": "",
+   "ver": "",
+   "score": 667,
+   "arts": "Tamami Tokuyama",
+   "fx": [
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 163857,
+    "u": "https://www.sakugabooru.com/data/fa3228fbb26bc73fd2adf756a2514c18.mp4"
+   }
+  }
+ ],
+ "meta": {
+  "ko": "기타",
+  "en": "Other",
+  "zh": "其他",
+  "tag": "other"
+ }
+}

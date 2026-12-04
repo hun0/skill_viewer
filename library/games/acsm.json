@@ -1,5 +1,5 @@
 {
- "note": "Sakugabooru에서 ‘chainsaw_man_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 20개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
+ "note": "Sakugabooru에서 ‘chainsaw_man_series effects fighting’ 태그를 점수순(order:score)으로 뽑은 인기 이펙트 전투 클립 55개예요. 이름 자리는 원화가(키 애니메이터), 아래 줄은 작품·화수, 태그는 Sakugabooru의 이펙트 종류 태그(불·번개·폭발·연기·스미어 등)를 옮긴 거예요.",
  "src": "출처: <a href=\"https://www.sakugabooru.com/post?tags=chainsaw_man_series+effects+fighting+order%3Ascore\" target=\"_blank\" rel=\"noopener\">Sakugabooru · Chainsaw Man</a>",
  "roster": [
   {
@@ -458,6 +458,801 @@
    "sk": {
     "p": 212528,
     "u": "https://www.sakugabooru.com/data/cdf4dc5e0b27f0e3d55ee86e0441cae6.mp4"
+   }
+  },
+  {
+   "id": "acsm-214230",
+   "ko": "Michael Sung, Tatsuya Yoshihara 외 1명",
+   "en": "Chainsaw Man · #12",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 1015,
+   "arts": "Unknown, Michael Sung, Tatsuya Yoshihara, Yen Bm",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 214230,
+    "u": "https://www.sakugabooru.com/data/ab8de15d74b6d92264e4bd5485b01bcc.mp4"
+   }
+  },
+  {
+   "id": "acsm-316590",
+   "ko": "Daniel Kim, Kohei Hirota 외 1명",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 1009,
+   "arts": "Daniel Kim, Kohei Hirota, Sota Shigetsugu",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "미사일"
+   ],
+   "sk": {
+    "p": 316590,
+    "u": "https://www.sakugabooru.com/data/dc0e26310765d011bd6136f34a5cdf90.mp4"
+   }
+  },
+  {
+   "id": "acsm-208622",
+   "ko": "Hironori Tanaka, Toru Iwazawa",
+   "en": "Chainsaw Man · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 1009,
+   "arts": "Hironori Tanaka, Toru Iwazawa",
+   "fx": [
+    "물·액체",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 208622,
+    "u": "https://www.sakugabooru.com/data/2dbfa5475a8b62ff71bfc8dd65d76c14.mp4"
+   }
+  },
+  {
+   "id": "acsm-232556",
+   "ko": "Kaito Tomioka, Takahito Sakazume",
+   "en": "Chainsaw Man · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 1009,
+   "arts": "Kaito Tomioka, Takahito Sakazume",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 232556,
+    "u": "https://www.sakugabooru.com/data/bec23362d2bdee4424fd35f1b8628c56.mp4"
+   }
+  },
+  {
+   "id": "acsm-211512",
+   "ko": "Spike",
+   "en": "Chainsaw Man · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 998,
+   "arts": "Spike",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 211512,
+    "u": "https://www.sakugabooru.com/data/c933dd6a4db0fcbcaceab0388e2e7120.mp4"
+   }
+  },
+  {
+   "id": "acsm-224100",
+   "ko": "Takafumi Mitani",
+   "en": "Chainsaw Man · NCED8",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 978,
+   "arts": "Takafumi Mitani",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 224100,
+    "u": "https://www.sakugabooru.com/data/03089ef6a91238154a208f384a683c23.mp4"
+   }
+  },
+  {
+   "id": "acsm-211943",
+   "ko": "Hayato Kurosaki, Kaito Tomioka",
+   "en": "Chainsaw Man · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 958,
+   "arts": "Hayato Kurosaki, Kaito Tomioka",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 211943,
+    "u": "https://www.sakugabooru.com/data/b82975990ad803704d145f108da7203c.mp4"
+   }
+  },
+  {
+   "id": "acsm-208630",
+   "ko": "Riki Matsuura",
+   "en": "Chainsaw Man · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 938,
+   "arts": "Riki Matsuura",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 208630,
+    "u": "https://www.sakugabooru.com/data/677a8dd79629ae6d8cf946f0b9a92b22.mp4"
+   }
+  },
+  {
+   "id": "acsm-207452",
+   "ko": "Riki Matsuura, Shun Enokido",
+   "en": "Chainsaw Man · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 910,
+   "arts": "Riki Matsuura, Shun Enokido",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 207452,
+    "u": "https://www.sakugabooru.com/data/0f333cfff240996ef54b6e1b3a8849a1.mp4"
+   }
+  },
+  {
+   "id": "acsm-316603",
+   "ko": "Yen Bm",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 906,
+   "arts": "Yen Bm",
+   "fx": [
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어"
+   ],
+   "sk": {
+    "p": 316603,
+    "u": "https://www.sakugabooru.com/data/938c4256baef461a477712f1d7fb1f05.mp4"
+   }
+  },
+  {
+   "id": "acsm-208138",
+   "ko": "William Lee",
+   "en": "Chainsaw Man · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 887,
+   "arts": "William Lee",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208138,
+    "u": "https://www.sakugabooru.com/data/befd183ae197ea6b20e39ddc8543ab58.mp4"
+   }
+  },
+  {
+   "id": "acsm-316554",
+   "ko": "Riki Matsuura",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 881,
+   "arts": "Riki Matsuura",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "변형"
+   ],
+   "sk": {
+    "p": 316554,
+    "u": "https://www.sakugabooru.com/data/a00720ce8a648d2b70080dbb2a04e229.mp4"
+   }
+  },
+  {
+   "id": "acsm-226941",
+   "ko": "Unknown",
+   "en": "Chainsaw Man · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 878,
+   "arts": "Unknown",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 226941,
+    "u": "https://www.sakugabooru.com/data/564b95fef9e5cd03abf54420e9bf494f.mp4"
+   }
+  },
+  {
+   "id": "acsm-211513",
+   "ko": "Curie Lu, Kaito Tomioka 외 1명",
+   "en": "Chainsaw Man · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 878,
+   "arts": "Curie Lu, Kaito Tomioka, Taiwei Lu",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 211513,
+    "u": "https://www.sakugabooru.com/data/5037c18ea172da804ad3b69e4d5cca46.mp4"
+   }
+  },
+  {
+   "id": "acsm-209183",
+   "ko": "Isuta Meister",
+   "en": "Chainsaw Man · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 875,
+   "arts": "Isuta Meister",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 209183,
+    "u": "https://www.sakugabooru.com/data/aed9b2bc5906a8b6931ffd0e2ac8fc5f.mp4"
+   }
+  },
+  {
+   "id": "acsm-217108",
+   "ko": "Ligton, Masanobu Hiraoka 외 1명",
+   "en": "Chainsaw Man · NCED3",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 848,
+   "arts": "Ligton, Masanobu Hiraoka, Shouichi",
+   "fx": [
+    "스미어"
+   ],
+   "sk": {
+    "p": 217108,
+    "u": "https://www.sakugabooru.com/data/3c7bb215e657363ba06194e69c2b4138.mp4"
+   }
+  },
+  {
+   "id": "acsm-208834",
+   "ko": "Yoshihide Ideue",
+   "en": "Chainsaw Man · #02",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 820,
+   "arts": "Yoshihide Ideue",
+   "fx": [
+    "연기",
+    "스미어"
+   ],
+   "sk": {
+    "p": 208834,
+    "u": "https://www.sakugabooru.com/data/c661156b5174ae604964cb1f57874bd0.mp4"
+   }
+  },
+  {
+   "id": "acsm-232557",
+   "ko": "Hayato Kurosaki, Hironori Tanaka",
+   "en": "Chainsaw Man · #03",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 810,
+   "arts": "Unknown, Hayato Kurosaki, Hironori Tanaka",
+   "fx": [
+    "연기",
+    "스파크",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 232557,
+    "u": "https://www.sakugabooru.com/data/1ea1e0da97099c419efef52bf863d1be.mp4"
+   }
+  },
+  {
+   "id": "acsm-316576",
+   "ko": "Ikuo Yamakado, Sota Shigetsugu",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 787,
+   "arts": "Ikuo Yamakado, Sota Shigetsugu",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "바람",
+    "스파크",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 316576,
+    "u": "https://www.sakugabooru.com/data/8d435dc3ce7670f8844aa59a6d2fc534.mp4"
+   }
+  },
+  {
+   "id": "acsm-211488",
+   "ko": "Kouki Fujimoto",
+   "en": "Chainsaw Man · #08",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 774,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 211488,
+    "u": "https://www.sakugabooru.com/data/13d96b2b048fed6f36f0d64d68900960.mp4"
+   }
+  },
+  {
+   "id": "acsm-213318",
+   "ko": "Ayaka Tsuji, Toshiyuki Sato",
+   "en": "Chainsaw Man · #11",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 761,
+   "arts": "Ayaka Tsuji, Toshiyuki Sato",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 213318,
+    "u": "https://www.sakugabooru.com/data/0a308bb74f4e3cb42167fa311fd8daea.mp4"
+   }
+  },
+  {
+   "id": "acsm-316597",
+   "ko": "Julian Bentley",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 760,
+   "arts": "Julian Bentley",
+   "fx": [
+    "물·액체",
+    "연기",
+    "바람",
+    "파편",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 316597,
+    "u": "https://www.sakugabooru.com/data/9711f412a20957029143b86698c3efa2.mp4"
+   }
+  },
+  {
+   "id": "acsm-316557",
+   "ko": "Kazuto Arai",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 748,
+   "arts": "Unknown, Kazuto Arai",
+   "fx": [
+    "불",
+    "폭발",
+    "연기",
+    "스파크",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 316557,
+    "u": "https://www.sakugabooru.com/data/885548f9aedc65b190015c24689c47b1.mp4"
+   }
+  },
+  {
+   "id": "acsm-210913",
+   "ko": "Sota Shigetsugu",
+   "en": "Chainsaw Man · #07",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 746,
+   "arts": "Sota Shigetsugu",
+   "fx": [
+    "물·액체",
+    "연기",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 210913,
+    "u": "https://www.sakugabooru.com/data/19e0bc9f2f615f61536a79e0fcbe67e6.mp4"
+   }
+  },
+  {
+   "id": "acsm-316579",
+   "ko": "Kouki Fujimoto",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 743,
+   "arts": "Kouki Fujimoto",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "파편",
+    "임팩트 프레임",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 316579,
+    "u": "https://www.sakugabooru.com/data/007e0fc48eb43ed271bae0c56ece84f7.mp4"
+   }
+  },
+  {
+   "id": "acsm-316547",
+   "ko": "Souta Yamazaki, Yurika Nakanishi",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 739,
+   "arts": "Unknown, Souta Yamazaki, Yurika Nakanishi",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 316547,
+    "u": "https://www.sakugabooru.com/data/b5b038e7a87a9ba2041b0e9ed28e0e97.mp4"
+   }
+  },
+  {
+   "id": "acsm-209433",
+   "ko": "Naoki Miyajima",
+   "en": "Chainsaw Man · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 734,
+   "arts": "Naoki Miyajima",
+   "fx": [
+    "물·액체",
+    "연기",
+    "파편",
+    "스미어"
+   ],
+   "sk": {
+    "p": 209433,
+    "u": "https://www.sakugabooru.com/data/3b5258272fcf1a8a87ba0d3b24140687.mp4"
+   }
+  },
+  {
+   "id": "acsm-207453",
+   "ko": "Kouki Fujimoto, Takahito Sakazume",
+   "en": "Chainsaw Man · #01",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 732,
+   "arts": "Kouki Fujimoto, Takahito Sakazume",
+   "fx": [
+    "물·액체",
+    "스파크",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 207453,
+    "u": "https://www.sakugabooru.com/data/ee46553979429ce7b3e1ce103be3bfef.mp4"
+   }
+  },
+  {
+   "id": "acsm-211945",
+   "ko": "Hayato Kurosaki, Michael Sung 외 1명",
+   "en": "Chainsaw Man · #09",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 729,
+   "arts": "Hayato Kurosaki, Michael Sung, Yen Bm",
+   "fx": [
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "CG"
+   ],
+   "sk": {
+    "p": 211945,
+    "u": "https://www.sakugabooru.com/data/2061b37666fa3161763d014d9608cd12.mp4"
+   }
+  },
+  {
+   "id": "acsm-316561",
+   "ko": "Toshiyuki Sato",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 722,
+   "arts": "Toshiyuki Sato",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "파편"
+   ],
+   "sk": {
+    "p": 316561,
+    "u": "https://www.sakugabooru.com/data/832e7ca6403db082437a987781a55302.mp4"
+   }
+  },
+  {
+   "id": "acsm-213316",
+   "ko": "Daniel Kim",
+   "en": "Chainsaw Man · #11",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 712,
+   "arts": "Unknown, Daniel Kim",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213316,
+    "u": "https://www.sakugabooru.com/data/af9acc4064612b18a0cab25640a60d20.mp4"
+   }
+  },
+  {
+   "id": "acsm-209160",
+   "ko": "Takashi Tomioka, Yuuki Yamashita",
+   "en": "Chainsaw Man · #04",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 697,
+   "arts": "Takashi Tomioka, Yuuki Yamashita",
+   "fx": [
+    "물·액체",
+    "바람",
+    "스미어"
+   ],
+   "sk": {
+    "p": 209160,
+    "u": "https://www.sakugabooru.com/data/912ce02d25500442c7802b0d95cc59b2.mp4"
+   }
+  },
+  {
+   "id": "acsm-316612",
+   "ko": "Naoki Kobayashi",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 693,
+   "arts": "Naoki Kobayashi",
+   "fx": [
+    "물·액체",
+    "스미어",
+    "CG"
+   ],
+   "sk": {
+    "p": 316612,
+    "u": "https://www.sakugabooru.com/data/098c47e010e9916944299a4f98b032d8.mp4"
+   }
+  },
+  {
+   "id": "acsm-213320",
+   "ko": "Eiji Komatsu, Yen Bm",
+   "en": "Chainsaw Man · #11",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man",
+   "role": "",
+   "ver": "",
+   "score": 690,
+   "arts": "Eiji Komatsu, Yen Bm",
+   "fx": [
+    "물·액체",
+    "스미어"
+   ],
+   "sk": {
+    "p": 213320,
+    "u": "https://www.sakugabooru.com/data/7f7932b8d4ed5caf1250176030f9a85b.mp4"
+   }
+  },
+  {
+   "id": "acsm-316588",
+   "ko": "Fasto, Shoutarou Ban 외 2명",
+   "en": "Chainsaw Man Reze-hen",
+   "zh": "",
+   "rarity": "",
+   "attr": "Chainsaw Man Reze-hen",
+   "role": "",
+   "ver": "",
+   "score": 682,
+   "arts": "Fasto, Shoutarou Ban, Shun, Sota Shigetsugu",
+   "fx": [
+    "불",
+    "폭발",
+    "물·액체",
+    "연기",
+    "바람",
+    "스파크",
+    "파편",
+    "임팩트 프레임",
+    "변형"
+   ],
+   "sk": {
+    "p": 316588,
+    "u": "https://www.sakugabooru.com/data/233d86fe61f5d4a5986570fe767825b5.mp4"
    }
   }
  ],
