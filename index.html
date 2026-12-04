@@ -897,7 +897,8 @@ const RV_BOOT = (() => {
 /* ---------- boot from query string: ?v=ID&t=12&title=... or ?url=... ---------- */
 const q = new URLSearchParams(location.search);
 const y0 = q.get("v") ? { id: q.get("v"), t: parseInt(q.get("t") || "0", 10) || 0 } : ytIdFrom(q.get("url"));
-S.char = q.get("c") || null;
+/* 연속 검토 already set S.char to the clip on screen: don't wipe it (that broke 'T 이 프레임을 썸네일로' during a review) */
+if (!RV_BOOT) S.char = q.get("c") || null;
 if (S.char) $("#thumbBtn").classList.remove("hide");
 S.startAt = parseFloat(q.get("at")) || null;
 if (RV_BOOT) {}
