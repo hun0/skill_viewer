@@ -251,7 +251,7 @@ GAMES.filter(g => g.ani).forEach(g => { const has = new Set(g.roster.flatMap(c =
 
 const SNAP = DATA.snapshot || { links:{}, thumbs:{}, at:"" };
 const SPRITES = DATA.sprites || {};
-const state = { game: GAMES[0], q:"", sort:"ver-desc", onlyEmpty:false, elems:new Set(), paths:new Set(), links: SNAP.links, thumbs: SNAP.thumbs, bosses: SNAP.bosses || {}, bms: SNAP.bookmarks || {}, tags: SNAP.tags || {}, smode: "name", view: (() => { try { return localStorage.getItem("hfx-lib-view") === "list" ? "list" : "grid"; } catch { return "grid"; } })(), me: null, armed:null, mode:"loading", readonly:true };
+const state = { game: GAMES[0], q:"", sort:"ver-desc", onlyEmpty:false, elems:new Set(), paths:new Set(), links: SNAP.links, thumbs: SNAP.thumbs, bosses: SNAP.bosses || {}, bms: SNAP.bookmarks || {}, tags: SNAP.tags || {}, marks: SNAP.marks || {}, showHidden:false, smode: "name", view: (() => { try { return localStorage.getItem("hfx-lib-view") === "list" ? "list" : "grid"; } catch { return "grid"; } })(), me: null, armed:null, mode:"loading", readonly:true };
 const LS_KEY = "hsr-gameplay-links-v1";
 let db = null;
 
@@ -432,7 +432,7 @@ function selectGame(key) {
   so.querySelector('[value="ver-desc"]').textContent = g.ani ? "인기순" : "최신순";
   so.querySelector('[value="ver-asc"]').textContent = g.ani ? "점수 낮은순" : "오래된순";
   so.querySelector('[value="fx"]').hidden = !g.ani;
-  if (!g.ani && state.sort === "fx") { state.sort = "ver-desc"; so.value = "ver-desc"; } state.elems.clear(); state.paths.clear(); state.q = ""; $("#q").value = "";
+  if (!g.ani && state.sort === "fx") { state.sort = "ver-desc"; so.value = "ver-desc"; } state.showHidden = false; state.elems.clear(); state.paths.clear(); state.q = ""; $("#q").value = "";
   $("#gameSel").value = g.key;
   setHeader(g);
   buildChips(); render();
@@ -565,9 +565,11 @@ function filtered() {
     if (!crossSearch() && state.elems.size && !state.elems.has(c.attr)) return false;
     if (!crossSearch() && state.paths.size && !(c.fx ? c.fx.some(f => state.paths.has(f)) : state.paths.has(c.role))) return false;
     if (state.onlyEmpty && linksOf(c).length) return false;
+    if (isHidden(c) !== state.showHidden) return false;
     return true;
   });
   if (state.sort === "name") list.sort((a,b) => nm(a).localeCompare(nm(b), LANG));
+  else if (state.sort === "rate") list.sort((a,b) => rateOf(b) - rateOf(a) || cmp(b,a));
   else if (state.sort === "ver-asc") list.sort(cmp);
   else list.sort((a,b) => cmp(b,a));
   return list;
@@ -611,9 +613,9 @@ function render() {
   }
   const bosses = (g.reel || g.ani || state.elems.size || state.paths.size) ? [] : bossesOf(g).filter(b =>
     (!q || searchHit(b, q) || (state.smode === "name" && ("보스".includes(q) || q.includes("보스")))) &&
-    !(state.onlyEmpty && (state.links[b.id] || []).length));
-  const canAddBoss = !g.reel && !g.ani && !state.readonly && state.mode === "db" && !state.elems.size && !state.paths.size;
-  if (!list.length && !bosses.length && !canAddBoss) { main.innerHTML = `<p class="nores">조건에 맞는 캐릭터가 없어요.</p>`; return; }
+    !(state.onlyEmpty && (state.links[b.id] || []).length) && isHidden(b) === state.showHidden);
+  const canAddBoss = !g.reel && !g.ani && !state.readonly && state.mode === "db" && !state.elems.size && !state.paths.size && !state.showHidden;
+  if (!list.length && !bosses.length && (!canAddBoss || state.showHidden)) { main.innerHTML = `<p class="nores">${state.showHidden ? "숨긴 항목이 없어요." : "조건에 맞는 캐릭터가 없어요."}</p>`; return; }
 
   const groups = [];
   if (g.ani && state.sort === "fx") {
@@ -622,6 +624,11 @@ function render() {
       const its = list.filter(c => (c.fx || []).includes(f)); if (its.length) groups.push({ title:f, items:its });
     });
   } else if (state.sort === "name") groups.push({ title:null, items:list });
+  else if (state.sort === "rate") list.forEach(c => {
+    const t = rateOf(c) ? "★".repeat(rateOf(c)) : "평점 없음";
+    const last = groups[groups.length-1];
+    if (last && last.title === t) last.items.push(c); else groups.push({ title:t, items:[c], rate:true });
+  });
   else list.forEach(c => {
     const t = String(c.ver);
     const last = groups[groups.length-1];
@@ -635,7 +642,7 @@ function render() {
       const gf = gr.items.filter(c => linksOf(c).length).length;
       const up = gr.items.some(c => c.upcoming) ? '<span class="upcoming">출시 예정</span>' : "";
       const h = document.createElement("h2");
-      h.innerHTML = grpHead(g, gr.title) + up + `<span class="gfill">${gr.items.length}${g.reel || g.ani ? "개" : "명"}</span>`;
+      h.innerHTML = (gr.rate ? `<span class="ver rate-h">${esc(gr.title)}</span>` : grpHead(g, gr.title)) + up + `<span class="gfill">${gr.items.length}${g.reel || g.ani ? "개" : "명"}</span>`;
       sec.appendChild(h);
     }
     const box = document.createElement("div"); box.className = state.view === "grid" ? "list cards" : "list";
@@ -709,6 +716,8 @@ function cardFor(c) {
   const body = document.createElement("div"); body.className = "cbody";
   const tags = c.boss ? "보스" : c.sk ? "" : [...new Set([c.attr, c.role].filter(Boolean))].map(esc).join(" · ");
   body.innerHTML = `<div class="name"></div><div class="en"></div><div class="meta">${c.boss ? "" : rarityHTML(c)}${c.sk ? `<span class="score" title="Sakugabooru 점수">♥ ${c.score}</span>` : ""}<span>${tags}</span></div>${fxHTML(c, 3)}<div class="cfoot"></div>`;
+  const stars = rateStars(c); if (stars) body.insertBefore(stars, body.querySelector(".cfoot"));
+  const xb = hideBtn(c); if (xb) card.appendChild(xb);
   body.querySelector(".name").textContent = nm(c);
   body.querySelector(".en").textContent = sub(c) || "";
   const foot = body.querySelector(".cfoot");
@@ -742,12 +751,6 @@ function cardFor(c) {
     /* 영상 모음 card: edit the memo or delete right here */
     const ed = document.createElement("button"); ed.type = "button"; ed.className = "cicon"; ed.textContent = "✎"; ed.title = "메모 수정"; ed.setAttribute("aria-label", `${nm(c)} 메모 수정`);
     ed.onclick = () => editReelMemo(c, body.querySelector(".name")); foot.appendChild(ed);
-    const rm = document.createElement("button"); rm.type = "button"; rm.className = "cicon"; rm.textContent = "🗑"; rm.title = "삭제"; rm.setAttribute("aria-label", `${nm(c)} 삭제`);
-    rm.onclick = () => {
-      if (rm.dataset.armed) { removeBoss(c); return; }
-      rm.dataset.armed = "1"; rm.textContent = "한 번 더"; setTimeout(() => { if (rm.isConnected) { delete rm.dataset.armed; rm.textContent = "🗑"; } }, 3000);
-    };
-    foot.appendChild(rm);
   }
   card.appendChild(body);
   return card;
@@ -860,6 +863,8 @@ function rowFor(c) {
     };
     side.appendChild(rm);
   }
+  const rs = rateStars(c); if (rs) side.prepend(rs);
+  if (!c.custom) { const xb = hideBtn(c, true); if (xb) side.appendChild(xb); }
   if (items.length) {
     const d = document.createElement("button"); d.type = "button"; d.className = "dl";
     d.textContent = "다운로드 명령 복사";
@@ -872,6 +877,80 @@ function rowFor(c) {
   const bl = state.bms[c.id];
   if (bl && bl.length) row.appendChild(bmStrip(c, bl));
   return row;
+}
+
+/* ---------- 평점(별 5개) · 숨기기(X) ---------- */
+/* marks/<card id> = { r: 0~5, x: true if hidden, game }. One collection for both, so it costs one live subscription. */
+const canMark = () => !state.readonly && state.mode === "db" && !!db;
+function markOf(c) { return state.marks[c.id] || {}; }
+function rateOf(c) { return Number(markOf(c).r) || 0; }
+function isHidden(c) { return !!markOf(c).x; }
+async function saveMark(c, patch, msg) {
+  if (!canMark()) { toast("평점·숨기기는 편집 권한이 있는 계정에서만 바꿀 수 있어요"); return; }
+  const prev = state.marks[c.id];
+  const next = { ...(prev || {}), ...patch, game: gameOf(c), updatedAt: new Date().toISOString() };
+  const empty = !next.r && !next.x;
+  state.marks = { ...state.marks }; if (empty) delete state.marks[c.id]; else state.marks[c.id] = next;
+  render();
+  try {
+    const ref = db.collection("marks").doc(c.id);
+    if (empty) await ref.delete(); else await ref.set(next);
+    if (msg) toast(msg);
+  } catch {
+    state.marks = { ...state.marks }; if (prev) state.marks[c.id] = prev; else delete state.marks[c.id];
+    render(); toast("저장하지 못했어요");
+  }
+  if (state.showHidden && !hiddenCount()) { state.showHidden = false; render(); }
+}
+function rateStars(c) {
+  const r = rateOf(c), edit = canMark();
+  if (!edit && !r) return null;
+  const w = document.createElement("div"); w.className = "rstars" + (r ? " on" : ""); w.setAttribute("role", edit ? "radiogroup" : "img");
+  w.setAttribute("aria-label", r ? `평점 ${r}점` : "평점 없음");
+  w.insertAdjacentHTML("beforeend", '<span class="rlbl" aria-hidden="true">평점</span>');
+  for (let i = 1; i <= 5; i++) {
+    const b = document.createElement(edit ? "button" : "span");
+    b.className = "rs" + (i <= r ? " fill" : ""); b.textContent = "★";
+    if (edit) {
+      b.type = "button"; b.title = i === r ? "평점 지우기" : `${i}점`; b.setAttribute("aria-label", `${nm(c)} ${i}점`);
+      b.setAttribute("aria-pressed", i === r);
+      b.onclick = e => { e.preventDefault(); e.stopPropagation(); saveMark(c, { r: i === r ? 0 : i }); };
+    }
+    w.appendChild(b);
+  }
+  return w;
+}
+/* top-right X: hides the card (영상 모음 items are deleted for real, after a second press) */
+function hideBtn(c, inRow) {
+  if (!canMark()) return null;
+  const x = document.createElement("button"); x.type = "button"; x.className = inRow ? "yt hidex" : "cx";
+  if (c.reel) {
+    x.textContent = inRow ? "삭제" : "×"; x.title = "삭제 (한 번 더 누르면 지워져요)"; x.setAttribute("aria-label", `${nm(c)} 삭제`);
+    x.onclick = e => {
+      e.preventDefault(); e.stopPropagation();
+      if (x.dataset.armed) { removeBoss(c); return; }
+      x.dataset.armed = "1"; x.textContent = inRow ? "한 번 더 누르면 삭제" : "삭제?"; x.classList.add("armed");
+      setTimeout(() => { if (x.isConnected) { delete x.dataset.armed; x.textContent = inRow ? "삭제" : "×"; x.classList.remove("armed"); } }, 3000);
+    };
+    return x;
+  }
+  const hidden = isHidden(c);
+  x.textContent = hidden ? (inRow ? "되살리기" : "↺") : (inRow ? "숨기기" : "×");
+  x.title = hidden ? "다시 보이게 하기" : "목록에서 지우기 (숨긴 항목에서 되살릴 수 있어요)";
+  x.setAttribute("aria-label", `${nm(c)} ${hidden ? "되살리기" : "지우기"}`);
+  x.onclick = e => { e.preventDefault(); e.stopPropagation(); saveMark(c, { x: !hidden }, hidden ? `${nm(c)} 되살렸어요` : `${nm(c)} 지웠어요 · 위쪽 ‘숨김’ 버튼에서 되살릴 수 있어요`); };
+  return x;
+}
+function hiddenCount() {
+  const g = state.game, pool = g.allAni ? g.roster : [...g.roster, ...bossesOf(g)];
+  return pool.filter(isHidden).length;
+}
+function updateHiddenBtn() {
+  const b = $("#showHidden"); if (!b) return;
+  const n = hiddenCount();
+  b.textContent = `숨김 ${n}`; b.title = state.showHidden ? "숨긴 항목을 보는 중 — 다시 누르면 돌아가요" : "X로 지운 항목 보기 (되살리기)";
+  b.hidden = !n && !state.showHidden;
+  b.setAttribute("aria-pressed", state.showHidden);
 }
 
 /* ---------- custom bosses ---------- */
@@ -1438,11 +1517,12 @@ $("#q").addEventListener("input", e => { state.q = e.target.value; render(); });
 $("#smode").addEventListener("change", e => { state.smode = e.target.value; setPlaceholder(); render(); });
 $("#q").addEventListener("input", () => { if (state.smode === "attr") buildAttrQuick(); if (state.smode === "tag") buildTagQuick(); });
 $("#sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+$("#showHidden").onclick = () => { state.showHidden = !state.showHidden; render(); };
 $("#onlyEmpty").onclick = e => { state.onlyEmpty = !state.onlyEmpty; e.currentTarget.setAttribute("aria-pressed", state.onlyEmpty); render(); };
 $("#filterBtn").onclick = () => { const f = $("#filters"); const o = !f.classList.contains("open"); f.classList.toggle("open", o); $("#filterBtn").setAttribute("aria-expanded", o); };
 document.addEventListener("click", e => { const t = $("#tools"); if (t.open && !t.contains(e.target)) t.open = false; });
 $("#tools").addEventListener("click", e => { if (e.target.closest(".mi")) setTimeout(() => { $("#tools").open = false; }, 0); });
-function updateFilterCount() { const n = state.elems.size + state.paths.size + (state.onlyEmpty ? 1 : 0); const b = $("#fcount"); b.textContent = n; b.hidden = !n; }
+function updateFilterCount() { const n = state.elems.size + state.paths.size + (state.onlyEmpty ? 1 : 0) ; const b = $("#fcount"); b.textContent = n; b.hidden = !n; updateHiddenBtn(); }
 buildTabs();
 const fromHash = () => (location.hash || "").replace("#", "");
 window.addEventListener("hashchange", () => selectGame(fromHash()));
@@ -1506,6 +1586,11 @@ function useSnapshot() {
     const m = {};
     snap.docs.forEach(d => { const v = d.data(); if (v && v.char && v.vid) (m[v.char] = m[v.char] || []).push({ id: d.id, ...v }); });
     state.bms = m; render(); updateFillBtn();
+  }, () => {});
+  db.collection("marks").onSnapshot(snap => {
+    const m = {};
+    snap.docs.forEach(d => { const v = d.data(); if (v && (v.r || v.x)) m[d.id] = { r: Number(v.r) || 0, x: !!v.x, game: v.game || "" }; });
+    state.marks = m; render();
   }, () => {});
   db.collection("thumbs").onSnapshot(snap => {
     const m = {};
