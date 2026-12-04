@@ -251,7 +251,7 @@ GAMES.filter(g => g.ani).forEach(g => { const has = new Set(g.roster.flatMap(c =
 
 const SNAP = DATA.snapshot || { links:{}, thumbs:{}, at:"" };
 const SPRITES = DATA.sprites || {};
-const state = { game: GAMES[0], q:"", sort:"ver-desc", onlyEmpty:false, elems:new Set(), paths:new Set(), links: SNAP.links, thumbs: SNAP.thumbs, bosses: SNAP.bosses || {}, bms: SNAP.bookmarks || {}, tags: SNAP.tags || {}, marks: SNAP.marks || {}, showHidden:false, smode: "name", view: (() => { try { return localStorage.getItem("hfx-lib-view") === "list" ? "list" : "grid"; } catch { return "grid"; } })(), me: null, armed:null, mode:"loading", readonly:true };
+const state = { game: GAMES[0], q:"", sort:"ver-desc", onlyEmpty:false, elems:new Set(), paths:new Set(), links: SNAP.links, thumbs: SNAP.thumbs, bosses: SNAP.bosses || {}, bms: SNAP.bookmarks || {}, tags: SNAP.tags || {}, marks: SNAP.marks || {}, showHidden:false, rateF:"", smode: "name", view: (() => { try { return localStorage.getItem("hfx-lib-view") === "list" ? "list" : "grid"; } catch { return "grid"; } })(), me: null, armed:null, mode:"loading", readonly:true };
 const LS_KEY = "hsr-gameplay-links-v1";
 let db = null;
 
@@ -441,6 +441,7 @@ function selectGame(key) {
 }
 
 function setHeader(g) {
+  $("#reviewBtn").hidden = !g.ani || IS_MOBILE || !!DATA.dist;
   $("#gname").textContent = gName(g);
   if (g.ani) {
     const n = g.roster.length;
@@ -449,6 +450,7 @@ function setHeader(g) {
       `Sakugabooru 热门特效战斗片段 ${n} 个 · ▶ 逐帧查看 · ⬇ 原始 mp4`);
     const src = $("#gsrc"); src.innerHTML = g.src + ' · <button type="button" class="linkbtn" id="aniDl">전체 다운로드 명령 복사</button>'; src.hidden = false;
     src.querySelector("#aniDl").onclick = () => copyText(g.roster.map(c => sakugaCmd(c)).join("\n"), `${gName(g)}: ${g.roster.length}개 다운로드 명령을 복사했어요. 터미널에 붙여넣으세요`);
+
     const gn = $("#gnote"); gn.textContent = g.note; gn.hidden = !g.note;
     $("#elemLabel").textContent = g.attrLabel; $("#pathLabel").textContent = g.roleLabel;
     return;
@@ -498,6 +500,7 @@ function buildChips() {
     pc.appendChild(b);
   });
   $("#pathChips").hidden = !g.roleList.length;
+  buildRateChips();
 }
 function toggle(set, v) { set.has(v) ? set.delete(v) : set.add(v); }
 
@@ -566,6 +569,7 @@ function filtered() {
     if (!crossSearch() && state.paths.size && !(c.fx ? c.fx.some(f => state.paths.has(f)) : state.paths.has(c.role))) return false;
     if (state.onlyEmpty && linksOf(c).length) return false;
     if (isHidden(c) !== state.showHidden) return false;
+    if (state.rateF && !rateMatch(c)) return false;
     return true;
   });
   if (state.sort === "name") list.sort((a,b) => nm(a).localeCompare(nm(b), LANG));
@@ -891,7 +895,7 @@ async function saveMark(c, patch, msg) {
   const next = { ...(prev || {}), ...patch, game: gameOf(c), updatedAt: new Date().toISOString() };
   const empty = !next.r && !next.x;
   state.marks = { ...state.marks }; if (empty) delete state.marks[c.id]; else state.marks[c.id] = next;
-  render();
+  buildRateChips(); render();
   try {
     const ref = db.collection("marks").doc(c.id);
     if (empty) await ref.delete(); else await ref.set(next);
@@ -940,6 +944,70 @@ function hideBtn(c, inRow) {
   x.setAttribute("aria-label", `${nm(c)} ${hidden ? "되살리기" : "지우기"}`);
   x.onclick = e => { e.preventDefault(); e.stopPropagation(); saveMark(c, { x: !hidden }, hidden ? `${nm(c)} 되살렸어요` : `${nm(c)} 지웠어요 · 위쪽 ‘숨김’ 버튼에서 되살릴 수 있어요`); };
   return x;
+}
+/* 평점 필터: "5" | "4" (4점 이상) | "rated" | "none" */
+const RATE_FILTERS = [["5","★5"],["4","★4 이상"],["rated","평점 있음"],["none","평점 없음"]];
+function rateMatch(c) {
+  const r = rateOf(c), f = state.rateF;
+  return f === "5" ? r === 5 : f === "4" ? r >= 4 : f === "rated" ? r > 0 : f === "none" ? !r : true;
+}
+function buildRateChips() {
+  const box = $("#rateChips"); if (!box) return;
+  box.querySelectorAll(".chip").forEach(n => n.remove());
+  const g = state.game, pool = g.allAni ? g.roster : [...g.roster, ...bossesOf(g)];
+  const any = pool.some(c => rateOf(c) > 0);
+  box.hidden = !any && !canMark();
+  if (box.hidden && state.rateF) state.rateF = "";
+  RATE_FILTERS.forEach(([v, lbl]) => {
+    const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = lbl;
+    b.setAttribute("aria-pressed", state.rateF === v);
+    b.onclick = () => { state.rateF = state.rateF === v ? "" : v; buildRateChips(); render(); };
+    box.appendChild(b);
+  });
+}
+/* 연속 검토: the frame viewer plays the visible clips one after another; 1~5 rates, X hides; its 결과 복사 gives HFXRT1:<code> */
+function reviewHref() {
+  const list = filtered().filter(c => c.sk);
+  if (!list.length) return "";
+  const items = list.map(c => {
+    const m = c.sk.u.match(/\/data\/([0-9a-f]{32}\.\w+)$/);
+    const gg = GAMES.find(x => x.key === gameOf(c));
+    return { c: c.id, s: m ? m[1] : c.sk.u, p: c.sk.p, n: `${nm(c)} · ${c.attr || (gg ? gName(gg) : "")}`, r: rateOf(c) };
+  });
+  const bytes = new TextEncoder().encode(JSON.stringify({ v: 1, title: gName(state.game), items })); let bin = "";
+  for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+  return `${VIEWER_URL}?_=${VCB}#review=${btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "")}`;
+}
+function decodeMarks(text) {
+  const m = String(text || "").match(/HFXRT1:([A-Za-z0-9_-]+)/); if (!m) return null;
+  try {
+    let b = m[1].replace(/-/g, "+").replace(/_/g, "/"); while (b.length % 4) b += "=";
+    const bin = atob(b), bytes = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    const o = JSON.parse(new TextDecoder().decode(bytes));
+    return (o.items || []).filter(x => x && typeof x.c === "string" && x.c.length < 120).map(x => ({ c: x.c, r: Math.max(0, Math.min(5, Math.round(+x.r || 0))), x: !!x.x }));
+  } catch { return null; }
+}
+async function importMarks(list) {
+  if (!canMark()) { toast("평점을 올리려면 편집 권한이 있는 계정으로 열어 주세요"); return; }
+  const next = { ...state.marks }; const todo = []; let miss = 0;
+  list.forEach(it => {
+    const c = findChar(it.c); if (!c) { miss++; return; }
+    const cur = state.marks[c.id] || {};
+    if ((+cur.r || 0) === it.r && !!cur.x === it.x) return;
+    const doc = { r: it.r, x: it.x, game: gameOf(c), updatedAt: new Date().toISOString() };
+    if (!doc.r && !doc.x) delete next[c.id]; else next[c.id] = doc;
+    todo.push([c.id, doc]);
+  });
+  if (!todo.length) { toast(miss ? `바뀐 평점이 없어요 · ${miss}개는 항목을 찾지 못했어요` : "바뀐 평점이 없어요"); return; }
+  state.marks = next; buildRateChips(); render();
+  let ok = 0, fail = 0;
+  for (let i = 0; i < todo.length; i++) {
+    const [id, doc] = todo[i];
+    if (i % 10 === 0) toast(`평점 올리는 중… ${i + 1}/${todo.length}`);
+    try { const ref = db.collection("marks").doc(id); if (!doc.r && !doc.x) await ref.delete(); else await ref.set(doc); ok++; } catch { fail++; }
+  }
+  const r = todo.filter(([, d]) => d.r).length, x = todo.filter(([, d]) => d.x).length;
+  toast(`검토 결과 ${ok}개 반영 (평점 ${r} · 지움 ${x})` + (fail ? ` · ${fail}개 실패` : "") + (miss ? ` · ${miss}개 못 찾음` : ""));
 }
 function hiddenCount() {
   const g = state.game, pool = g.allAni ? g.roster : [...g.roster, ...bossesOf(g)];
@@ -1382,6 +1450,11 @@ async function importThumb(o) {
 document.addEventListener("paste", async e => {
   const t = e.target;
   const text = e.clipboardData ? e.clipboardData.getData("text") : "";
+  if (text && text.includes("HFXRT1:")) {
+    e.preventDefault(); e.stopImmediatePropagation();
+    const l = decodeMarks(text); if (l && l.length) await importMarks(l); else toast("검토 결과 코드를 읽지 못했어요");
+    return;
+  }
   if (text && text.includes("HFXTH2:")) {
     /* handled anywhere, the link box included, so pasting works even if the page itself never got focus */
     e.preventDefault(); e.stopImmediatePropagation();
@@ -1517,12 +1590,17 @@ $("#q").addEventListener("input", e => { state.q = e.target.value; render(); });
 $("#smode").addEventListener("change", e => { state.smode = e.target.value; setPlaceholder(); render(); });
 $("#q").addEventListener("input", () => { if (state.smode === "attr") buildAttrQuick(); if (state.smode === "tag") buildTagQuick(); });
 $("#sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+/* ▶ 연속 검토: the list is built at click time, so it follows the current filters and sort */
+/* the page host may read the link before our click handler runs, so the href is filled in as soon as the pointer or focus arrives */
+{ const rb = $("#reviewBtn"), fill = () => { const h = reviewHref(); rb.href = h || VIEWER_URL; rb.dataset.empty = h ? "" : "1"; };
+  ["pointerenter", "pointerdown", "focus", "touchstart"].forEach(ev => rb.addEventListener(ev, fill, { passive: true }));
+  rb.addEventListener("click", e => { fill(); if (rb.dataset.empty) { e.preventDefault(); toast("검토할 클립이 없어요"); } }); }
 $("#showHidden").onclick = () => { state.showHidden = !state.showHidden; render(); };
 $("#onlyEmpty").onclick = e => { state.onlyEmpty = !state.onlyEmpty; e.currentTarget.setAttribute("aria-pressed", state.onlyEmpty); render(); };
 $("#filterBtn").onclick = () => { const f = $("#filters"); const o = !f.classList.contains("open"); f.classList.toggle("open", o); $("#filterBtn").setAttribute("aria-expanded", o); };
 document.addEventListener("click", e => { const t = $("#tools"); if (t.open && !t.contains(e.target)) t.open = false; });
 $("#tools").addEventListener("click", e => { if (e.target.closest(".mi")) setTimeout(() => { $("#tools").open = false; }, 0); });
-function updateFilterCount() { const n = state.elems.size + state.paths.size + (state.onlyEmpty ? 1 : 0) ; const b = $("#fcount"); b.textContent = n; b.hidden = !n; updateHiddenBtn(); }
+function updateFilterCount() { const n = state.elems.size + state.paths.size + (state.onlyEmpty ? 1 : 0) + (state.rateF ? 1 : 0); const b = $("#fcount"); b.textContent = n; b.hidden = !n; updateHiddenBtn(); }
 buildTabs();
 const fromHash = () => (location.hash || "").replace("#", "");
 window.addEventListener("hashchange", () => selectGame(fromHash()));
@@ -1590,7 +1668,7 @@ function useSnapshot() {
   db.collection("marks").onSnapshot(snap => {
     const m = {};
     snap.docs.forEach(d => { const v = d.data(); if (v && (v.r || v.x)) m[d.id] = { r: Number(v.r) || 0, x: !!v.x, game: v.game || "" }; });
-    state.marks = m; render();
+    state.marks = m; buildRateChips(); render();
   }, () => {});
   db.collection("thumbs").onSnapshot(snap => {
     const m = {};

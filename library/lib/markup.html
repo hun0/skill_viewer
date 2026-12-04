@@ -40,6 +40,7 @@
         <button type="button" data-view="grid" aria-pressed="true" title="간략 (썸네일·정보만)">간략</button>
       </div>
       <button class="btn fbtn" id="filterBtn" type="button" aria-expanded="false" aria-controls="chiprow">필터<span class="fcount" id="fcount" hidden></span></button>
+      <a class="btn reviewbtn" id="reviewBtn" target="_blank" rel="noopener" href="https://hun0.github.io/skill_viewer/" hidden title="지금 보이는 목록(필터·정렬 그대로)을 프레임 뷰어에서 차례로 재생하며 1~5 키로 평점, X 키로 지우기. 끝나면 ‘결과 복사’ → 여기서 Ctrl+V">▶ 검토</a>
       <button class="btn hidbtn" id="showHidden" aria-pressed="false" type="button" hidden title="X로 지운 항목 보기 (되살리기)">숨김</button>
       <a class="btn fillbtn" id="bmFillBtn" target="_blank" rel="noopener" hidden title="썸네일 없는 북마크를 뷰어에서 한 번에 캡처해요">썸네일 채우기</a>
       <details class="tools" id="tools">
@@ -54,6 +55,7 @@
     <div class="chips aq" id="attrQuick" aria-label="속성 바로 찾기" hidden></div>
     <div class="chips aq" id="tagQuick" aria-label="태그 바로 찾기" hidden></div>
     <div class="chiprow" id="chiprow">
+      <div class="chips" id="rateChips" aria-label="평점 필터" hidden><span class="flabel">평점</span></div>
       <div class="chips" id="elemChips" aria-label="속성 필터"><span class="flabel" id="elemLabel">속성</span></div>
       <div class="chips" id="pathChips" aria-label="역할 필터"><span class="flabel" id="pathLabel">역할</span></div>
       <div class="chips"><button class="chip" id="onlyEmpty" aria-pressed="false" type="button">링크 없는 캐릭터만</button></div>
