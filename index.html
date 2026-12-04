@@ -104,6 +104,21 @@
     .side .open { margin: 0; }
   }
   .hide { display: none !important; }
+  /* 연속 검토 (#review= from the library): rate 1~5 / X hide, then copy HFXRT1 for the library */
+  .rv { max-width: 1280px; width: 100%; margin: 0 auto; display: grid; gap: 8px; background: #17150f; border: 1px solid #5a4a26; border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+  .rv-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .rv-head b { color: var(--accent); font-size: 15px; font-variant-numeric: tabular-nums; }
+  .rv-head .rv-sum { color: var(--muted); font-size: 12px; }
+  .rv-name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rv-stars { display: flex; gap: 4px; }
+  .rv-stars button { flex: 1; padding: 8px 0; font-size: 18px; line-height: 1; color: #555; }
+  .rv-stars button.on { color: #f2b01e; border-color: #7a6026; }
+  .rv-stars .rv-x { flex: 1.2; font-size: 13px; }
+  .rv-stars .rv-x[aria-pressed="true"] { background: #6b2323; border-color: #a33; color: #fff; }
+  .rv-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+  .rv-nav button { padding: 7px 10px; font-size: 13px; }
+  .rv-nav .rv-copy { margin-left: auto; background: var(--accent); color: #111; border-color: var(--accent); font-weight: 700; }
+  .rv-keys { color: var(--muted); font-size: 11px; line-height: 1.5; }
   .thumbprev { position: absolute; right: 10px; top: 10px; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border: 2px solid var(--accent, #e8b84a); border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,.5); z-index: 6; pointer-events: none; }
   /* fullscreen (F key / ⛶): video only, controls hidden — keys and the seek bar still work */
   body.fs .side { display: none !important; }
@@ -139,6 +154,21 @@
   </div>
 
   <div class="side" id="side">
+  <div class="rv hide" id="rv" aria-label="연속 검토">
+    <div class="rv-head"><b id="rvPos">0/0</b><span class="rv-sum" id="rvSum"></span></div>
+    <div class="rv-name" id="rvName"></div>
+    <div class="rv-stars" id="rvStars">
+      <button type="button" data-r="1" title="1점 (1)">★</button><button type="button" data-r="2" title="2점 (2)">★</button><button type="button" data-r="3" title="3점 (3)">★</button><button type="button" data-r="4" title="4점 (4)">★</button><button type="button" data-r="5" title="5점 (5)">★</button>
+      <button type="button" class="rv-x" id="rvX" aria-pressed="false" title="라이브러리에서 지우기 (X)">✕ 지우기</button>
+    </div>
+    <div class="rv-nav">
+      <button type="button" id="rvPrev" title="이전 (P)">◀ 이전</button><button type="button" id="rvNext" title="다음 (N)">다음 ▶</button>
+      <button type="button" id="rvSkip" title="평점 없는 다음 클립으로">안 본 것 ▶▶</button>
+      <button type="button" class="rv-copy" id="rvCopy">결과 복사</button>
+      <button type="button" id="rvEnd" title="검토 끝내기">끝내기</button>
+    </div>
+    <div class="rv-keys">1~5 평점 매기고 다음 · 0 평점 지우기 · X 지우기 · N/P 다음/이전 · 끝나면 ‘결과 복사’ → 라이브러리에서 Ctrl+V</div>
+  </div>
 
   <div class="ctl">
     <button type="button" data-sec="-5" class="sec" aria-label="5초 뒤로">−5초</button>
@@ -442,6 +472,7 @@ $("#url").addEventListener("keydown", e => { if (e.key === "Enter") $("#go").cli
 $("#file").onchange = e => openFile(e.target.files[0]);
 document.addEventListener("keydown", e => {
   if ((e.target.tagName === "INPUT" && e.target.type !== "range") || e.target.tagName === "TEXTAREA" || e.target.isContentEditable) return;
+  if (RV.items && !e.ctrlKey && !e.metaKey && !e.altKey && rvKey(e)) { e.preventDefault(); return; }
   if (e.key === "ArrowLeft" && !e.shiftKey) { e.preventDefault(); if (S.mode) seekTo(S.cur - 5); }
   else if (e.key === "ArrowRight" && !e.shiftKey) { e.preventDefault(); if (S.mode) seekTo(S.cur + 5); }
   else if (e.key === "ArrowLeft" || e.key === ",") { e.preventDefault(); step(-1); }
@@ -753,13 +784,109 @@ $("#fillX").onclick = () => { FILL.job = null; FILL.results = []; $("#fill").cla
   $("#ytthX").onclick = () => box.classList.add("hide");
 })();
 
+/* ---------- 연속 검토: #review=<base64url {v, title, items:[{c: library row id, s: "<md5>.<ext>" or URL, p: post id, n: label, r: current rating}]}>
+   Plays the clips one by one (looping); 1~5 rates and moves on, X marks it for removal. 결과 복사 gives
+   HFXRT1:<base64url {v:1, items:[{c, r, x}]}> (changed rows only) for the library to paste. Progress is kept in localStorage. ---------- */
+const RV = { items: null, idx: 0, res: {}, key: "", title: "" };
+const SAKU = "https://www.sakugabooru.com";
+function rvSave() { try { localStorage.setItem("sv-review", JSON.stringify({ key: RV.key, title: RV.title, items: RV.items, idx: RV.idx, res: RV.res })); } catch {} }
+function rvCur(i) { const it = RV.items[i]; const r = RV.res[it.c]; return r ? r : { r: it.r || 0, x: false }; }
+function rvChanged() { return RV.items.filter(it => { const r = RV.res[it.c]; return r && ((r.r || 0) !== (it.r || 0) || r.x); }); }
+function rvUI() {
+  const n = RV.items.length, it = RV.items[RV.idx], cur = rvCur(RV.idx), ch = rvChanged();
+  $("#rvPos").textContent = `${RV.idx + 1}/${n}`;
+  const rated = ch.filter(x => (RV.res[x.c].r || 0) && !RV.res[x.c].x).length, rm = ch.filter(x => RV.res[x.c].x).length;
+  $("#rvSum").textContent = `${RV.title ? RV.title + " · " : ""}이번에 평점 ${rated} · 지움 ${rm}`;
+  $("#rvName").textContent = it.n || it.c;
+  $("#rvStars").querySelectorAll("[data-r]").forEach(b => b.classList.toggle("on", +b.dataset.r <= (cur.r || 0)));
+  $("#rvX").setAttribute("aria-pressed", !!cur.x);
+  $("#rvCopy").textContent = ch.length ? `결과 복사 (${ch.length})` : "결과 복사";
+  $("#rvPrev").disabled = RV.idx <= 0; $("#rvNext").disabled = RV.idx >= n - 1;
+}
+let rvPre = null;
+function rvSrc(it) { return /^https?:/.test(it.s) ? it.s : `${SAKU}/data/${it.s}`; }
+function rvOpen(i) {
+  RV.idx = Math.max(0, Math.min(RV.items.length - 1, i)); rvSave();
+  const it = RV.items[RV.idx];
+  S.char = it.c; $("#thumbBtn").classList.remove("hide");
+  vid.loop = true;
+  openSrc(rvSrc(it), it.n, `${SAKU}/post/show/${it.p}`);
+  vid.addEventListener("loadeddata", () => { vid.play().then(() => { S.playing = true; loop(); sync(); }).catch(() => msg("Space를 누르면 재생돼요")); }, { once: true });
+  /* warm the next clip while this one plays: the server is slow */
+  const nx = RV.items[RV.idx + 1];
+  if (nx) { if (!rvPre) { rvPre = document.createElement("video"); rvPre.muted = true; rvPre.preload = "auto"; rvPre.style.display = "none"; document.body.appendChild(rvPre); } rvPre.src = rvSrc(nx); }
+  rvUI();
+}
+function rvSet(patch, advance) {
+  const it = RV.items[RV.idx];
+  RV.res[it.c] = { ...rvCur(RV.idx), ...patch }; rvSave(); rvUI();
+  if (advance) {
+    if (RV.idx < RV.items.length - 1) setTimeout(() => rvOpen(RV.idx + 1), 120);
+    else msg("마지막 클립이에요. ‘결과 복사’를 누른 뒤 라이브러리에서 Ctrl+V 하세요.");
+  }
+}
+function rvKey(e) {
+  const k = e.key;
+  if (/^[1-5]$/.test(k)) { hud("★".repeat(+k)); rvSet({ r: +k, x: false }, true); return true; }
+  if (k === "0") { hud("평점 지움"); rvSet({ r: 0 }); return true; }
+  if (k === "x" || k === "X" || k === "Delete" || e.code === "KeyX") { const x = !rvCur(RV.idx).x; hud(x ? "✕ 지우기" : "지우기 취소"); rvSet({ x }, x); return true; }
+  if (k === "n" || k === "N" || k === "PageDown" || e.code === "KeyN") { rvOpen(RV.idx + 1); return true; }
+  if (k === "p" || k === "P" || k === "PageUp" || e.code === "KeyP") { rvOpen(RV.idx - 1); return true; }
+  return false;
+}
+async function rvCopy() {
+  const out = rvChanged().map(it => ({ c: it.c, r: RV.res[it.c].x ? (it.r || 0) : (RV.res[it.c].r || 0), x: !!RV.res[it.c].x }));
+  if (!out.length) { hud("바뀐 게 없어요"); return; }
+  const code = "HFXRT1:" + b64url(JSON.stringify({ v: 1, items: out }));
+  let ok = false;
+  try { await navigator.clipboard.writeText(code); ok = true; } catch {}
+  if (!ok) { const ta = document.createElement("textarea"); ta.value = code; document.body.appendChild(ta); ta.select(); try { ok = document.execCommand("copy"); } catch {} ta.remove(); }
+  msg(ok ? `결과 ${out.length}개를 복사했어요. 라이브러리 페이지를 한 번 클릭하고 Ctrl+V 하면 반영돼요.` : "복사하지 못했어요");
+  setTimeout(() => msg(""), 6000);
+}
+function rvStart(o, resume) {
+  RV.items = o.items; RV.title = o.title || ""; RV.key = o.key; RV.res = resume ? (o.res || {}) : {}; RV.idx = resume ? (o.idx || 0) : 0;
+  $("#rv").classList.remove("hide");
+  $("#rvStars").querySelectorAll("[data-r]").forEach(b => b.onclick = () => rvSet({ r: +b.dataset.r === rvCur(RV.idx).r ? 0 : +b.dataset.r, x: false }, +b.dataset.r !== rvCur(RV.idx).r));
+  $("#rvX").onclick = () => { const x = !rvCur(RV.idx).x; rvSet({ x }, x); };
+  $("#rvPrev").onclick = () => rvOpen(RV.idx - 1);
+  $("#rvNext").onclick = () => rvOpen(RV.idx + 1);
+  $("#rvSkip").onclick = () => { for (let i = RV.idx + 1; i < RV.items.length; i++) { const c = rvCur(i); if (!c.r && !c.x) { rvOpen(i); return; } } hud("안 본 클립이 없어요"); };
+  $("#rvCopy").onclick = rvCopy;
+  $("#rvEnd").onclick = () => {
+    if (rvChanged().length && !$("#rvEnd").dataset.armed) { $("#rvEnd").dataset.armed = "1"; $("#rvEnd").textContent = "복사 안 한 결과가 있어요 · 한 번 더"; setTimeout(() => { delete $("#rvEnd").dataset.armed; $("#rvEnd").textContent = "끝내기"; }, 3000); return; }
+    try { localStorage.removeItem("sv-review"); } catch {}
+    RV.items = null; vid.loop = false; $("#rv").classList.add("hide"); if (rvPre) rvPre.removeAttribute("src");
+  };
+  rvOpen(RV.idx);
+}
+const RV_BOOT = (() => {
+  const m = location.hash.match(/review=([A-Za-z0-9_-]+)/);
+  if (!m) return false;
+  try {
+    let b = m[1].replace(/-/g, "+").replace(/_/g, "/"); while (b.length % 4) b += "=";
+    const bin = atob(b), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    const o = JSON.parse(new TextDecoder().decode(u));
+    const items = (o.items || []).filter(x => x && typeof x.c === "string" && x.c.length < 120 && (/^[0-9a-f]{32}\.\w{2,5}$/.test(x.s) || /^https:\/\/www\.sakugabooru\.com\/data\//.test(x.s))).map(x => ({ c: x.c, s: x.s, p: +x.p || 0, n: String(x.n || "").slice(0, 120), r: Math.max(0, Math.min(5, +x.r || 0)) }));
+    history.replaceState(null, "", location.pathname + location.search);
+    if (!items.length) return false;
+    const key = items.length + ":" + items.map(x => x.c).join(",");
+    let prev = null; try { prev = JSON.parse(localStorage.getItem("sv-review") || "null"); } catch {}
+    /* the same list opened again keeps its progress */
+    if (prev && prev.key === key && prev.items) { rvStart({ ...prev, items }, true); msg(`이어서 검토해요 (${prev.idx + 1}번째부터)`); setTimeout(() => msg(""), 3000); }
+    else rvStart({ items, title: String(o.title || "").slice(0, 60), key }, false);
+    return true;
+  } catch { return false; }
+})();
+
 /* ---------- boot from query string: ?v=ID&t=12&title=... or ?url=... ---------- */
 const q = new URLSearchParams(location.search);
 const y0 = q.get("v") ? { id: q.get("v"), t: parseInt(q.get("t") || "0", 10) || 0 } : ytIdFrom(q.get("url"));
 S.char = q.get("c") || null;
 if (S.char) $("#thumbBtn").classList.remove("hide");
 S.startAt = parseFloat(q.get("at")) || null;
-if (y0) { $("#url").value = `https://www.youtube.com/watch?v=${y0.id}`; openYT(y0.id, y0.t, q.get("title")); }
+if (RV_BOOT) {}
+else if (y0) { $("#url").value = `https://www.youtube.com/watch?v=${y0.id}`; openYT(y0.id, y0.t, q.get("title")); }
 else if (q.get("src") && isDirectVideo(q.get("src"))) { $("#url").value = q.get("src"); openSrc(q.get("src"), q.get("title"), q.get("page")); }
 sync(); bmRender();
 </script>
